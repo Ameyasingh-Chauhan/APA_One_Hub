@@ -1,0 +1,162 @@
+/* The only file allowed to contain hex colours (docs/02-DESIGN-SYSTEM.md §1). */
+
+:root {
+  /* Brand scale — APA Orange */
+  --apa-50: #fff5ee;
+  --apa-100: #ffe7d6;
+  --apa-200: #ffccab;
+  --apa-300: #ffa873;
+  --apa-400: #fc8140;
+  --apa-500: #f26522;
+  --apa-600: #de4f11;
+  --apa-700: #b83c0f;
+  --apa-800: #933214;
+  --apa-900: #782c14;
+
+  /* Accent — Signal Blue */
+  --blue-50: #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-300: #93c5fd;
+  --blue-500: #2e7fd4;
+  --blue-600: #1f63ac;
+  --blue-800: #15406f;
+  --blue-900: #0f2e52;
+
+  /* Semantic */
+  --ok: #15803d;
+  --danger: #c62828;
+  --warn: #b45309;
+  --info: #1f63ac;
+
+  /* Theme */
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #f2f4f7;
+  --surface-3: #e4e7ec;
+  --border: #e4e7ec;
+  --border-strong: #c7cdd6;
+  --fg: #12161d;
+  --fg-muted: #4a5668;
+  --fg-subtle: #6b7889;
+  --primary: #f26522;
+  --primary-fg: #ffffff;
+  --primary-soft: #fff5ee;
+  --menu-bg: #0f2e52;
+  --menu-fg: #c7d6e6;
+  --menu-active: #f26522;
+  --ring: #f26522;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.08);
+  --shadow-md: 0 4px 8px -2px rgba(16, 24, 40, 0.08), 0 2px 4px -2px rgba(16, 24, 40, 0.06);
+  --shadow-lg: 0 12px 24px -6px rgba(16, 24, 40, 0.12);
+
+  /* Accessibility additions (docs/02 §10). White on #F26522 is only 3.1:1, so filled
+     controls carrying small white text use --primary-solid (5.1:1). Brand orange stays
+     for bars, icons, indicators and the focus ring. Small orange *text* uses --primary-text. */
+  --primary-solid: #c2440e;
+  --primary-solid-hover: #a63a0c;
+  --primary-solid-fg: #ffffff;
+  --primary-text: #b83c0f;
+
+  /* Soft tints for pills, tinted rows and the confidence heatmap — derived, never new hues. */
+  --ok-soft: color-mix(in srgb, var(--ok) 12%, var(--surface));
+  --danger-soft: color-mix(in srgb, var(--danger) 10%, var(--surface));
+  --warn-soft: color-mix(in srgb, var(--warn) 12%, var(--surface));
+  --info-soft: color-mix(in srgb, var(--info) 10%, var(--surface));
+  --neutral-soft: var(--surface-2);
+  --overlay: rgba(11, 14, 19, 0.45);
+  --menu-hover: rgba(255, 255, 255, 0.06);
+  --menu-active-bg: color-mix(in srgb, var(--menu-active) 18%, transparent);
+  --menu-muted: #8ea3bb;
+  --menu-divider: rgba(255, 255, 255, 0.1);
+  --skeleton: var(--surface-2);
+  --skeleton-shine: var(--surface);
+  --brand-panel: #0f2e52;
+  --brand-panel-2: #15406f;
+  --brand-panel-fg: #ffffff;
+  --brand-panel-muted: #b7c8dc;
+
+  color-scheme: light;
+}
+
+/* Underwriter persona: the menu accent turns from orange to blue (docs/05).
+   Admin persona: violet, so a glance at the menu says which hat the admin is wearing. */
+[data-context='underwriter'] {
+  --menu-active: var(--blue-500);
+}
+[data-context='admin'] {
+  --menu-active: #8b5cf6;
+}
+
+/* Re-derive on the element carrying data-context so the tint follows the accent. */
+[data-context] {
+  --menu-active-bg: color-mix(in srgb, var(--menu-active) 18%, transparent);
+}
+
+[data-theme='dark'] {
+  --ok: #4ade80;
+  --danger: #f87171;
+  --warn: #fbbf24;
+  --info: #60a5fa;
+
+  --bg: #0b0e13;
+  --surface: #12161d;
+  --surface-2: #1b212b;
+  --surface-3: #2a323f;
+  --border: #242c38;
+  --border-strong: #38414f;
+  --fg: #eceff4;
+  --fg-muted: #a8b2c1;
+  --fg-subtle: #7e8899;
+  --primary: #ff7a3d;
+  --primary-fg: #1a0f07;
+  --primary-soft: #2a1810;
+  --menu-bg: #12161d;
+  --menu-fg: #a8b2c1;
+  --menu-active: #ff7a3d;
+  --ring: #ff7a3d;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.6);
+
+  --primary-solid: #ff7a3d;
+  --primary-solid-hover: #ff8f5a;
+  --primary-solid-fg: #1a0f07;
+  --primary-text: #ff8f5a;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --menu-muted: #7e8899;
+  --menu-divider: rgba(255, 255, 255, 0.08);
+  --skeleton: var(--surface-2);
+  --skeleton-shine: var(--surface-3);
+  --brand-panel: #12161d;
+  --brand-panel-2: #1b212b;
+  --brand-panel-fg: #eceff4;
+  --brand-panel-muted: #a8b2c1;
+
+  color-scheme: dark;
+}
+
+[data-theme='dark'][data-context='underwriter'],
+[data-theme='dark'] [data-context='underwriter'] {
+  --menu-active: #60a5fa;
+}
+[data-theme='dark'][data-context='admin'],
+[data-theme='dark'] [data-context='admin'] {
+  --menu-active: #a78bfa;
+}
+
+/* Chart palette (dataviz skill): categorical hues in a fixed order, validated for CVD separation and the normal-vision floor
+   against these surfaces (light #ffffff, dark #12161d). Light slots 3-5 sit under 3:1 on white, so every chart carries a legend or
+   direct labels and a table view. Sequential (ordinal) ramp: one blue hue, light->dark, the light end >= 2:1 on the surface. */
+:root {
+  --series-1: #2a78d6; --series-2: #eb6834; --series-3: #1baf7a; --series-4: #eda100; --series-5: #e87ba4; --series-6: #6250d6;
+  --seq-1: #86b6ef; --seq-2: #5598e7; --seq-3: #2a78d6; --seq-4: #1c5cab; --seq-5: #104281; --seq-6: #0d366b;
+  --chart-grid: #eceef2;
+  --chart-axis: #6b7280;
+  --status-good: #0ca30c; --status-warning: #fab219; --status-serious: #ec835a; --status-critical: #d03b3b;
+}
+[data-theme='dark'] {
+  --series-1: #3987e5; --series-2: #d95926; --series-3: #199e70; --series-4: #c98500; --series-5: #d55181; --series-6: #9085e9;
+  --seq-1: #184f95; --seq-2: #256abf; --seq-3: #3987e5; --seq-4: #6da7ec; --seq-5: #9ec5f4; --seq-6: #cde2fb;
+  --chart-grid: #222833;
+  --chart-axis: #8b93a1;
+}

@@ -1,0 +1,64 @@
+# ---------------------------------------------------------------
+# Secrets: never commit
+# ---------------------------------------------------------------
+vertex-key.json
+*-key.json
+*.pem
+*.p12
+*.key
+.env
+.env.*
+!.env.example
+**/service-account*.json
+credentials*.json
+
+# ---------------------------------------------------------------
+# Runtime data (re-created by the seed on first start / reset_demo.py)
+# ---------------------------------------------------------------
+backend/data/*
+!backend/data/rules.json
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ---------------------------------------------------------------
+# Node / build output
+# ---------------------------------------------------------------
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# ---------------------------------------------------------------
+# Not needed for deployment (spec, planning notes, samples, tests)
+# ---------------------------------------------------------------
+docs/
+demo_documents/
+backend/tests/
+CLAUDE.md
+CHECKPOINT.md
+CLAIMS_PIPELINE_BLUEPRINT.md
+CLAIMS_PIPELINE_MAP.md
+CLAIMS_PLAN.md
+automation-edge-logo-header.png
+.claude/
+
+# ---------------------------------------------------------------
+# Logs, archives, editor and OS clutter
+# ---------------------------------------------------------------
+*.log
+.backend.err.log
+*.zip
+*.tmp
+.scratch*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

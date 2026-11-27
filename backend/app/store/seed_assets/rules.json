@@ -1,0 +1,1284 @@
+{
+  "version": "2026.11",
+  "product": "MOTOR_PRIVATE, LIFE",
+  "jurisdiction": "IN",
+  "insurer": "ACMA Insurance General (APAG)",
+  "note": "The single reference for both the rating engine and every AI prompt. Editing a rule here changes the calculation and what the model is told, so the two cannot drift apart. Every AI assertion must cite an id from this file.",
+  "rules": [
+    {
+      "id": "MP-RATE-01",
+      "category": "rating",
+      "statement": "Own damage (OD) premium is the IDV times the OD rate for the class of vehicle, its engine capacity and its age (up to 5 years, 5 to 10 years, over 10 years), at Zone A rates. Private car: up to 1000 cc 3.127% / 3.283% / 3.362%; 1000 to 1500 cc 3.283% / 3.447% / 3.529%; above 1500 cc 3.440% / 3.612% / 3.698%. Two wheeler: up to 150 cc 1.708% / 1.793% / 1.836%; 150 to 350 cc 1.793% / 1.883% / 1.928%; above 350 cc 1.879% / 1.973% / 2.020%. Three wheeler 1.278% / 1.310% / 1.342%. Goods vehicle 1.751% / 1.795% / 1.839%. Taxi / passenger vehicle: up to 1000 cc 3.284% / 3.366% / 3.448%; 1000 to 1500 cc 3.448% / 3.534% / 3.620%; above 1500 cc 3.612% / 3.703% / 3.793%. A comprehensive (package) policy is OD plus third-party liability plus compulsory personal accident.",
+      "basis": {
+        "coverType": "comprehensive",
+        "ageBandsYears": [
+          5,
+          10
+        ],
+        "zone": "A",
+        "odRates": {
+          "four_wheeler": {
+            "by": "cc",
+            "bands": [
+              {
+                "upTo": 1000,
+                "rates": [
+                  0.03127,
+                  0.03283,
+                  0.03362
+                ]
+              },
+              {
+                "upTo": 1500,
+                "rates": [
+                  0.03283,
+                  0.03447,
+                  0.03529
+                ]
+              },
+              {
+                "upTo": null,
+                "rates": [
+                  0.0344,
+                  0.03612,
+                  0.03698
+                ]
+              }
+            ]
+          },
+          "two_wheeler": {
+            "by": "cc",
+            "bands": [
+              {
+                "upTo": 150,
+                "rates": [
+                  0.01708,
+                  0.01793,
+                  0.01836
+                ]
+              },
+              {
+                "upTo": 350,
+                "rates": [
+                  0.01793,
+                  0.01883,
+                  0.01928
+                ]
+              },
+              {
+                "upTo": null,
+                "rates": [
+                  0.01879,
+                  0.01973,
+                  0.0202
+                ]
+              }
+            ]
+          },
+          "three_wheeler": {
+            "by": "none",
+            "bands": [
+              {
+                "upTo": null,
+                "rates": [
+                  0.01278,
+                  0.0131,
+                  0.01342
+                ]
+              }
+            ]
+          },
+          "commercial": {
+            "by": "none",
+            "bands": [
+              {
+                "upTo": null,
+                "rates": [
+                  0.01751,
+                  0.01795,
+                  0.01839
+                ]
+              }
+            ]
+          },
+          "psv": {
+            "by": "cc",
+            "bands": [
+              {
+                "upTo": 1000,
+                "rates": [
+                  0.03284,
+                  0.03366,
+                  0.03448
+                ]
+              },
+              {
+                "upTo": 1500,
+                "rates": [
+                  0.03448,
+                  0.03534,
+                  0.0362
+                ]
+              },
+              {
+                "upTo": null,
+                "rates": [
+                  0.03612,
+                  0.03703,
+                  0.03793
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "source": "India Motor Tariff (IRDAI) structure; rates indicative for the demo, to be confirmed by APA underwriting"
+    },
+    {
+      "id": "MP-IDV-01",
+      "category": "rating",
+      "statement": "The Insured Declared Value (IDV) is the ex-showroom price less depreciation by the age of the vehicle: up to 6 months 5%, 6 months to 1 year 15%, 1 to 2 years 20%, 2 to 3 years 30%, 3 to 4 years 40%, 4 to 5 years 50%. Beyond 5 years the IDV is agreed: 50% plus 5% for every further year, to at most 80%. The IDV is the sum insured and the most paid on a total loss or theft.",
+      "basis": {
+        "bands": [
+          {
+            "maxAgeMonths": 6,
+            "rate": 0.05
+          },
+          {
+            "maxAgeMonths": 12,
+            "rate": 0.15
+          },
+          {
+            "maxAgeMonths": 24,
+            "rate": 0.2
+          },
+          {
+            "maxAgeMonths": 36,
+            "rate": 0.3
+          },
+          {
+            "maxAgeMonths": 48,
+            "rate": 0.4
+          },
+          {
+            "maxAgeMonths": 60,
+            "rate": 0.5
+          }
+        ],
+        "agreed": {
+          "rate": 0.5,
+          "perYear": 0.05,
+          "maxRate": 0.8
+        }
+      },
+      "source": "IRDAI India Motor Tariff, General Regulation 8 (IDV)"
+    },
+    {
+      "id": "MP-RATE-02",
+      "category": "rating",
+      "statement": "A standalone own damage policy carries the OD premium (MP-RATE-01) and its add-ons only. It may be sold only where a valid third-party policy is in force, so it carries no third-party premium and no compulsory personal accident.",
+      "basis": {
+        "coverType": "own_damage",
+        "requiresActiveTpPolicy": true
+      },
+      "source": "IRDAI circular on standalone own damage cover (2019)"
+    },
+    {
+      "id": "MP-RATE-03",
+      "category": "rating",
+      "statement": "Third-party liability premium is fixed by IRDAI, by class and engine capacity: private car up to 1000 cc ₹2,094, 1000 to 1500 cc ₹3,416, above 1500 cc ₹7,897; two wheeler up to 75 cc ₹538, 75 to 150 cc ₹714, 150 to 350 cc ₹1,366, above 350 cc ₹2,804; three wheeler ₹2,539; goods vehicle by gross weight up to 7,500 kg ₹16,049, to 12,000 kg ₹27,186, to 20,000 kg ₹35,313, to 40,000 kg ₹43,950, above ₹44,242; taxi up to 1000 cc ₹6,040, 1000 to 1500 cc ₹7,940, above 1500 cc ₹10,523. A third-party only policy is this premium plus compulsory personal accident.",
+      "basis": {
+        "coverType": "third_party",
+        "tpTariff": {
+          "four_wheeler": {
+            "by": "cc",
+            "bands": [
+              {
+                "upTo": 1000,
+                "premium": 2094
+              },
+              {
+                "upTo": 1500,
+                "premium": 3416
+              },
+              {
+                "upTo": null,
+                "premium": 7897
+              }
+            ]
+          },
+          "two_wheeler": {
+            "by": "cc",
+            "bands": [
+              {
+                "upTo": 75,
+                "premium": 538
+              },
+              {
+                "upTo": 150,
+                "premium": 714
+              },
+              {
+                "upTo": 350,
+                "premium": 1366
+              },
+              {
+                "upTo": null,
+                "premium": 2804
+              }
+            ]
+          },
+          "three_wheeler": {
+            "by": "none",
+            "bands": [
+              {
+                "upTo": null,
+                "premium": 2539
+              }
+            ]
+          },
+          "commercial": {
+            "by": "grossWeight",
+            "bands": [
+              {
+                "upTo": 7500,
+                "premium": 16049
+              },
+              {
+                "upTo": 12000,
+                "premium": 27186
+              },
+              {
+                "upTo": 20000,
+                "premium": 35313
+              },
+              {
+                "upTo": 40000,
+                "premium": 43950
+              },
+              {
+                "upTo": null,
+                "premium": 44242
+              }
+            ]
+          },
+          "psv": {
+            "by": "cc",
+            "bands": [
+              {
+                "upTo": 1000,
+                "premium": 6040
+              },
+              {
+                "upTo": 1500,
+                "premium": 7940
+              },
+              {
+                "upTo": null,
+                "premium": 10523
+              }
+            ]
+          }
+        }
+      },
+      "source": "IRDAI motor third party premium notification (effective 1 June 2022)"
+    },
+    {
+      "id": "MP-CPA-01",
+      "category": "rating",
+      "statement": "Compulsory personal accident cover for the owner-driver is ₹15,00,000 for a premium of ₹750 a year. It applies to an individual owner with a third-party or comprehensive policy, not to a company-owned vehicle or a standalone own damage policy.",
+      "basis": {
+        "sumInsured": 1500000,
+        "premium": 750,
+        "individualOwnersOnly": true
+      },
+      "source": "Motor Vehicles Act 1988 / IRDAI circular on compulsory PA (2018)"
+    },
+    {
+      "id": "MP-CLASS-01",
+      "category": "rating",
+      "statement": "The class of vehicle (two wheeler, three wheeler, private car, goods vehicle, taxi / passenger vehicle) selects the OD rate table (MP-RATE-01), the third-party tariff (MP-RATE-03) and the compulsory deductible (MP-EXC-01). Where the engine capacity or gross weight has not been read, the lowest band is used and the quote says so.",
+      "basis": {
+        "classes": {
+          "two_wheeler": "Two wheeler",
+          "three_wheeler": "Three wheeler",
+          "four_wheeler": "Private car",
+          "commercial": "Goods vehicle",
+          "psv": "Taxi / passenger vehicle"
+        },
+        "missingCapacity": "lowest band"
+      },
+      "source": "India Motor Tariff (IRDAI) structure; rates indicative for the demo, to be confirmed by APA underwriting",
+      "product": "MOTOR_PRIVATE"
+    },
+    {
+      "id": "MP-LOAD-01",
+      "category": "discount",
+      "statement": "A discount of 2.5% of the OD premium, at most ₹500, applies where an ARAI-approved anti-theft device is fitted and its certificate is provided.",
+      "basis": {
+        "rate": 0.025,
+        "max": 500,
+        "appliesTo": "odPremium",
+        "requires": "anti_theft"
+      },
+      "source": "IRDAI India Motor Tariff, General Regulation 21"
+    },
+    {
+      "id": "MP-LOAD-02",
+      "category": "loading",
+      "statement": "A loading of 10% of the OD premium applies where the vehicle is more than 15 years old at inception.",
+      "basis": {
+        "trigger": "inceptionYear - vehicle.yearOfManufacture > 15",
+        "rate": 0.1,
+        "appliesTo": "odPremium"
+      },
+      "source": "APA underwriting guidelines 2026, motor section 4.3"
+    },
+    {
+      "id": "MP-NCD-01",
+      "category": "discount",
+      "statement": "No Claim Bonus (NCB) applies on renewal to the OD premium only, by consecutive claim-free years: 1 year 20%, 2 years 25%, 3 years 35%, 4 years 45%, 5 or more years 50%. It is never applied to the third-party premium.",
+      "basis": {
+        "appliesWhen": "businessType == 'renewal'",
+        "appliesTo": "odPremium + loadings",
+        "bands": [
+          {
+            "claimFreeYears": 0,
+            "discount": 0.0
+          },
+          {
+            "claimFreeYears": 1,
+            "discount": 0.2
+          },
+          {
+            "claimFreeYears": 2,
+            "discount": 0.25
+          },
+          {
+            "claimFreeYears": 3,
+            "discount": 0.35
+          },
+          {
+            "claimFreeYears": 4,
+            "discount": 0.45
+          },
+          {
+            "claimFreeYears": 5,
+            "discount": 0.5
+          }
+        ]
+      },
+      "source": "IRDAI India Motor Tariff, General Regulation 27 (NCB)"
+    },
+    {
+      "id": "MP-EXT-01",
+      "category": "extension",
+      "statement": "Zero depreciation (nil depreciation) add-on is 0.40% of the IDV. Parts are paid without depreciation on an own-damage claim.",
+      "basis": {
+        "key": "zero_dep",
+        "rate": 0.004,
+        "appliesTo": "idv",
+        "waives": [
+          "MP-EXC-02"
+        ]
+      },
+      "source": "APA motor add-on schedule 2026, section 1"
+    },
+    {
+      "id": "MP-EXT-02",
+      "category": "extension",
+      "statement": "Engine protection add-on is 0.10% of the IDV and covers engine damage from water ingress or oil leakage.",
+      "basis": {
+        "key": "engine_protect",
+        "rate": 0.001,
+        "appliesTo": "idv"
+      },
+      "source": "APA motor add-on schedule 2026, section 2"
+    },
+    {
+      "id": "MP-EXT-03",
+      "category": "extension",
+      "statement": "Roadside assistance add-on is a flat ₹199 a year.",
+      "basis": {
+        "key": "rsa",
+        "flat": 199
+      },
+      "source": "APA motor add-on schedule 2026, section 3"
+    },
+    {
+      "id": "MP-EXT-04",
+      "category": "extension",
+      "statement": "Consumables add-on is 0.10% of the IDV and pays for oil, nuts, bolts and other consumables used in a repair.",
+      "basis": {
+        "key": "consumables",
+        "rate": 0.001,
+        "appliesTo": "idv"
+      },
+      "source": "APA motor add-on schedule 2026, section 4"
+    },
+    {
+      "id": "MP-EXT-05",
+      "category": "extension",
+      "statement": "Return to invoice add-on is 0.25% of the IDV and pays the gap between the IDV and the invoice price on a total loss or theft.",
+      "basis": {
+        "key": "return_to_invoice",
+        "rate": 0.0025,
+        "appliesTo": "idv"
+      },
+      "source": "APA motor add-on schedule 2026, section 5"
+    },
+    {
+      "id": "MP-COMM-01",
+      "category": "commission",
+      "statement": "The insurer pays the broker a payout after it has received the premium. The suggested payout is 15% of the OD premium (with add-ons, after NCB) and 2.5% of the third-party and compulsory PA premium, never on GST. APA decides the final payout per policy and pays it to the broker.",
+      "basis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "appliesTo": "premium excluding GST",
+        "decidedBy": "insurer"
+      },
+      "source": "IRDAI (Expenses of Management, incl. commission) Regulations 2024; Savanna Brokers agreement with APA"
+    },
+    {
+      "id": "IN-GST-01",
+      "category": "statutory",
+      "statement": "GST of 18% is charged on the net premium of every motor policy and of term, funeral and rider premiums. Neither NCB nor the broker payout is applied to GST.",
+      "basis": {
+        "rate": 0.18,
+        "appliesTo": "subtotal"
+      },
+      "source": "CGST Act 2017, Notification 11/2017 (financial services)",
+      "product": "ALL"
+    },
+    {
+      "id": "IN-GST-02",
+      "category": "statutory",
+      "statement": "On savings life plans (endowment, whole life and education plans) GST is 4.5% of the first-year premium and 2.25% of each renewal premium.",
+      "basis": {
+        "firstYear": 0.045,
+        "renewal": 0.0225,
+        "plans": [
+          "endowment",
+          "whole_life",
+          "education"
+        ]
+      },
+      "source": "CGST Act 2017, Rule 32(4) (valuation of life insurance services)",
+      "product": "LIFE"
+    },
+    {
+      "id": "IN-64VB-01",
+      "category": "statutory",
+      "statement": "No risk is assumed until the premium is received by the insurer in advance (Section 64VB). The customer pays APA directly; the policy becomes active on receipt.",
+      "basis": {
+        "premiumBeforeRisk": true,
+        "payee": "insurer"
+      },
+      "source": "Insurance Act 1938, section 64VB",
+      "product": "ALL"
+    },
+    {
+      "id": "MP-LIM-01",
+      "category": "limit",
+      "statement": "Third-party property damage is limited to ₹7,50,000 for a private car, taxi or goods vehicle and ₹1,00,000 for a two or three wheeler.",
+      "basis": {
+        "key": "thirdPartyProperty",
+        "amount": 750000,
+        "twoWheeler": 100000
+      },
+      "source": "Motor Vehicles Act 1988, section 147"
+    },
+    {
+      "id": "MP-LIM-02",
+      "category": "limit",
+      "statement": "Compulsory personal accident pays ₹15,00,000 on the death or permanent total disability of the owner-driver.",
+      "basis": {
+        "key": "ownerDriverPA",
+        "amount": 1500000
+      },
+      "source": "IRDAI circular on compulsory PA (2018)"
+    },
+    {
+      "id": "MP-LIM-04",
+      "category": "limit",
+      "statement": "Third-party death and bodily injury is unlimited, as the Motor Vehicles Act requires.",
+      "basis": {
+        "key": "thirdPartyPersons",
+        "amount": null,
+        "unlimited": true
+      },
+      "source": "Motor Vehicles Act 1988, section 147"
+    },
+    {
+      "id": "MP-EXC-01",
+      "category": "excess",
+      "statement": "A compulsory deductible is taken from every own-damage claim: two wheeler ₹100, three wheeler ₹500, private car up to 1500 cc ₹1,000, private car above 1500 cc ₹2,000, goods vehicle ₹1,500, taxi / passenger vehicle ₹1,000.",
+      "basis": {
+        "amounts": {
+          "two_wheeler": 100,
+          "three_wheeler": 500,
+          "four_wheeler": 1000,
+          "four_wheeler_above_1500cc": 2000,
+          "commercial": 1500,
+          "psv": 1000
+        }
+      },
+      "source": "IRDAI India Motor Tariff, General Regulation 40"
+    },
+    {
+      "id": "MP-EXC-02",
+      "category": "excess",
+      "statement": "On a partial own-damage loss, parts are depreciated: rubber, nylon and plastic parts and batteries 50%, fibreglass 30%, glass nil, and metal parts by the age of the vehicle (up to 6 months nil, to 1 year 5%, to 2 years 10%, to 3 years 15%, to 4 years 25%, to 5 years 35%, to 10 years 40%, over 10 years 50%). Labour is not depreciated. Where the repair estimate is not itemised it is split 30% labour, 45% metal, 20% plastic and rubber, 5% glass. The zero depreciation add-on waives this.",
+      "basis": {
+        "rubberPlastic": 0.5,
+        "fibreglass": 0.3,
+        "glass": 0.0,
+        "metalByAge": [
+          {
+            "maxAgeMonths": 6,
+            "rate": 0.0
+          },
+          {
+            "maxAgeMonths": 12,
+            "rate": 0.05
+          },
+          {
+            "maxAgeMonths": 24,
+            "rate": 0.1
+          },
+          {
+            "maxAgeMonths": 36,
+            "rate": 0.15
+          },
+          {
+            "maxAgeMonths": 48,
+            "rate": 0.25
+          },
+          {
+            "maxAgeMonths": 60,
+            "rate": 0.35
+          },
+          {
+            "maxAgeMonths": 120,
+            "rate": 0.4
+          },
+          {
+            "maxAgeMonths": null,
+            "rate": 0.5
+          }
+        ],
+        "defaultSplit": {
+          "labour": 0.3,
+          "metal": 0.45,
+          "plastic": 0.2,
+          "glass": 0.05
+        },
+        "waivedBy": "zero_dep"
+      },
+      "source": "IRDAI India Motor Tariff, General Regulation 8 (depreciation on parts)"
+    },
+    {
+      "id": "MP-EXC-03",
+      "category": "excess",
+      "statement": "A theft, or a constructive total loss (repair cost above 75% of the IDV), is settled at the IDV less the compulsory deductible, with no depreciation. Return to invoice, where in force, adds the gap to the invoice price.",
+      "basis": {
+        "ctlThreshold": 0.75,
+        "settlement": "idv - compulsoryDeductible"
+      },
+      "source": "IRDAI India Motor Tariff, General Regulation 8"
+    },
+    {
+      "id": "MP-DOC-01",
+      "category": "documentation",
+      "statement": "New motor business requires the registration certificate (RC), a KYC identity document (Aadhaar, PAN, national ID or passport), a driving licence and proof of address such as an electricity bill. A bill of purchase of the vehicle is optional.",
+      "basis": {
+        "required": [
+          "proposal_form",
+          "logbook",
+          "kra_pin",
+          "national_id"
+        ],
+        "businessType": "new_business"
+      },
+      "source": "ACMA One Hub requirements specification v3.1, section 9.3"
+    },
+    {
+      "id": "MP-DOC-02",
+      "category": "documentation",
+      "statement": "A valuation (pre-inspection) report is required where the ex-showroom value exceeds ₹20,00,000.",
+      "basis": {
+        "trigger": "sumInsured > 2000000",
+        "document": "valuation"
+      },
+      "source": "APA underwriting guidelines 2026, motor section 2.4"
+    },
+    {
+      "id": "MP-DOC-03",
+      "category": "documentation",
+      "statement": "An ARAI-approved anti-theft device certificate is required to obtain the anti-theft discount (MP-LOAD-01).",
+      "basis": {
+        "document": "anti_theft",
+        "unlocks": "MP-LOAD-01"
+      },
+      "source": "APA underwriting guidelines 2026, motor section 2.5"
+    },
+    {
+      "id": "MP-DOC-04",
+      "category": "documentation",
+      "statement": "Renewal business requires a risk note and the registration certificate (RC). The previous policy is required where a No Claim Bonus is claimed.",
+      "basis": {
+        "required": [
+          "risk_note",
+          "logbook"
+        ],
+        "conditional": {
+          "prior_policy": "ncbClaimed == true"
+        },
+        "businessType": "renewal"
+      },
+      "source": "ACMA One Hub requirements specification v3.1, section 9.3"
+    },
+    {
+      "id": "MP-UW-01",
+      "category": "underwriting",
+      "statement": "All Phase 1 business is underwriter-reviewed. There is no straight-through processing.",
+      "basis": {
+        "stp": false
+      },
+      "source": "ACMA One Hub requirements specification v3.1, section 4.1"
+    },
+    {
+      "id": "MP-UW-02",
+      "category": "underwriting",
+      "statement": "Maker-checker review is required where the IDV exceeds ₹25,00,000, the premium exceeds ₹1,00,000, terms were amended by the underwriter, a duplicate policy was found, or extraction confidence is below 80%.",
+      "basis": {
+        "sumInsuredAbove": 2500000,
+        "premiumAbove": 100000,
+        "termsAmended": true,
+        "duplicateFound": true,
+        "confidenceBelow": 0.8
+      },
+      "source": "APA underwriting guidelines 2026, motor section 7"
+    },
+    {
+      "id": "MP-UW-03",
+      "category": "underwriting",
+      "statement": "A vehicle used to carry fare-paying passengers or goods for hire or reward is not eligible for Motor Private cover and must be declined.",
+      "basis": {
+        "decline": true,
+        "trigger": "use.carriageOfFarePayingPassengers || use.carriageOfGoodsForHire"
+      },
+      "source": "APA underwriting guidelines 2026, motor section 1.2"
+    },
+    {
+      "id": "MP-UW-04",
+      "category": "underwriting",
+      "statement": "A declared value more than 10% above the valuation report, or an IDV above the tariff depreciation for the vehicle's age, must be referred, as it indicates over-insurance.",
+      "basis": {
+        "tolerance": 0.1,
+        "action": "refer"
+      },
+      "source": "APA underwriting guidelines 2026, motor section 3.1"
+    },
+    {
+      "id": "MP-UW-05",
+      "category": "underwriting",
+      "statement": "A prior declinature, cancellation, imposed loading or imposed excess by another insurer must be referred to the underwriter and may not be accepted at standard terms without review.",
+      "basis": {
+        "action": "refer"
+      },
+      "source": "APA underwriting guidelines 2026, motor section 5.1"
+    },
+    {
+      "id": "MP-CLM-01",
+      "category": "claims",
+      "statement": "A claim is payable only where the policy was active on the incident date and the incident falls within the period of insurance.",
+      "basis": {},
+      "source": "APA Motor Private policy wording 2026, section 7.1"
+    },
+    {
+      "id": "MP-CLM-02",
+      "category": "claims",
+      "statement": "Settlement equals the assessed loss less depreciation on parts (MP-EXC-02), less the compulsory deductible (MP-EXC-01), less any salvage retained by the insured.",
+      "basis": {
+        "formula": "assessed - depreciation - deductible - salvage"
+      },
+      "source": "APA claims manual 2026, section 4.2"
+    },
+    {
+      "id": "MP-CLM-03",
+      "category": "claims",
+      "statement": "Settlement may not exceed the IDV; a total loss or theft is settled at the IDV (MP-EXC-03).",
+      "basis": {
+        "cap": "idv"
+      },
+      "source": "APA claims manual 2026, section 4.3"
+    },
+    {
+      "id": "MP-CLM-04",
+      "category": "claims",
+      "statement": "A claim settlement above ₹2,50,000 requires second-level approval within the claims authority matrix.",
+      "basis": {
+        "authorityLimit": 250000
+      },
+      "source": "APA claims authority matrix 2026"
+    },
+    {
+      "id": "MP-CLM-05",
+      "category": "claims",
+      "statement": "A police report (FIR), photographs of the damage and the driver's licence are mandatory for any own-damage or third-party claim.",
+      "basis": {
+        "required": [
+          "police_abstract",
+          "damage_photos",
+          "driving_licence"
+        ]
+      },
+      "source": "APA claims manual 2026, section 2.1"
+    },
+    {
+      "id": "MP-CLM-06",
+      "category": "claims",
+      "statement": "Repudiation requires a documented reason communicated in writing to the insured within 30 days of the last document.",
+      "basis": {},
+      "source": "IRDAI (Protection of Policyholders' Interests) Regulations 2017"
+    },
+    {
+      "id": "MP-CLM-07",
+      "category": "claims",
+      "statement": "A theft claim additionally requires the FIR, the final police report (untraced certificate), both sets of keys and the RTO transfer papers.",
+      "basis": {
+        "claimType": "theft",
+        "required": [
+          "keys",
+          "anti_theft_status_report"
+        ]
+      },
+      "source": "APA claims manual 2026, section 2.3"
+    },
+    {
+      "id": "IN-DPDP-01",
+      "category": "compliance",
+      "statement": "Personal data must be minimised, access-controlled and processed with consent under the Digital Personal Data Protection Act 2023, with defined retention and erasure.",
+      "basis": {},
+      "source": "Digital Personal Data Protection Act 2023",
+      "product": "ALL"
+    },
+    {
+      "id": "IN-IRDAI-01",
+      "category": "compliance",
+      "statement": "Only brokers holding a valid IRDAI broker licence may place business. An expired licence blocks new submissions.",
+      "basis": {},
+      "source": "IRDAI (Insurance Brokers) Regulations 2018",
+      "product": "ALL"
+    },
+    {
+      "id": "IN-IIB-01",
+      "category": "compliance",
+      "statement": "Motor policy details are reported to the Insurance Information Bureau (IIB) and the VAHAN register, and the certificate carries a verifiable reference.",
+      "basis": {
+        "phase": "later",
+        "simulatedInDemo": true
+      },
+      "source": "IRDAI / IIB motor data reporting"
+    },
+    {
+      "id": "LF-DOC-01",
+      "category": "documentation",
+      "product": "LIFE",
+      "statement": "New life business requires a KYC identity document (Aadhaar, PAN, national ID or passport), proof of address such as an electricity bill, a birth certificate and the last three months' payslips as proof of income.",
+      "basis": {
+        "required": [
+          "life_proposal_form",
+          "national_id",
+          "kra_pin",
+          "beneficiary_form"
+        ],
+        "businessType": "new_business"
+      },
+      "source": "ACMA One Hub life requirements specification, section 2"
+    },
+    {
+      "id": "LF-DOC-02",
+      "category": "documentation",
+      "statement": "A medical examination report is required where the sum assured exceeds ₹50,00,000.",
+      "basis": {
+        "trigger": "sumAssured > 5000000",
+        "document": "medical_report"
+      },
+      "source": "APA life underwriting guidelines 2026, section 3.1",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-DOC-03",
+      "category": "documentation",
+      "product": "LIFE",
+      "statement": "Life renewals require a signed renewal or premium notice. A medical report is required where the cover has increased or the policy has lapsed and is being reinstated.",
+      "basis": {
+        "required": [
+          "life_renewal_form"
+        ],
+        "conditional": {
+          "medical_report": "coverIncreased == true or reinstatement == true"
+        },
+        "businessType": "renewal"
+      },
+      "source": "APA life underwriting guidelines 2026, section 3.4"
+    },
+    {
+      "id": "LF-UW-01",
+      "category": "underwriting",
+      "product": "LIFE",
+      "statement": "All life business is underwriter-reviewed. There is no straight-through processing.",
+      "basis": {
+        "stp": false
+      },
+      "source": "APA life underwriting guidelines 2026, section 1"
+    },
+    {
+      "id": "LF-UW-02",
+      "category": "underwriting",
+      "product": "LIFE",
+      "statement": "The entry age is 18 to 65 at the commencement date, and the maturity age may not exceed 75.",
+      "basis": {
+        "minEntryAge": 18,
+        "maxEntryAge": 65,
+        "maxMaturityAge": 75
+      },
+      "source": "APA life underwriting guidelines 2026, section 2.2"
+    },
+    {
+      "id": "LF-UW-03",
+      "category": "underwriting",
+      "product": "LIFE",
+      "statement": "Beneficiary shares must total 100 percent.",
+      "basis": {
+        "sharesTotal": 100
+      },
+      "source": "APA life underwriting guidelines 2026, section 2.6"
+    },
+    {
+      "id": "LF-UW-04",
+      "category": "underwriting",
+      "product": "LIFE",
+      "statement": "A proposer who declares a pre-existing condition, current medication, a previous decline or rating, or smoking is referred for medical underwriting and may be loaded.",
+      "basis": {
+        "referralTriggers": [
+          "existingConditions",
+          "currentMedication",
+          "previouslyDeclined",
+          "smoker"
+        ]
+      },
+      "source": "APA life underwriting guidelines 2026, section 3.2"
+    },
+    {
+      "id": "LF-UW-05",
+      "category": "underwriting",
+      "statement": "Maker-checker review is required where the sum assured exceeds ₹1,00,00,000 or the underwriter amended the terms.",
+      "basis": {
+        "sumAssuredAbove": 10000000
+      },
+      "source": "APA life underwriting guidelines 2026, section 4",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-ID-01",
+      "category": "documentation",
+      "statement": "The date of birth on the KYC ID (Aadhaar, PAN or passport) is authoritative for age. Height and weight measured on the medical report are authoritative over those declared on the proposal.",
+      "basis": {
+        "dateOfBirth": [
+          "national_id"
+        ],
+        "heightWeight": [
+          "medical_report"
+        ]
+      },
+      "source": "APA life underwriting guidelines 2026, section 2.1",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-RATE-01",
+      "category": "rating",
+      "statement": "Term life is rated per year on the sum assured by age at commencement (18 to 29, 30 to 39, 40 to 49, 50 to 59, 60 to 65): 0.09% / 0.14% / 0.30% / 0.70% / 1.40%, with a minimum annual premium of ₹3,000.",
+      "basis": {
+        "plan": "term",
+        "bands": [
+          {
+            "ageFrom": 18,
+            "ageTo": 29,
+            "rate": 0.0009
+          },
+          {
+            "ageFrom": 30,
+            "ageTo": 39,
+            "rate": 0.0014
+          },
+          {
+            "ageFrom": 40,
+            "ageTo": 49,
+            "rate": 0.003
+          },
+          {
+            "ageFrom": 50,
+            "ageTo": 59,
+            "rate": 0.007
+          },
+          {
+            "ageFrom": 60,
+            "ageTo": 65,
+            "rate": 0.014
+          }
+        ],
+        "minPremium": 3000
+      },
+      "source": "APA Life rate schedule 2026, section 2.1",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-RATE-02",
+      "category": "rating",
+      "statement": "Whole life is rated per year on the sum assured by age at commencement (18 to 29, 30 to 39, 40 to 49, 50 to 59, 60 to 65): 1.20% / 1.50% / 2.00% / 2.90% / 4.20%, with a minimum annual premium of ₹10,000.",
+      "basis": {
+        "plan": "whole_life",
+        "bands": [
+          {
+            "ageFrom": 18,
+            "ageTo": 29,
+            "rate": 0.012
+          },
+          {
+            "ageFrom": 30,
+            "ageTo": 39,
+            "rate": 0.015
+          },
+          {
+            "ageFrom": 40,
+            "ageTo": 49,
+            "rate": 0.02
+          },
+          {
+            "ageFrom": 50,
+            "ageTo": 59,
+            "rate": 0.029
+          },
+          {
+            "ageFrom": 60,
+            "ageTo": 65,
+            "rate": 0.042
+          }
+        ],
+        "minPremium": 10000
+      },
+      "source": "APA Life rate schedule 2026, section 2.2",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-RATE-03",
+      "category": "rating",
+      "statement": "An endowment plan is rated per year on the sum assured by age at commencement (18 to 29, 30 to 39, 40 to 49, 50 to 59, 60 to 65): 4.50% / 4.70% / 5.00% / 5.60% / 6.50%, with a minimum annual premium of ₹12,000.",
+      "basis": {
+        "plan": "endowment",
+        "bands": [
+          {
+            "ageFrom": 18,
+            "ageTo": 29,
+            "rate": 0.045
+          },
+          {
+            "ageFrom": 30,
+            "ageTo": 39,
+            "rate": 0.047
+          },
+          {
+            "ageFrom": 40,
+            "ageTo": 49,
+            "rate": 0.05
+          },
+          {
+            "ageFrom": 50,
+            "ageTo": 59,
+            "rate": 0.056
+          },
+          {
+            "ageFrom": 60,
+            "ageTo": 65,
+            "rate": 0.065
+          }
+        ],
+        "minPremium": 12000
+      },
+      "source": "APA Life rate schedule 2026, section 2.3",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-RATE-04",
+      "category": "rating",
+      "statement": "An education plan is rated per year on the sum assured by age at commencement (18 to 29, 30 to 39, 40 to 49, 50 to 59, 60 to 65): 4.00% / 4.20% / 4.50% / 5.00% / 5.80%, with a minimum annual premium of ₹12,000.",
+      "basis": {
+        "plan": "education",
+        "bands": [
+          {
+            "ageFrom": 18,
+            "ageTo": 29,
+            "rate": 0.04
+          },
+          {
+            "ageFrom": 30,
+            "ageTo": 39,
+            "rate": 0.042
+          },
+          {
+            "ageFrom": 40,
+            "ageTo": 49,
+            "rate": 0.045
+          },
+          {
+            "ageFrom": 50,
+            "ageTo": 59,
+            "rate": 0.05
+          },
+          {
+            "ageFrom": 60,
+            "ageTo": 65,
+            "rate": 0.058
+          }
+        ],
+        "minPremium": 12000
+      },
+      "source": "APA Life rate schedule 2026, section 2.4",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-RATE-05",
+      "category": "rating",
+      "statement": "Funeral cover is rated per year on the sum assured by age at commencement (18 to 29, 30 to 39, 40 to 49, 50 to 59, 60 to 65): 0.50% / 0.60% / 0.80% / 1.20% / 1.90%, with a minimum annual premium of ₹1,500.",
+      "basis": {
+        "plan": "funeral",
+        "bands": [
+          {
+            "ageFrom": 18,
+            "ageTo": 29,
+            "rate": 0.005
+          },
+          {
+            "ageFrom": 30,
+            "ageTo": 39,
+            "rate": 0.006
+          },
+          {
+            "ageFrom": 40,
+            "ageTo": 49,
+            "rate": 0.008
+          },
+          {
+            "ageFrom": 50,
+            "ageTo": 59,
+            "rate": 0.012
+          },
+          {
+            "ageFrom": 60,
+            "ageTo": 65,
+            "rate": 0.019
+          }
+        ],
+        "minPremium": 1500
+      },
+      "source": "APA Life rate schedule 2026, section 2.5",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-LOAD-01",
+      "category": "loading",
+      "product": "LIFE",
+      "statement": "A 50% loading applies to the basic premium where the life assured is a smoker.",
+      "basis": {
+        "trigger": "smoker == true",
+        "rate": 0.5,
+        "appliesTo": "basicPremium"
+      },
+      "source": "APA Life underwriting guidelines 2026, section 3.2"
+    },
+    {
+      "id": "LF-LOAD-02",
+      "category": "loading",
+      "product": "LIFE",
+      "statement": "A 25% loading applies to the basic premium where body mass index is 30 or more, and a 15% loading where it is below 18.5. Measured height and weight on a medical report are used where one exists, otherwise the declared figures.",
+      "basis": {
+        "bmiHigh": 30,
+        "rateHigh": 0.25,
+        "bmiLow": 18.5,
+        "rateLow": 0.15,
+        "appliesTo": "basicPremium"
+      },
+      "source": "APA Life underwriting guidelines 2026, section 3.3"
+    },
+    {
+      "id": "LF-LOAD-03",
+      "category": "loading",
+      "product": "LIFE",
+      "statement": "A 30% loading applies to the basic premium where the proposer declares a pre-existing condition or current medication, pending medical underwriting.",
+      "basis": {
+        "trigger": "existingConditions || currentMedication",
+        "rate": 0.3,
+        "appliesTo": "basicPremium"
+      },
+      "source": "APA Life underwriting guidelines 2026, section 3.4"
+    },
+    {
+      "id": "LF-LOAD-04",
+      "category": "loading",
+      "product": "LIFE",
+      "statement": "A 20% loading applies to the basic premium where the proposer declares a hazardous pursuit.",
+      "basis": {
+        "trigger": "hazardousPursuits",
+        "rate": 0.2,
+        "appliesTo": "basicPremium"
+      },
+      "source": "APA Life underwriting guidelines 2026, section 3.5"
+    },
+    {
+      "id": "LF-MODE-01",
+      "category": "loading",
+      "statement": "Premiums paid more often than yearly carry a loading on the basic premium: 2% half-yearly, 3% quarterly and 5% monthly. Yearly payment carries none.",
+      "basis": {
+        "annual": 0.0,
+        "half_yearly": 0.02,
+        "quarterly": 0.03,
+        "monthly": 0.05,
+        "periods": {
+          "annual": 1,
+          "half_yearly": 2,
+          "quarterly": 4,
+          "monthly": 12
+        }
+      },
+      "source": "APA Life rate schedule 2026, section 4",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-EXT-01",
+      "category": "extension",
+      "statement": "The accidental death benefit rider is charged at 0.06% of the sum assured per year and doubles the death benefit on death by accident.",
+      "basis": {
+        "key": "accidental_death",
+        "rate": 0.0006,
+        "appliesTo": "sumAssured"
+      },
+      "source": "APA Life riders 2026, section 1",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-EXT-02",
+      "category": "extension",
+      "statement": "The critical illness rider is charged at 0.15% of the sum assured per year and pays 50% of the sum assured on diagnosis of a listed illness, after a 90-day waiting period.",
+      "basis": {
+        "key": "critical_illness",
+        "rate": 0.0015,
+        "appliesTo": "sumAssured",
+        "waitingDays": 90,
+        "benefitRate": 0.5
+      },
+      "source": "APA Life riders 2026, section 2",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-EXT-03",
+      "category": "extension",
+      "statement": "The waiver of premium rider is charged at 4% of the basic premium and waives future premiums if the life assured becomes totally disabled.",
+      "basis": {
+        "key": "waiver_of_premium",
+        "rate": 0.04,
+        "appliesTo": "basicPremium"
+      },
+      "source": "APA Life riders 2026, section 3",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-COMM-01",
+      "category": "commission",
+      "statement": "The insurer pays the broker a payout on life business after it has received the premium. The suggested payout is 25% of the first-year premium excluding GST; APA decides the final payout per policy.",
+      "basis": {
+        "rate": 0.25,
+        "appliesTo": "premium excluding GST",
+        "decidedBy": "insurer"
+      },
+      "source": "IRDAI (Expenses of Management) Regulations 2024; APA Life broker terms 2026",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-OPT-01",
+      "category": "rating",
+      "product": "LIFE",
+      "statement": "A life quote carries up to three options: Standard (as requested), Plus (adds the accidental death and critical illness riders) and Essential (60% of the requested sum assured, no riders).",
+      "basis": {
+        "essentialFactor": 0.6,
+        "plusRiders": [
+          "accidental_death",
+          "critical_illness"
+        ]
+      },
+      "source": "APA Life quote policy 2026, section 1"
+    },
+    {
+      "id": "LF-BEN-01",
+      "category": "limit",
+      "statement": "The death benefit is the sum assured. On death by suicide in the first 12 months, 80% of the premiums paid is refunded instead.",
+      "basis": {
+        "deathBenefit": "sumAssured",
+        "suicideExclusionMonths": 12,
+        "suicideRefundRate": 0.8
+      },
+      "source": "IRDAI (Insurance Products) Regulations 2024; APA Life policy wording 2026",
+      "product": "LIFE"
+    },
+    {
+      "id": "LF-BEN-02",
+      "category": "excess",
+      "statement": "A fully underwritten policy has no waiting period for natural death; death by accident is covered from the commencement date.",
+      "basis": {
+        "naturalDeathWaitingMonths": 0,
+        "accidentWaitingMonths": 0
+      },
+      "source": "APA Life policy wording 2026, section 5",
+      "product": "LIFE"
+    },
+    {
+      "id": "ALL-UW-LOAD-01",
+      "category": "loading",
+      "product": "ALL",
+      "statement": "An underwriter may add a loading of up to 100% of the basic premium, with a written reason. It is shown as its own line, and a case with an amended loading goes to maker-checker review.",
+      "basis": {
+        "maxRate": 1.0,
+        "appliesTo": "basicPremium",
+        "reasonRequired": true
+      },
+      "source": "APA underwriting authority 2026, section 2"
+    },
+    {
+      "id": "MP-DOC-05",
+      "category": "documentation",
+      "product": "MOTOR_PRIVATE",
+      "statement": "A driving licence or an operating permit that has expired on the day of the application is a blocker: the application cannot proceed until a valid one is provided.",
+      "basis": {},
+      "source": "APA underwriting guidelines 2026"
+    },
+    {
+      "id": "MP-DOC-06",
+      "category": "documentation",
+      "product": "MOTOR_PRIVATE",
+      "statement": "A commercial vehicle or a passenger vehicle (PSV) also requires an operating permit or fitness certificate.",
+      "basis": {},
+      "source": "APA underwriting guidelines 2026"
+    },
+    {
+      "id": "LF-DOC-04",
+      "category": "documentation",
+      "product": "LIFE",
+      "statement": "Income is evidenced by the last three months' payslips; fewer than three months is referred back to the broker for the missing months.",
+      "basis": {},
+      "source": "APA underwriting guidelines 2026"
+    }
+  ],
+  "currency": "INR"
+}
