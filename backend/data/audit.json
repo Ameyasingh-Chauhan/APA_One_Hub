@@ -1,0 +1,481 @@
+[
+  {
+    "id": "AUD-af91fdf3",
+    "at": "2026-09-17T17:53:48Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004103",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "19fd-c8d3-8742",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-7e2f585c",
+    "at": "2026-09-25T02:00:07Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004104",
+    "summary": "Case created via email to portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "2f35-b266-e6bb",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-bd792368",
+    "at": "2026-10-01T07:15:48Z",
+    "actorUserId": "USR-002",
+    "actorRole": "customer",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004105",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "4e8d-084f-20d9",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-32033924",
+    "at": "2026-10-07T12:03:32Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004106",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "9977-61ff-8530",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-a1d2cd7d",
+    "at": "2026-10-12T03:32:50Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004107",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "949d-6141-9a11",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-ae1fad57",
+    "at": "2026-10-18T08:36:12Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004108",
+    "summary": "Case created via email to portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "e0a6-fef6-4d50",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-ea948856",
+    "at": "2026-10-23T08:05:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004125",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "e12f-52cb-c82d",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-8c72d0c2",
+    "at": "2026-10-24T06:35:42Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004109",
+    "summary": "Case created via broker upload",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "a716-6dab-e243",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-7460c877",
+    "at": "2026-10-31T08:05:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004126",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "2666-3a66-d728",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-5023b7d2",
+    "at": "2026-11-02T20:05:41Z",
+    "actorUserId": "USR-003",
+    "actorRole": "underwriter",
+    "action": "gate.reject",
+    "entityType": "case",
+    "entityId": "SUB-2026-004125",
+    "summary": "Underwriting declined",
+    "before": {
+      "status": "underwriting_review"
+    },
+    "after": {
+      "status": "uw_rejected"
+    },
+    "correlationId": "7126-1473-2c88",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-5c01c569",
+    "at": "2026-11-07T08:05:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004124",
+    "summary": "Case created via broker upload",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "eaf9-eb8f-5233",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-3f3f2af3",
+    "at": "2026-11-12T01:52:08Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004110",
+    "summary": "Case created via email to portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "3024-c3f4-2277",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-ce65eff0",
+    "at": "2026-11-12T22:29:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.withdraw",
+    "entityType": "case",
+    "entityId": "SUB-2026-004126",
+    "summary": "Withdrawn at customer's request",
+    "before": {
+      "status": "awaiting_customer_quote"
+    },
+    "after": {
+      "status": "withdrawn"
+    },
+    "correlationId": "c495-ec69-4109",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-292778e2",
+    "at": "2026-11-13T08:05:41Z",
+    "actorUserId": "USR-003",
+    "actorRole": "underwriter",
+    "action": "gate.reject",
+    "entityType": "case",
+    "entityId": "SUB-2026-004124",
+    "summary": "Underwriting declined",
+    "before": {
+      "status": "underwriting_review"
+    },
+    "after": {
+      "status": "uw_rejected"
+    },
+    "correlationId": "7256-9c75-1b86",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-5a5a0f65",
+    "at": "2026-11-15T04:46:08Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004111",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "ff45-250d-41ea",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-d2a3bde5",
+    "at": "2026-11-17T04:52:13Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004112",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "5d5d-5fb1-aa7e",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-40eef78d",
+    "at": "2026-11-20T09:48:05Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004113",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "8ec2-9b03-459c",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-e24758f8",
+    "at": "2026-11-22T00:53:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004123",
+    "summary": "Case created via email to portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "dc84-7677-b247",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-82906343",
+    "at": "2026-11-22T03:23:35Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004114",
+    "summary": "Case created via broker upload",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "a3e4-db60-8ac0",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-3255be53",
+    "at": "2026-11-22T08:05:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004121",
+    "summary": "Case created via broker upload",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "ee40-9424-3d05",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-6d3f5c2a",
+    "at": "2026-11-23T00:53:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004118",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "326d-d34a-dad8",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-e116a252",
+    "at": "2026-11-24T03:17:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004117",
+    "summary": "Case created via broker upload",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "3f61-2d93-1e6f",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-d565a7b6",
+    "at": "2026-11-24T08:05:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004120",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "4039-53aa-1840",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-776f8a27",
+    "at": "2026-11-24T22:29:41Z",
+    "actorUserId": "USR-002",
+    "actorRole": "customer",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004122",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "4ebf-8a67-5c90",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-9a97b8b7",
+    "at": "2026-11-25T05:41:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004119",
+    "summary": "Case created via broker upload",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "9d12-786d-2a9b",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-db538e1e",
+    "at": "2026-11-26T05:41:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004116",
+    "summary": "Case created via email to portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "b551-2341-74d4",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-71145e96",
+    "at": "2026-11-27T03:17:41Z",
+    "actorUserId": "USR-001",
+    "actorRole": "broker",
+    "action": "case.create",
+    "entityType": "case",
+    "entityId": "SUB-2026-004115",
+    "summary": "Case created via customer portal",
+    "before": {},
+    "after": {
+      "status": "submitted_to_broker"
+    },
+    "correlationId": "e2b1-96a9-5e76",
+    "ip": "127.0.0.1",
+    "seeded": true
+  },
+  {
+    "id": "AUD-a6764e1451",
+    "at": "2026-11-27T08:06:07Z",
+    "actorUserId": "USR-004",
+    "actorRole": "admin",
+    "action": "auth.logout",
+    "entityType": "user",
+    "entityId": "USR-004",
+    "summary": "Sushil signed out",
+    "before": {},
+    "after": {},
+    "correlationId": "98d6-4c83-7c19",
+    "ip": "127.0.0.1"
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "USR-001",
+    "username": "Santosh Kute",
+    "password": "123",
+    "displayName": "Santosh Kute",
+    "initials": "SK",
+    "email": "santosh.kute@savannabrokers.example",
+    "phone": "+254 722 555 410",
+    "roles": [
+      "broker_admin"
+    ],
+    "defaultContext": "broker",
+    "organisationId": "ORG-SAVANNA",
+    "jobTitle": "Principal Officer",
+    "demoTile": {
+      "label": "Broker",
+      "description": "Processes submissions, quotes customers, collects premium and settles with APA",
+      "accent": "primary"
+    },
+    "active": true
+  },
+  {
+    "id": "USR-002",
+    "username": "Ameya Chauhan",
+    "password": "1234",
+    "displayName": "Ameya Chauhan",
+    "initials": "AC",
+    "email": "ameya.chauhan@example.com",
+    "phone": "+254 711 555 982",
+    "roles": [
+      "customer"
+    ],
+    "customerId": "CUS-1001",
+    "demoTile": {
+      "label": "Customer",
+      "description": "Buys motor cover, pays the broker and files claims",
+      "accent": "blue"
+    },
+    "active": true
+  },
+  {
+    "id": "USR-003",
+    "username": "Piraji",
+    "password": "12",
+    "displayName": "Piraji",
+    "initials": "PI",
+    "email": "piraji@apainsurance.example",
+    "phone": "+254 20 555 2200",
+    "roles": [
+      "underwriter"
+    ],
+    "defaultContext": "underwriter",
+    "organisationId": "ORG-APA",
+    "jobTitle": "Senior Underwriter, Motor",
+    "demoTile": {
+      "label": "Underwriter",
+      "description": "ACMA Insurance: reviews broker submissions, accepts risk, issues policies and settles claims",
+      "accent": "info"
+    },
+    "active": true
+  },
+  {
+    "id": "USR-004",
+    "username": "Sushil",
+    "password": "11",
+    "displayName": "Sushil",
+    "initials": "SU",
+    "email": "sushil@apa-onehub.example",
+    "phone": "+254 20 555 0001",
+    "roles": [
+      "system_admin",
+      "broker_admin",
+      "underwriter",
+      "customer"
+    ],
+    "defaultContext": "admin",
+    "organisationId": "ORG-SAVANNA",
+    "customerId": "CUS-1001",
+    "jobTitle": "System Administrator",
+    "demoTile": {
+      "label": "Manager / Admin",
+      "description": "Full access: runs the whole journey as customer, broker and underwriter, and observes everything",
+      "accent": "violet"
+    },
+    "active": true
+  }
+]

@@ -1,0 +1,21 @@
+INFO:     Started server process [3700]
+INFO:     Waiting for application startup.
+22:09:55 INFO    apa  vertex probe gemini-3.8-flash   @ us-central1  unavailable (404 NOT_FOUND)
+22:09:55 INFO    apa  vertex probe gemini-3.8-flash   @ global       OK
+22:09:55 INFO    apa  
+APA One Hub backend
+  data dir .......... ./data  (24 cases, 24 policies, 4 claims, 12 debit notes, 10 payments, 6 tickets loaded)
+  vertex ............ ENABLED  project kishor-testing-480906  model gemini-3.8-flash  (global)
+  model chain ....... gemini-3.8-flash → gemini-3.7-flash → gemini-3-flash → gemini-2.5-flash → stub extractor
+  automationedge logo found
+  demo mode ......... ON
+
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+22:10:36 WARNING apa.ai  quote_explainer: Validation failed: step 15 cites no rule id (every assertion must cite one). — retrying with the error appended
+22:11:06 WARNING apa.ai  quote_explainer: Validation failed: step 15 cites unknown rule id(s) ['KE-LEVY-01', 'KE-LEVY-02', 'KE-LEVY-03'] — only ids in the reference pack exist. — retrying with the error appended
+22:11:35 WARNING apa.ai  quote_explainer: rationale still invalid after retry — marked unverified
+22:18:30 INFO    apa.workflow  started WF-04 AE-558120 for case SUB-2026-004122 [correlation 683c-ac81-fbae]
+22:18:35 INFO    apa.workflow  started WF-05 AE-558121 for case SUB-2026-004122 [correlation 683c-ac81-fbae]
+22:18:41 WARNING apa.ai  certificate_wording: certificationStatement contains a literal number (405) that is not in the rule book or the quote. Write a permitted token wherever a figure belongs; the portal inserts every figure itself — retrying with the error appended
+22:18:57 WARNING apa.ai  policy_wording: statutoryNotice contains a literal number (480) that is not in the rule book or the quote. Write a permitted token wherever a figure belongs; the portal inserts every figure itself — retrying with the error appended

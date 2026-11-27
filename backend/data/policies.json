@@ -1,0 +1,3318 @@
+[
+  {
+    "id": "P/MP/26/00400",
+    "caseId": null,
+    "customerId": "CUS-1001",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-01-07",
+    "periodTo": "2027-01-06",
+    "sumInsured": 156000,
+    "grossPremium": 11647,
+    "commission": 960,
+    "netToInsurer": 10687,
+    "breakdown": {
+      "basicPremium": 5505,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 156000,
+        "idvBasis": {
+          "declaredValue": 780000,
+          "ageYears": 12,
+          "depreciationRate": 0.8,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 12,
+        "rate": 0.03529,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹1,56,000 IDV × 3.529% (Private car, 1,000 to 1,500 cc, over 10 years old)"
+      },
+      "idv": 156000,
+      "odPremium": 5505,
+      "tpPremium": 3416,
+      "cpaPremium": 750,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+          "amount": 3416,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 9870,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 1777,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 11647,
+      "commission": 960,
+      "commissionRate": 0.0973,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 10687,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "registrationNo": "KCU 305T",
+      "make": "Honda",
+      "model": "Fit",
+      "bodyType": "Hatchback",
+      "yearOfManufacture": 2014,
+      "cubicCapacity": 1300,
+      "estimatedValue": 780000,
+      "antiTheftDevice": null
+    },
+    "limits": {
+      "idv": 156000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-01-06T08:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00400-schedule.pdf",
+        "generatedAt": "2026-01-06T08:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00400-policy.pdf",
+        "generatedAt": "2026-01-06T08:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00400-certificate.pdf",
+        "generatedAt": "2026-01-06T08:05:41Z",
+        "dmvicRef": "IIB/2026/8792274"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00400-debit-note.pdf",
+        "generatedAt": "2026-01-06T08:05:41Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-01-06T08:05:41Z",
+    "updatedAt": "2026-01-06T08:05:41Z"
+  },
+  {
+    "id": "P/MP/25/00401",
+    "caseId": null,
+    "customerId": "CUS-1009",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2025-12-19",
+    "periodTo": "2026-12-18",
+    "sumInsured": 495000,
+    "grossPremium": 33110,
+    "commission": 3128,
+    "netToInsurer": 29982,
+    "breakdown": {
+      "basicPremium": 17879,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 495000,
+        "idvBasis": {
+          "declaredValue": 1650000,
+          "ageYears": 9,
+          "depreciationRate": 0.7,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 9,
+        "rate": 0.03612,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹4,95,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 495000,
+      "odPremium": 17432,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -447,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 1980,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 28059,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 5051,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 33110,
+      "commission": 3128,
+      "commissionRate": 0.1115,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 29982,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "registrationNo": "KCW 990F",
+      "make": "Isuzu",
+      "model": "D-Max",
+      "bodyType": "Pick-up",
+      "yearOfManufacture": 2016,
+      "cubicCapacity": 2500,
+      "estimatedValue": 1650000,
+      "antiTheftDevice": "Tracker — Ctrack"
+    },
+    "limits": {
+      "idv": 495000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Zero depreciation"
+    ],
+    "issuedAt": "2025-12-18T08:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-25-00401-schedule.pdf",
+        "generatedAt": "2025-12-18T08:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-25-00401-policy.pdf",
+        "generatedAt": "2025-12-18T08:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-25-00401-certificate.pdf",
+        "generatedAt": "2025-12-18T08:05:41Z",
+        "dmvicRef": "IIB/2025/8528319"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-25-00401-debit-note.pdf",
+        "generatedAt": "2025-12-18T08:05:41Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2025-12-18T08:05:41Z",
+    "updatedAt": "2025-12-18T08:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00402",
+    "caseId": null,
+    "customerId": "CUS-1004",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-05-12",
+    "periodTo": "2027-05-11",
+    "sumInsured": 290000,
+    "grossPremium": 23119,
+    "commission": 1858,
+    "netToInsurer": 21261,
+    "breakdown": {
+      "basicPremium": 10724,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 290000,
+        "idvBasis": {
+          "declaredValue": 1450000,
+          "ageYears": 11,
+          "depreciationRate": 0.8,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 11,
+        "rate": 0.03698,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹2,90,000 IDV × 3.698% (Private car, above 1,500 cc, over 10 years old)"
+      },
+      "idv": 290000,
+      "odPremium": 10456,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -268,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "engine_protect",
+          "label": "Engine protection",
+          "amount": 290,
+          "kind": "addon",
+          "ruleId": "MP-EXT-02"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 19592,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 3527,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 23119,
+      "commission": 1858,
+      "commissionRate": 0.0948,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 21261,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "registrationNo": "KCX 412G",
+      "make": "Toyota",
+      "model": "RAV4",
+      "bodyType": "SUV",
+      "yearOfManufacture": 2015,
+      "cubicCapacity": 2000,
+      "estimatedValue": 1450000,
+      "antiTheftDevice": "Tracker — Cartrack"
+    },
+    "limits": {
+      "idv": 290000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance",
+      "Engine protection"
+    ],
+    "issuedAt": "2026-05-11T08:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00402-schedule.pdf",
+        "generatedAt": "2026-05-11T08:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00402-policy.pdf",
+        "generatedAt": "2026-05-11T08:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00402-certificate.pdf",
+        "generatedAt": "2026-05-11T08:05:41Z",
+        "dmvicRef": "IIB/2026/8486469"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00402-debit-note.pdf",
+        "generatedAt": "2026-05-11T08:05:41Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-05-11T08:05:41Z",
+    "updatedAt": "2026-05-11T08:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00403",
+    "caseId": null,
+    "customerId": "CUS-1007",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "own_damage",
+    "periodFrom": "2026-07-01",
+    "periodTo": "2027-06-30",
+    "sumInsured": 96000,
+    "grossPremium": 3998,
+    "commission": 508,
+    "netToInsurer": 3490,
+    "breakdown": {
+      "basicPremium": 3388,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 96000,
+        "idvBasis": {
+          "declaredValue": 480000,
+          "ageYears": 15,
+          "depreciationRate": 0.8,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 15,
+        "rate": 0.03529,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹96,000 IDV × 3.529% (Private car, 1,000 to 1,500 cc, over 10 years old)"
+      },
+      "idv": 96000,
+      "odPremium": 3388,
+      "tpPremium": 0,
+      "cpaPremium": 0,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [],
+      "subtotal": 3388,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 610,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 3998,
+      "commission": 508,
+      "commissionRate": 0.1499,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 3490,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "registrationNo": "KCQ 118S",
+      "make": "Nissan",
+      "model": "Tiida",
+      "bodyType": "Hatchback",
+      "yearOfManufacture": 2011,
+      "cubicCapacity": 1500,
+      "estimatedValue": 480000,
+      "antiTheftDevice": null
+    },
+    "limits": {
+      "idv": 96000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [],
+    "issuedAt": "2026-06-30T08:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00403-schedule.pdf",
+        "generatedAt": "2026-06-30T08:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00403-policy.pdf",
+        "generatedAt": "2026-06-30T08:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00403-certificate.pdf",
+        "generatedAt": "2026-06-30T08:05:41Z",
+        "dmvicRef": "IIB/2026/8374474"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00403-debit-note.pdf",
+        "generatedAt": "2026-06-30T08:05:41Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-06-30T08:05:41Z",
+    "updatedAt": "2026-06-30T08:05:41Z"
+  },
+  {
+    "id": "P/MP/25/00404",
+    "caseId": null,
+    "customerId": "CUS-1003",
+    "organisationId": "ORG-SAVANNA",
+    "status": "lapsed",
+    "coverType": "comprehensive",
+    "periodFrom": "2025-10-24",
+    "periodTo": "2026-10-23",
+    "sumInsured": 138000,
+    "grossPremium": 16225,
+    "commission": 981,
+    "netToInsurer": 15244,
+    "breakdown": {
+      "basicPremium": 5103,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 138000,
+        "idvBasis": {
+          "declaredValue": 690000,
+          "ageYears": 15,
+          "depreciationRate": 0.8,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 15,
+        "rate": 0.03698,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹1,38,000 IDV × 3.698% (Private car, above 1,500 cc, over 10 years old)"
+      },
+      "idv": 138000,
+      "odPremium": 5103,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 13750,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 2475,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 16225,
+      "commission": 981,
+      "commissionRate": 0.0713,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 15244,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "registrationNo": "KCN 207P",
+      "make": "Toyota",
+      "model": "Premio",
+      "bodyType": "Saloon",
+      "yearOfManufacture": 2010,
+      "cubicCapacity": 1800,
+      "estimatedValue": 690000,
+      "antiTheftDevice": null
+    },
+    "limits": {
+      "idv": 138000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause"
+    ],
+    "issuedAt": "2025-10-23T08:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-25-00404-schedule.pdf",
+        "generatedAt": "2025-10-23T08:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-25-00404-policy.pdf",
+        "generatedAt": "2025-10-23T08:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-25-00404-certificate.pdf",
+        "generatedAt": "2025-10-23T08:05:41Z",
+        "dmvicRef": "IIB/2025/8392220"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-25-00404-debit-note.pdf",
+        "generatedAt": "2025-10-23T08:05:41Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2025-10-23T08:05:41Z",
+    "updatedAt": "2025-10-23T08:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00405",
+    "caseId": null,
+    "customerId": "CUS-1005",
+    "organisationId": "ORG-SAVANNA",
+    "status": "cancelled",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-04-02",
+    "periodTo": "2027-04-01",
+    "sumInsured": 150000,
+    "grossPremium": 16984,
+    "commission": 1078,
+    "netToInsurer": 15906,
+    "breakdown": {
+      "basicPremium": 5547,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 150000,
+        "idvBasis": {
+          "declaredValue": 750000,
+          "ageYears": 14,
+          "depreciationRate": 0.8,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 14,
+        "rate": 0.03698,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹1,50,000 IDV × 3.698% (Private car, above 1,500 cc, over 10 years old)"
+      },
+      "idv": 150000,
+      "odPremium": 5547,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 14393,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 2591,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 16984,
+      "commission": 1078,
+      "commissionRate": 0.0749,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 15906,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "registrationNo": "KCP 640K",
+      "make": "Toyota",
+      "model": "Corolla",
+      "bodyType": "Saloon",
+      "yearOfManufacture": 2012,
+      "cubicCapacity": 1600,
+      "estimatedValue": 750000,
+      "antiTheftDevice": null
+    },
+    "limits": {
+      "idv": 150000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-04-01T08:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00405-schedule.pdf",
+        "generatedAt": "2026-04-01T08:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00405-policy.pdf",
+        "generatedAt": "2026-04-01T08:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00405-certificate.pdf",
+        "generatedAt": "2026-04-01T08:05:41Z",
+        "dmvicRef": "IIB/2026/8950516"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00405-debit-note.pdf",
+        "generatedAt": "2026-04-01T08:05:41Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-04-01T08:05:41Z",
+    "updatedAt": "2026-04-01T08:05:41Z",
+    "cancellation": {
+      "reason": "Vehicle sold",
+      "effectiveDate": "2026-08-29",
+      "by": "USR-001"
+    }
+  },
+  {
+    "id": "P/LF/25/00001",
+    "caseId": null,
+    "customerId": "CUS-1001",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "education",
+    "periodFrom": "2025-12-23",
+    "periodTo": "2026-12-22",
+    "sumInsured": 1500000,
+    "grossPremium": 65835,
+    "commission": 15750,
+    "netToInsurer": 50085,
+    "breakdown": {
+      "basicPremium": 63000,
+      "basicBasis": {
+        "ratePerAnnum": 0.042
+      },
+      "loadings": [],
+      "ncd": null,
+      "extras": [],
+      "subtotal": 63000,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (4.5%)",
+          "amount": 2835,
+          "ruleId": "IN-GST-02",
+          "rate": 0.045
+        }
+      ],
+      "totalPayable": 65835,
+      "commission": 15750,
+      "commissionRate": 0.25,
+      "netToInsurer": 50085,
+      "currency": "INR"
+    },
+    "life": {
+      "planType": "education",
+      "sumAssured": 1500000,
+      "termYears": 12,
+      "premiumFrequency": "annual",
+      "beneficiaries": [
+        {
+          "fullName": "Aarav Chauhan",
+          "relationship": "Child",
+          "share": 100
+        }
+      ]
+    },
+    "limits": {},
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2025-12-22T00:00:00Z",
+    "issuedBy": "USR-003",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-25-00001-schedule.pdf",
+        "generatedAt": "2025-12-22T00:00:00Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-25-00001-policy.pdf",
+        "generatedAt": "2025-12-22T00:00:00Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-25-00001-certificate.pdf",
+        "generatedAt": "2025-12-22T00:00:00Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-25-00001-debit-note.pdf",
+        "generatedAt": "2025-12-22T00:00:00Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2025-12-22T00:00:00Z",
+    "updatedAt": "2025-12-22T00:00:00Z"
+  },
+  {
+    "id": "P/LF/26/00002",
+    "caseId": null,
+    "customerId": "CUS-1002",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "whole_life",
+    "periodFrom": "2026-02-06",
+    "periodTo": "2027-02-05",
+    "sumInsured": 3000000,
+    "grossPremium": 47025,
+    "commission": 11250,
+    "netToInsurer": 35775,
+    "breakdown": {
+      "basicPremium": 45000,
+      "basicBasis": {
+        "ratePerAnnum": 0.015
+      },
+      "loadings": [],
+      "ncd": null,
+      "extras": [],
+      "subtotal": 45000,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (4.5%)",
+          "amount": 2025,
+          "ruleId": "IN-GST-02",
+          "rate": 0.045
+        }
+      ],
+      "totalPayable": 47025,
+      "commission": 11250,
+      "commissionRate": 0.25,
+      "netToInsurer": 35775,
+      "currency": "INR"
+    },
+    "life": {
+      "planType": "whole_life",
+      "sumAssured": 3000000,
+      "termYears": null,
+      "premiumFrequency": "annual",
+      "beneficiaries": [
+        {
+          "fullName": "Peter Kamau",
+          "relationship": "Spouse",
+          "share": 100
+        }
+      ]
+    },
+    "limits": {},
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2026-02-05T00:00:00Z",
+    "issuedBy": "USR-003",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-26-00002-schedule.pdf",
+        "generatedAt": "2026-02-05T00:00:00Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-26-00002-policy.pdf",
+        "generatedAt": "2026-02-05T00:00:00Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-26-00002-certificate.pdf",
+        "generatedAt": "2026-02-05T00:00:00Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-26-00002-debit-note.pdf",
+        "generatedAt": "2026-02-05T00:00:00Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-02-05T00:00:00Z",
+    "updatedAt": "2026-02-05T00:00:00Z"
+  },
+  {
+    "id": "P/LF/25/00003",
+    "caseId": null,
+    "customerId": "CUS-1003",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "endowment",
+    "periodFrom": "2025-12-10",
+    "periodTo": "2026-12-09",
+    "sumInsured": 2500000,
+    "grossPremium": 122788,
+    "commission": 29375,
+    "netToInsurer": 93413,
+    "breakdown": {
+      "basicPremium": 117500,
+      "basicBasis": {
+        "ratePerAnnum": 0.047
+      },
+      "loadings": [],
+      "ncd": null,
+      "extras": [],
+      "subtotal": 117500,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (4.5%)",
+          "amount": 5288,
+          "ruleId": "IN-GST-02",
+          "rate": 0.045
+        }
+      ],
+      "totalPayable": 122788,
+      "commission": 29375,
+      "commissionRate": 0.25,
+      "netToInsurer": 93413,
+      "currency": "INR"
+    },
+    "life": {
+      "planType": "endowment",
+      "sumAssured": 2500000,
+      "termYears": 15,
+      "premiumFrequency": "quarterly",
+      "beneficiaries": [
+        {
+          "fullName": "Grace Odhiambo",
+          "relationship": "Spouse",
+          "share": 100
+        }
+      ]
+    },
+    "limits": {},
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2025-12-09T00:00:00Z",
+    "issuedBy": "USR-003",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-25-00003-schedule.pdf",
+        "generatedAt": "2025-12-09T00:00:00Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-25-00003-policy.pdf",
+        "generatedAt": "2025-12-09T00:00:00Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-25-00003-certificate.pdf",
+        "generatedAt": "2025-12-09T00:00:00Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-25-00003-debit-note.pdf",
+        "generatedAt": "2025-12-09T00:00:00Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2025-12-09T00:00:00Z",
+    "updatedAt": "2025-12-09T00:00:00Z"
+  },
+  {
+    "id": "P/LF/26/00004",
+    "caseId": null,
+    "customerId": "CUS-1004",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "term",
+    "periodFrom": "2026-06-16",
+    "periodTo": "2027-06-15",
+    "sumInsured": 4000000,
+    "grossPremium": 6608,
+    "commission": 1400,
+    "netToInsurer": 5208,
+    "breakdown": {
+      "basicPremium": 5600,
+      "basicBasis": {
+        "ratePerAnnum": 0.0014
+      },
+      "loadings": [],
+      "ncd": null,
+      "extras": [],
+      "subtotal": 5600,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 1008,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 6608,
+      "commission": 1400,
+      "commissionRate": 0.25,
+      "netToInsurer": 5208,
+      "currency": "INR"
+    },
+    "life": {
+      "planType": "term",
+      "sumAssured": 4000000,
+      "termYears": 15,
+      "premiumFrequency": "monthly",
+      "beneficiaries": [
+        {
+          "fullName": "Ali Hassan",
+          "relationship": "Spouse",
+          "share": 100
+        }
+      ]
+    },
+    "limits": {},
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2026-06-15T00:00:00Z",
+    "issuedBy": "USR-003",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-26-00004-schedule.pdf",
+        "generatedAt": "2026-06-15T00:00:00Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-26-00004-policy.pdf",
+        "generatedAt": "2026-06-15T00:00:00Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-26-00004-certificate.pdf",
+        "generatedAt": "2026-06-15T00:00:00Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-26-00004-debit-note.pdf",
+        "generatedAt": "2026-06-15T00:00:00Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-06-15T00:00:00Z",
+    "updatedAt": "2026-06-15T00:00:00Z"
+  },
+  {
+    "id": "P/LF/25/00005",
+    "caseId": null,
+    "customerId": "CUS-1005",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "lapsed",
+    "coverType": "term",
+    "periodFrom": "2025-11-08",
+    "periodTo": "2026-11-07",
+    "sumInsured": 8000000,
+    "grossPremium": 13216,
+    "commission": 2800,
+    "netToInsurer": 10416,
+    "breakdown": {
+      "basicPremium": 11200,
+      "basicBasis": {
+        "ratePerAnnum": 0.0014
+      },
+      "loadings": [],
+      "ncd": null,
+      "extras": [],
+      "subtotal": 11200,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 2016,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 13216,
+      "commission": 2800,
+      "commissionRate": 0.25,
+      "netToInsurer": 10416,
+      "currency": "INR"
+    },
+    "life": {
+      "planType": "term",
+      "sumAssured": 8000000,
+      "termYears": 25,
+      "premiumFrequency": "monthly",
+      "beneficiaries": [
+        {
+          "fullName": "Ruth Langat",
+          "relationship": "Spouse",
+          "share": 60
+        },
+        {
+          "fullName": "Kevin Langat",
+          "relationship": "Child",
+          "share": 40
+        }
+      ]
+    },
+    "limits": {},
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2025-11-07T00:00:00Z",
+    "issuedBy": "USR-003",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-25-00005-schedule.pdf",
+        "generatedAt": "2025-11-07T00:00:00Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-25-00005-policy.pdf",
+        "generatedAt": "2025-11-07T00:00:00Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-25-00005-certificate.pdf",
+        "generatedAt": "2025-11-07T00:00:00Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-25-00005-debit-note.pdf",
+        "generatedAt": "2025-11-07T00:00:00Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2025-11-07T00:00:00Z",
+    "updatedAt": "2025-11-07T00:00:00Z"
+  },
+  {
+    "id": "P/LF/26/00006",
+    "caseId": null,
+    "customerId": "CUS-1006",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "funeral",
+    "periodFrom": "2026-03-28",
+    "periodTo": "2027-03-27",
+    "sumInsured": 500000,
+    "grossPremium": 3540,
+    "commission": 750,
+    "netToInsurer": 2790,
+    "breakdown": {
+      "basicPremium": 3000,
+      "basicBasis": {
+        "ratePerAnnum": 0.006
+      },
+      "loadings": [],
+      "ncd": null,
+      "extras": [],
+      "subtotal": 3000,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 540,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 3540,
+      "commission": 750,
+      "commissionRate": 0.25,
+      "netToInsurer": 2790,
+      "currency": "INR"
+    },
+    "life": {
+      "planType": "funeral",
+      "sumAssured": 500000,
+      "termYears": null,
+      "premiumFrequency": "monthly",
+      "beneficiaries": [
+        {
+          "fullName": "Janet Ouma",
+          "relationship": "Parent",
+          "share": 100
+        }
+      ]
+    },
+    "limits": {},
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2026-03-27T00:00:00Z",
+    "issuedBy": "USR-003",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-26-00006-schedule.pdf",
+        "generatedAt": "2026-03-27T00:00:00Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-26-00006-policy.pdf",
+        "generatedAt": "2026-03-27T00:00:00Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-26-00006-certificate.pdf",
+        "generatedAt": "2026-03-27T00:00:00Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-26-00006-debit-note.pdf",
+        "generatedAt": "2026-03-27T00:00:00Z"
+      }
+    },
+    "debitNoteId": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "core_migration",
+    "seeded": true,
+    "createdAt": "2026-03-27T00:00:00Z",
+    "updatedAt": "2026-03-27T00:00:00Z"
+  },
+  {
+    "id": "P/MP/26/00406",
+    "caseId": "SUB-2026-004103",
+    "customerId": "CUS-1002",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-09-24",
+    "periodTo": "2027-09-23",
+    "sumInsured": 287500,
+    "grossPremium": 16552,
+    "commission": 1583,
+    "netToInsurer": 14969,
+    "breakdown": {
+      "basicPremium": 9910,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 287500,
+        "idvBasis": {
+          "declaredValue": 1150000,
+          "ageYears": 10,
+          "depreciationRate": 0.75,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 10,
+        "rate": 0.03447,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹2,87,500 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 287500,
+      "odPremium": 9662,
+      "tpPremium": 3416,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -248,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+          "amount": 3416,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 14027,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 2525,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 16552,
+      "commission": 1583,
+      "commissionRate": 0.1129,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 14969,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KCY 118B",
+      "make": "Toyota",
+      "model": "Axio",
+      "bodyType": "Saloon",
+      "engineNo": "TO16-9168322",
+      "chassisNo": "AXI832-6089414",
+      "yearOfManufacture": 2016,
+      "cubicCapacity": 1500,
+      "seatingCapacity": 5,
+      "estimatedValue": 1150000,
+      "antiTheftDevice": "Tracker — Cartrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 287500,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-09-21T04:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00406-schedule.pdf",
+        "generatedAt": "2026-09-21T04:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00406-policy.pdf",
+        "generatedAt": "2026-09-21T04:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00406-certificate.pdf",
+        "generatedAt": "2026-09-21T04:05:41Z",
+        "dmvicRef": "IIB/2026/8847753"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00406-debit-note.pdf",
+        "generatedAt": "2026-09-21T04:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10920",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-09-21T04:05:41Z",
+    "updatedAt": "2026-09-21T04:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00407",
+    "caseId": "SUB-2026-004104",
+    "customerId": "CUS-1003",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-09-30",
+    "periodTo": "2027-09-29",
+    "sumInsured": 822500,
+    "grossPremium": 48787,
+    "commission": 5121,
+    "netToInsurer": 43666,
+    "breakdown": {
+      "basicPremium": 29709,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 822500,
+        "idvBasis": {
+          "declaredValue": 2350000,
+          "ageYears": 8,
+          "depreciationRate": 0.65,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 8,
+        "rate": 0.03612,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹8,22,500 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 822500,
+      "odPremium": 29209,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 3290,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 41345,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 7442,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 48787,
+      "commission": 5121,
+      "commissionRate": 0.1239,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 43666,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDB 642K",
+      "make": "Subaru",
+      "model": "Forester",
+      "bodyType": "SUV",
+      "engineNo": "SU18-1039581",
+      "chassisNo": "FOR285-9097746",
+      "yearOfManufacture": 2018,
+      "cubicCapacity": 2000,
+      "seatingCapacity": 5,
+      "estimatedValue": 2350000,
+      "antiTheftDevice": "Tracker — Ctrack",
+      "overnightParking": "compound",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 822500,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Zero depreciation",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-09-27T04:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00407-schedule.pdf",
+        "generatedAt": "2026-09-27T04:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00407-policy.pdf",
+        "generatedAt": "2026-09-27T04:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00407-certificate.pdf",
+        "generatedAt": "2026-09-27T04:05:41Z",
+        "dmvicRef": "IIB/2026/8905026"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00407-debit-note.pdf",
+        "generatedAt": "2026-09-27T04:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10921",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-09-27T04:05:41Z",
+    "updatedAt": "2026-09-27T04:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00408",
+    "caseId": "SUB-2026-004105",
+    "customerId": "CUS-1001",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-10-06",
+    "periodTo": "2027-10-05",
+    "sumInsured": 1060000,
+    "grossPremium": 61281,
+    "commission": 6709,
+    "netToInsurer": 54572,
+    "breakdown": {
+      "basicPremium": 38287,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 1060000,
+        "idvBasis": {
+          "declaredValue": 2650000,
+          "ageYears": 7,
+          "depreciationRate": 0.6,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 7,
+        "rate": 0.03612,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹10,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 1060000,
+      "odPremium": 37787,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 4240,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "engine_protect",
+          "label": "Engine protection",
+          "amount": 1060,
+          "kind": "addon",
+          "ruleId": "MP-EXT-02"
+        },
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 51933,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 9348,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 61281,
+      "commission": 6709,
+      "commissionRate": 0.1292,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 54572,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDA 771P",
+      "make": "Mazda",
+      "model": "CX-5",
+      "bodyType": "SUV",
+      "engineNo": "MA19-4450568",
+      "chassisNo": "CX-567-4875879",
+      "yearOfManufacture": 2019,
+      "cubicCapacity": 2000,
+      "seatingCapacity": 5,
+      "estimatedValue": 2650000,
+      "antiTheftDevice": "Tracker — Cartrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 1060000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Zero depreciation",
+      "Engine protection",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-10-03T07:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00408-schedule.pdf",
+        "generatedAt": "2026-10-03T07:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00408-policy.pdf",
+        "generatedAt": "2026-10-03T07:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00408-certificate.pdf",
+        "generatedAt": "2026-10-03T07:05:41Z",
+        "dmvicRef": "IIB/2026/8868213"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00408-debit-note.pdf",
+        "generatedAt": "2026-10-03T07:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10922",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-10-03T07:05:41Z",
+    "updatedAt": "2026-10-03T07:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00409",
+    "caseId": "SUB-2026-004106",
+    "customerId": "CUS-1004",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "own_damage",
+    "periodFrom": "2026-10-12",
+    "periodTo": "2027-10-11",
+    "sumInsured": 130000,
+    "grossPremium": 5414,
+    "commission": 688,
+    "netToInsurer": 4726,
+    "breakdown": {
+      "basicPremium": 4588,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 130000,
+        "idvBasis": {
+          "declaredValue": 650000,
+          "ageYears": 13,
+          "depreciationRate": 0.8,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 13,
+        "rate": 0.03529,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹1,30,000 IDV × 3.529% (Private car, 1,000 to 1,500 cc, over 10 years old)"
+      },
+      "idv": 130000,
+      "odPremium": 4588,
+      "tpPremium": 0,
+      "cpaPremium": 0,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [],
+      "subtotal": 4588,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 826,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 5414,
+      "commission": 688,
+      "commissionRate": 0.15,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 4726,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KCR 509W",
+      "make": "Nissan",
+      "model": "Note",
+      "bodyType": "Hatchback",
+      "engineNo": "NI13-4005111",
+      "chassisNo": "NOT243-6956542",
+      "yearOfManufacture": 2013,
+      "cubicCapacity": 1200,
+      "seatingCapacity": 5,
+      "estimatedValue": 650000,
+      "antiTheftDevice": null,
+      "overnightParking": "compound",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 130000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [],
+    "issuedAt": "2026-10-09T05:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00409-schedule.pdf",
+        "generatedAt": "2026-10-09T05:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00409-policy.pdf",
+        "generatedAt": "2026-10-09T05:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00409-certificate.pdf",
+        "generatedAt": "2026-10-09T05:05:41Z",
+        "dmvicRef": "IIB/2026/8783951"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00409-debit-note.pdf",
+        "generatedAt": "2026-10-09T05:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10923",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-10-09T05:05:41Z",
+    "updatedAt": "2026-10-09T05:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00410",
+    "caseId": "SUB-2026-004107",
+    "customerId": "CUS-1005",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-10-17",
+    "periodTo": "2027-10-16",
+    "sumInsured": 1440000,
+    "grossPremium": 81419,
+    "commission": 9269,
+    "netToInsurer": 72150,
+    "breakdown": {
+      "basicPremium": 52013,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 1440000,
+        "idvBasis": {
+          "declaredValue": 4800000,
+          "ageYears": 9,
+          "depreciationRate": 0.7,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 9,
+        "rate": 0.03612,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹14,40,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 1440000,
+      "odPremium": 51513,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 5760,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "engine_protect",
+          "label": "Engine protection",
+          "amount": 1440,
+          "kind": "addon",
+          "ruleId": "MP-EXT-02"
+        },
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "consumables",
+          "label": "Consumables",
+          "amount": 1440,
+          "kind": "addon",
+          "ruleId": "MP-EXT-04"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 68999,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 12420,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 81419,
+      "commission": 9269,
+      "commissionRate": 0.1343,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 72150,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDC 233Q",
+      "make": "Toyota",
+      "model": "Land Cruiser Prado",
+      "bodyType": "SUV",
+      "engineNo": "TO17-8872607",
+      "chassisNo": "LAN520-8266276",
+      "yearOfManufacture": 2017,
+      "cubicCapacity": 2800,
+      "seatingCapacity": 5,
+      "estimatedValue": 4800000,
+      "antiTheftDevice": "Tracker — Cartrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 1440000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Zero depreciation",
+      "Engine protection",
+      "Roadside assistance",
+      "Consumables"
+    ],
+    "issuedAt": "2026-10-14T07:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00410-schedule.pdf",
+        "generatedAt": "2026-10-14T07:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00410-policy.pdf",
+        "generatedAt": "2026-10-14T07:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00410-certificate.pdf",
+        "generatedAt": "2026-10-14T07:05:41Z",
+        "dmvicRef": "IIB/2026/8602951"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00410-debit-note.pdf",
+        "generatedAt": "2026-10-14T07:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10924",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-10-14T07:05:41Z",
+    "updatedAt": "2026-10-14T07:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00411",
+    "caseId": "SUB-2026-004108",
+    "customerId": "CUS-1006",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-10-23",
+    "periodTo": "2027-10-22",
+    "sumInsured": 665000,
+    "grossPremium": 29456,
+    "commission": 3224,
+    "netToInsurer": 26232,
+    "breakdown": {
+      "basicPremium": 22923,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 665000,
+        "idvBasis": {
+          "declaredValue": 1900000,
+          "ageYears": 8,
+          "depreciationRate": 0.65,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 8,
+        "rate": 0.03447,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹6,65,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 665000,
+      "odPremium": 17938,
+      "tpPremium": 3416,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 1,
+        "rate": 0.2,
+        "amount": 4485,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 2660,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+          "amount": 3416,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 24963,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 4493,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 29456,
+      "commission": 3224,
+      "commissionRate": 0.1292,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 26232,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDE 905M",
+      "make": "Honda",
+      "model": "Vezel",
+      "bodyType": "SUV",
+      "engineNo": "HO18-3377007",
+      "chassisNo": "VEZ468-7385879",
+      "yearOfManufacture": 2018,
+      "cubicCapacity": 1500,
+      "seatingCapacity": 5,
+      "estimatedValue": 1900000,
+      "antiTheftDevice": "Tracker — Ctrack",
+      "overnightParking": "compound",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 665000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance",
+      "Zero depreciation"
+    ],
+    "issuedAt": "2026-10-20T02:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00411-schedule.pdf",
+        "generatedAt": "2026-10-20T02:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00411-policy.pdf",
+        "generatedAt": "2026-10-20T02:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00411-certificate.pdf",
+        "generatedAt": "2026-10-20T02:05:41Z",
+        "dmvicRef": "IIB/2026/8718527"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00411-debit-note.pdf",
+        "generatedAt": "2026-10-20T02:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10925",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-10-20T02:05:41Z",
+    "updatedAt": "2026-10-20T02:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00412",
+    "caseId": "SUB-2026-004109",
+    "customerId": "CUS-1007",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "third_party",
+    "periodFrom": "2026-10-30",
+    "periodTo": "2027-10-29",
+    "sumInsured": 0,
+    "grossPremium": 4916,
+    "commission": 104,
+    "netToInsurer": 4812,
+    "breakdown": {
+      "basicPremium": 0,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 0,
+        "idvBasis": null,
+        "ageYears": 14
+      },
+      "idv": 0,
+      "odPremium": 0,
+      "tpPremium": 3416,
+      "cpaPremium": 750,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+          "amount": 3416,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 4166,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 750,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 4916,
+      "commission": 104,
+      "commissionRate": 0.025,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 4812,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KCS 377D",
+      "make": "Toyota",
+      "model": "Probox",
+      "bodyType": "Station Wagon",
+      "engineNo": "TO12-2590711",
+      "chassisNo": "PRO858-9655824",
+      "yearOfManufacture": 2012,
+      "cubicCapacity": 1500,
+      "seatingCapacity": 5,
+      "estimatedValue": 520000,
+      "antiTheftDevice": null,
+      "overnightParking": "compound",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {},
+    "clauses": [],
+    "issuedAt": "2026-10-27T07:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00412-schedule.pdf",
+        "generatedAt": "2026-10-27T07:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00412-policy.pdf",
+        "generatedAt": "2026-10-27T07:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00412-certificate.pdf",
+        "generatedAt": "2026-10-27T07:05:41Z",
+        "dmvicRef": "IIB/2026/8437994"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00412-debit-note.pdf",
+        "generatedAt": "2026-10-27T07:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10926",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-10-27T07:05:41Z",
+    "updatedAt": "2026-10-27T07:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00413",
+    "caseId": "SUB-2026-004110",
+    "customerId": "CUS-1008",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-11-17",
+    "periodTo": "2027-11-16",
+    "sumInsured": 540000,
+    "grossPremium": 26969,
+    "commission": 2907,
+    "netToInsurer": 24062,
+    "breakdown": {
+      "basicPremium": 18614,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 540000,
+        "idvBasis": {
+          "declaredValue": 1350000,
+          "ageYears": 7,
+          "depreciationRate": 0.6,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 7,
+        "rate": 0.03447,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹5,40,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 540000,
+      "odPremium": 18149,
+      "tpPremium": 3416,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -465,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "engine_protect",
+          "label": "Engine protection",
+          "amount": 540,
+          "kind": "addon",
+          "ruleId": "MP-EXT-02"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+          "amount": 3416,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 22855,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 4114,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 26969,
+      "commission": 2907,
+      "commissionRate": 0.1272,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 24062,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDF 148A",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "bodyType": "Hatchback",
+      "engineNo": "VO19-2322803",
+      "chassisNo": "POL321-7963603",
+      "yearOfManufacture": 2019,
+      "cubicCapacity": 1400,
+      "seatingCapacity": 5,
+      "estimatedValue": 1350000,
+      "antiTheftDevice": "Tracker — Cartrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 540000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Engine protection"
+    ],
+    "issuedAt": "2026-11-14T02:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00413-schedule.pdf",
+        "generatedAt": "2026-11-14T02:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00413-policy.pdf",
+        "generatedAt": "2026-11-14T02:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00413-certificate.pdf",
+        "generatedAt": "2026-11-14T02:05:41Z",
+        "dmvicRef": "IIB/2026/8054540"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00413-debit-note.pdf",
+        "generatedAt": "2026-11-14T02:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10927",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-11-14T02:05:41Z",
+    "updatedAt": "2026-11-14T02:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00414",
+    "caseId": "SUB-2026-004111",
+    "customerId": "CUS-1009",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-11-20",
+    "periodTo": "2027-11-19",
+    "sumInsured": 1950000,
+    "grossPremium": 98207,
+    "commission": 11403,
+    "netToInsurer": 86804,
+    "breakdown": {
+      "basicPremium": 67080,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 1950000,
+        "idvBasis": {
+          "declaredValue": 3900000,
+          "ageYears": 5,
+          "depreciationRate": 0.5,
+          "agreedValue": false,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 5,
+        "rate": 0.0344,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹19,50,000 IDV × 3.440% (Private car, above 1,500 cc, up to 5 years old)"
+      },
+      "idv": 1950000,
+      "odPremium": 66580,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 7800,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 83226,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 14981,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 98207,
+      "commission": 11403,
+      "commissionRate": 0.137,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 86804,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDG 761C",
+      "make": "Toyota",
+      "model": "Hilux Double Cab",
+      "bodyType": "Pick-up",
+      "engineNo": "TO21-4032786",
+      "chassisNo": "HIL881-8720348",
+      "yearOfManufacture": 2021,
+      "cubicCapacity": 2400,
+      "seatingCapacity": 5,
+      "estimatedValue": 3900000,
+      "antiTheftDevice": "Tracker — Cartrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 1950000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Zero depreciation",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-11-17T05:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00414-schedule.pdf",
+        "generatedAt": "2026-11-17T05:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00414-policy.pdf",
+        "generatedAt": "2026-11-17T05:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00414-certificate.pdf",
+        "generatedAt": "2026-11-17T05:05:41Z",
+        "dmvicRef": "IIB/2026/8780377"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00414-debit-note.pdf",
+        "generatedAt": "2026-11-17T05:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10928",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-11-17T05:05:41Z",
+    "updatedAt": "2026-11-17T05:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00415",
+    "caseId": "SUB-2026-004112",
+    "customerId": "CUS-1002",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-11-23",
+    "periodTo": "2027-11-22",
+    "sumInsured": 441000,
+    "grossPremium": 23088,
+    "commission": 2414,
+    "netToInsurer": 20674,
+    "breakdown": {
+      "basicPremium": 15201,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 441000,
+        "idvBasis": {
+          "declaredValue": 980000,
+          "ageYears": 6,
+          "depreciationRate": 0.55,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 6,
+        "rate": 0.03447,
+        "odBand": "1,000 to 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹4,41,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 441000,
+      "odPremium": 15201,
+      "tpPremium": 3416,
+      "cpaPremium": 750,
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+          "amount": 3416,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 19566,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 3522,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 23088,
+      "commission": 2414,
+      "commissionRate": 0.1234,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 20674,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDH 220J",
+      "make": "Suzuki",
+      "model": "Swift",
+      "bodyType": "Hatchback",
+      "engineNo": "SU20-5013683",
+      "chassisNo": "SWI142-1203273",
+      "yearOfManufacture": 2020,
+      "cubicCapacity": 1200,
+      "seatingCapacity": 5,
+      "estimatedValue": 980000,
+      "antiTheftDevice": null,
+      "overnightParking": "compound",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 441000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹1,000 per claim",
+      "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-11-20T07:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00415-schedule.pdf",
+        "generatedAt": "2026-11-20T07:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00415-policy.pdf",
+        "generatedAt": "2026-11-20T07:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00415-certificate.pdf",
+        "generatedAt": "2026-11-20T07:05:41Z",
+        "dmvicRef": "IIB/2026/8131781"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00415-debit-note.pdf",
+        "generatedAt": "2026-11-20T07:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10929",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-11-20T07:05:41Z",
+    "updatedAt": "2026-11-20T07:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00416",
+    "caseId": "SUB-2026-004113",
+    "customerId": "CUS-1003",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-11-26",
+    "periodTo": "2027-11-25",
+    "sumInsured": 960000,
+    "grossPremium": 56429,
+    "commission": 6092,
+    "netToInsurer": 50337,
+    "breakdown": {
+      "basicPremium": 34675,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 960000,
+        "idvBasis": {
+          "declaredValue": 3200000,
+          "ageYears": 9,
+          "depreciationRate": 0.7,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 9,
+        "rate": 0.03612,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹9,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 960000,
+      "odPremium": 34175,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 3840,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "engine_protect",
+          "label": "Engine protection",
+          "amount": 960,
+          "kind": "addon",
+          "ruleId": "MP-EXT-02"
+        },
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 47821,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 8608,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 56429,
+      "commission": 6092,
+      "commissionRate": 0.1274,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 50337,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDK 554F",
+      "make": "Mercedes-Benz",
+      "model": "C200",
+      "bodyType": "Saloon",
+      "engineNo": "ME17-2220408",
+      "chassisNo": "C20640-4762418",
+      "yearOfManufacture": 2017,
+      "cubicCapacity": 2000,
+      "seatingCapacity": 5,
+      "estimatedValue": 3200000,
+      "antiTheftDevice": "Tracker — Ctrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 960000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Zero depreciation",
+      "Engine protection",
+      "Roadside assistance"
+    ],
+    "issuedAt": "2026-11-23T04:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00416-schedule.pdf",
+        "generatedAt": "2026-11-23T04:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00416-policy.pdf",
+        "generatedAt": "2026-11-23T04:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00416-certificate.pdf",
+        "generatedAt": "2026-11-23T04:05:41Z",
+        "dmvicRef": "IIB/2026/8308588"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00416-debit-note.pdf",
+        "generatedAt": "2026-11-23T04:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10930",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-11-23T04:05:41Z",
+    "updatedAt": "2026-11-23T04:05:41Z"
+  },
+  {
+    "id": "P/MP/26/00417",
+    "caseId": "SUB-2026-004114",
+    "customerId": "CUS-1005",
+    "organisationId": "ORG-SAVANNA",
+    "status": "active",
+    "coverType": "comprehensive",
+    "periodFrom": "2026-11-28",
+    "periodTo": "2027-11-27",
+    "sumInsured": 735000,
+    "grossPremium": 44644,
+    "commission": 4594,
+    "netToInsurer": 40050,
+    "breakdown": {
+      "basicPremium": 26548,
+      "basicBasis": {
+        "vehicleType": "four_wheeler",
+        "classLabel": "Private car",
+        "classRuleId": "MP-CLASS-01",
+        "idv": 735000,
+        "idvBasis": {
+          "declaredValue": 2100000,
+          "ageYears": 8,
+          "depreciationRate": 0.65,
+          "agreedValue": true,
+          "ruleId": "MP-IDV-01"
+        },
+        "ageYears": 8,
+        "rate": 0.03612,
+        "odBand": "above 1,500 cc",
+        "ruleId": "MP-RATE-01",
+        "working": "₹7,35,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+      },
+      "idv": 735000,
+      "odPremium": 26048,
+      "tpPremium": 7897,
+      "cpaPremium": 750,
+      "loadings": [
+        {
+          "key": "antiTheftDiscount",
+          "label": "Anti-theft device discount (2.5%, at most ₹500)",
+          "rate": -0.025,
+          "amount": -500,
+          "ruleId": "MP-LOAD-01"
+        }
+      ],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0,
+        "ruleId": "MP-NCD-01",
+        "label": "No Claim Bonus"
+      },
+      "extras": [
+        {
+          "key": "rsa",
+          "label": "Roadside assistance",
+          "amount": 199,
+          "kind": "addon",
+          "ruleId": "MP-EXT-03"
+        },
+        {
+          "key": "zero_dep",
+          "label": "Zero depreciation",
+          "amount": 2940,
+          "kind": "addon",
+          "ruleId": "MP-EXT-01"
+        },
+        {
+          "key": "third_party",
+          "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+          "amount": 7897,
+          "kind": "liability",
+          "ruleId": "MP-RATE-03"
+        },
+        {
+          "key": "cpa",
+          "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+          "amount": 750,
+          "kind": "liability",
+          "ruleId": "MP-CPA-01"
+        }
+      ],
+      "subtotal": 37834,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 6810,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 44644,
+      "commission": 4594,
+      "commissionRate": 0.1214,
+      "commissionBasis": {
+        "odRate": 0.15,
+        "tpRate": 0.025,
+        "ruleId": "MP-COMM-01",
+        "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+      },
+      "netToInsurer": 40050,
+      "notes": [],
+      "currency": "INR"
+    },
+    "vehicle": {
+      "vehicleType": "four_wheeler",
+      "registrationNo": "KDL 019R",
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "bodyType": "SUV",
+      "engineNo": "MI18-2051542",
+      "chassisNo": "OUT384-6592692",
+      "yearOfManufacture": 2018,
+      "cubicCapacity": 2000,
+      "seatingCapacity": 5,
+      "estimatedValue": 2100000,
+      "antiTheftDevice": "Tracker — Cartrack",
+      "overnightParking": "locked_garage",
+      "isLeftHandDrive": false,
+      "financierInterest": null
+    },
+    "limits": {
+      "idv": 735000,
+      "thirdPartyProperty": 750000,
+      "thirdPartyInjury": "Unlimited",
+      "ownerDriverPA": 1500000
+    },
+    "excesses": {
+      "compulsoryDeductible": "₹2,000 per claim",
+      "partsDepreciation": "Waived (zero depreciation)"
+    },
+    "clauses": [
+      "Agreed value clause",
+      "Roadside assistance",
+      "Zero depreciation"
+    ],
+    "issuedAt": "2026-11-25T03:05:41Z",
+    "issuedBy": "USR-003",
+    "product": "MOTOR_PRIVATE",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-MP-26-00417-schedule.pdf",
+        "generatedAt": "2026-11-25T03:05:41Z"
+      },
+      "policy": {
+        "path": "generated/P-MP-26-00417-policy.pdf",
+        "generatedAt": "2026-11-25T03:05:41Z"
+      },
+      "certificate": {
+        "path": "generated/P-MP-26-00417-certificate.pdf",
+        "generatedAt": "2026-11-25T03:05:41Z",
+        "dmvicRef": "IIB/2026/8358551"
+      },
+      "debitNote": {
+        "path": "generated/P-MP-26-00417-debit-note.pdf",
+        "generatedAt": "2026-11-25T03:05:41Z"
+      }
+    },
+    "debitNoteId": "DN-26-10931",
+    "renewalOf": null,
+    "endorsements": [],
+    "wordingSource": "seeded",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-11-25T03:05:41Z",
+    "updatedAt": "2026-11-25T03:05:41Z"
+  }
+]

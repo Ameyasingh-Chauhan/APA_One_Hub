@@ -1,0 +1,162 @@
+[
+  {
+    "id": "SR-00314",
+    "raisedBy": "USR-001",
+    "organisationId": "ORG-SAVANNA",
+    "category": "query",
+    "subject": "Debit note shows wrong period",
+    "description": "The debit note for this policy shows the period starting a day early.",
+    "relatedType": "policy",
+    "relatedId": "P/MP/26/00407",
+    "attachmentDocumentIds": [],
+    "status": "open",
+    "assignedTeam": "underwriting",
+    "slaHours": 24,
+    "slaBreached": true,
+    "replies": [],
+    "resolutionNote": null,
+    "satisfaction": null,
+    "createdAt": "2026-11-26T02:05:41Z",
+    "updatedAt": "2026-11-26T04:05:41Z",
+    "closedAt": null,
+    "seeded": true
+  },
+  {
+    "id": "SR-00315",
+    "raisedBy": "USR-001",
+    "organisationId": "ORG-SAVANNA",
+    "category": "correction",
+    "subject": "Correct engine number on certificate",
+    "description": "Customer reports a transposed digit in the engine number.",
+    "relatedType": "policy",
+    "relatedId": "P/MP/26/00410",
+    "attachmentDocumentIds": [],
+    "status": "in_progress",
+    "assignedTeam": "underwriting",
+    "slaHours": 24,
+    "slaBreached": false,
+    "replies": [
+      {
+        "at": "2026-11-27T04:05:41Z",
+        "byUserId": null,
+        "body": "Thanks — we're looking into this and will update you shortly.",
+        "internal": false
+      }
+    ],
+    "resolutionNote": null,
+    "satisfaction": null,
+    "createdAt": "2026-11-27T02:05:41Z",
+    "updatedAt": "2026-11-27T04:05:41Z",
+    "closedAt": null,
+    "seeded": true
+  },
+  {
+    "id": "SR-00316",
+    "raisedBy": "USR-001",
+    "organisationId": "ORG-SAVANNA",
+    "category": "document_request",
+    "subject": "Duplicate motor certificate",
+    "description": "Customer lost the original certificate; please reissue.",
+    "relatedType": "policy",
+    "relatedId": "P/MP/26/00406",
+    "attachmentDocumentIds": [],
+    "status": "awaiting_requester",
+    "assignedTeam": "operations",
+    "slaHours": 24,
+    "slaBreached": false,
+    "replies": [
+      {
+        "at": "2026-11-26T14:05:41Z",
+        "byUserId": null,
+        "body": "Thanks — we're looking into this and will update you shortly.",
+        "internal": false
+      }
+    ],
+    "resolutionNote": null,
+    "satisfaction": null,
+    "createdAt": "2026-11-26T12:05:41Z",
+    "updatedAt": "2026-11-26T14:05:41Z",
+    "closedAt": null,
+    "seeded": true
+  },
+  {
+    "id": "SR-00317",
+    "raisedBy": "USR-001",
+    "organisationId": "ORG-SAVANNA",
+    "category": "technical",
+    "subject": "Bulk upload timed out",
+    "description": "A 9-file upload from the mailbox timed out at 80%.",
+    "relatedType": null,
+    "relatedId": null,
+    "attachmentDocumentIds": [],
+    "status": "resolved",
+    "assignedTeam": "it_support",
+    "slaHours": 24,
+    "slaBreached": false,
+    "replies": [
+      {
+        "at": "2026-11-25T08:05:41Z",
+        "byUserId": null,
+        "body": "Thanks — we're looking into this and will update you shortly.",
+        "internal": false
+      }
+    ],
+    "resolutionNote": "Resolved.",
+    "satisfaction": null,
+    "createdAt": "2026-11-25T06:05:41Z",
+    "updatedAt": "2026-11-25T08:05:41Z",
+    "closedAt": null,
+    "seeded": true
+  },
+  {
+    "id": "SR-00318",
+    "raisedBy": "USR-001",
+    "organisationId": "ORG-SAVANNA",
+    "category": "complaint",
+    "subject": "Delay on claim assessment",
+    "description": "Customer unhappy with the time taken to appoint an assessor.",
+    "relatedType": "claim",
+    "relatedId": "CLM-26-00868",
+    "attachmentDocumentIds": [],
+    "status": "closed",
+    "assignedTeam": "claims",
+    "slaHours": 24,
+    "slaBreached": false,
+    "replies": [
+      {
+        "at": "2026-11-20T18:05:41Z",
+        "byUserId": null,
+        "body": "Thanks — we're looking into this and will update you shortly.",
+        "internal": false
+      }
+    ],
+    "resolutionNote": "Resolved.",
+    "satisfaction": 4,
+    "createdAt": "2026-11-20T16:05:41Z",
+    "updatedAt": "2026-11-20T18:05:41Z",
+    "closedAt": "2026-11-22T08:05:41Z",
+    "seeded": true
+  },
+  {
+    "id": "SR-00319",
+    "raisedBy": "USR-001",
+    "organisationId": "ORG-SAVANNA",
+    "category": "query",
+    "subject": "Commission statement for October",
+    "description": "Please share the October commission statement.",
+    "relatedType": null,
+    "relatedId": null,
+    "attachmentDocumentIds": [],
+    "status": "open",
+    "assignedTeam": "finance",
+    "slaHours": 24,
+    "slaBreached": false,
+    "replies": [],
+    "resolutionNote": null,
+    "satisfaction": null,
+    "createdAt": "2026-11-27T05:05:41Z",
+    "updatedAt": "2026-11-27T07:05:41Z",
+    "closedAt": null,
+    "seeded": true
+  }
+]

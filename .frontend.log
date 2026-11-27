@@ -1,0 +1,17 @@
+
+> apa-one-hub-frontend@0.1.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 901 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+10:11:05 pm [vite] hmr update /src/components/messages/MessageThread.tsx, /src/index.css
+10:11:05 pm [vite] hmr update /src/pages/customer/Applications.tsx, /src/index.css
+10:11:05 pm [vite] hmr update /src/pages/customer/Policies.tsx, /src/index.css
+10:13:58 pm [vite] hmr update /src/components/intake/NewApplicationWizard.tsx, /src/index.css
+10:13:58 pm [vite] hmr update /src/pages/customer/Profile.tsx, /src/index.css
+10:15:54 pm [vite] hmr update /src/components/ui/Card.tsx, /src/index.css
+10:15:54 pm [vite] hmr update /src/pages/customer/Messages.tsx, /src/index.css

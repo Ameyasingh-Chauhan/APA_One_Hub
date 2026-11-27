@@ -1,0 +1,242 @@
+[
+  {
+    "id": "AE-558108",
+    "workflowId": "WF-02",
+    "workflowName": "Document intelligence",
+    "correlationId": "d222-1c22-5fd3",
+    "idempotencyKey": "SUB-2026-004115:WF-02:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004115",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-27T03:12:41Z",
+    "finishedAt": "2026-11-27T03:12:53Z",
+    "durationMs": 12608,
+    "steps": [],
+    "systemsTouched": [
+      "VERTEX_AI",
+      "DMS"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-27T03:12:41Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558109",
+    "workflowId": "WF-03",
+    "workflowName": "Completeness & validation",
+    "correlationId": "e904-eec1-afa6",
+    "idempotencyKey": "SUB-2026-004116:WF-03:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004116",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-26T05:36:41Z",
+    "finishedAt": "2026-11-26T05:36:53Z",
+    "durationMs": 12748,
+    "steps": [],
+    "systemsTouched": [
+      "APAG_CORE"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-26T05:36:41Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558110",
+    "workflowId": "WF-05",
+    "workflowName": "Policy issuance",
+    "correlationId": "67fc-25de-cdf4",
+    "idempotencyKey": "SUB-2026-004122:WF-05:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004122",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-25T18:53:29Z",
+    "finishedAt": "2026-11-25T18:53:34Z",
+    "durationMs": 5480,
+    "steps": [],
+    "systemsTouched": [
+      "VERTEX_AI",
+      "DMS",
+      "DMVIC"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-25T18:53:29Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558111",
+    "workflowId": "WF-08",
+    "workflowName": "Payment & reconciliation",
+    "correlationId": "51f1-7d11-4dc2",
+    "idempotencyKey": "SUB-2026-004119:WF-08:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004119",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-25T15:41:29Z",
+    "finishedAt": "2026-11-25T15:41:36Z",
+    "durationMs": 7662,
+    "steps": [],
+    "systemsTouched": [
+      "PAYMENT_GATEWAY",
+      "APAG_CORE"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-25T15:41:29Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558112",
+    "workflowId": "WF-02",
+    "workflowName": "Document intelligence",
+    "correlationId": "d296-84c2-e02e",
+    "idempotencyKey": "SUB-2026-004114:WF-02:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004114",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-25T02:55:41Z",
+    "finishedAt": "2026-11-25T02:55:53Z",
+    "durationMs": 12286,
+    "steps": [],
+    "systemsTouched": [
+      "VERTEX_AI",
+      "DMS"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-25T02:55:41Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558113",
+    "workflowId": "WF-03",
+    "workflowName": "Completeness & validation",
+    "correlationId": "dcff-617f-5d9d",
+    "idempotencyKey": "SUB-2026-004120:WF-03:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004120",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-25T00:48:41Z",
+    "finishedAt": "2026-11-25T00:48:47Z",
+    "durationMs": 6109,
+    "steps": [],
+    "systemsTouched": [
+      "APAG_CORE"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-25T00:48:41Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558114",
+    "workflowId": "WF-05",
+    "workflowName": "Policy issuance",
+    "correlationId": "46ce-09a5-e8bd",
+    "idempotencyKey": "SUB-2026-004117:WF-05:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004117",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-24T14:18:17Z",
+    "finishedAt": "2026-11-24T14:18:26Z",
+    "durationMs": 9437,
+    "steps": [],
+    "systemsTouched": [
+      "VERTEX_AI",
+      "DMS",
+      "DMVIC"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-24T14:18:17Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  },
+  {
+    "id": "AE-558115",
+    "workflowId": "WF-08",
+    "workflowName": "Payment & reconciliation",
+    "correlationId": "b05e-1d5e-c84d",
+    "idempotencyKey": "SUB-2026-004123:WF-08:1",
+    "entityType": "case",
+    "entityId": "SUB-2026-004123",
+    "triggeredBy": "USR-001",
+    "status": "completed",
+    "startedAt": "2026-11-23T22:02:17Z",
+    "finishedAt": "2026-11-23T22:02:27Z",
+    "durationMs": 10965,
+    "steps": [],
+    "systemsTouched": [
+      "PAYMENT_GATEWAY",
+      "APAG_CORE"
+    ],
+    "logs": [
+      {
+        "at": "2026-11-23T22:02:17Z",
+        "level": "info",
+        "message": "Seeded historical run (no step detail)"
+      }
+    ],
+    "result": {},
+    "error": null,
+    "retryCount": 0,
+    "seeded": true
+  }
+]

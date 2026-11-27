@@ -1,0 +1,532 @@
+[
+  {
+    "id": "PAY-05090",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10920",
+    "policyId": "P/MP/26/00406",
+    "claimId": null,
+    "payerId": "CUS-1002",
+    "payerLabel": "Wanjiru Kamau",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 16552,
+    "currency": "INR",
+    "method": "upi",
+    "methodDetail": {
+      "vpa": "wa•••@okhdfcbank"
+    },
+    "status": "confirmed",
+    "gatewayRef": "M8P1EF70T9",
+    "receiptNo": "RCP-77110",
+    "initiatedAt": "2026-09-22T10:05:41Z",
+    "confirmedAt": "2026-09-22T10:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-09-22T10:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-09-22T10:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-09-22T10:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-09-22T10:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-09-22T10:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10920:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-09-22T10:05:41Z",
+    "updatedAt": "2026-09-22T10:05:41Z"
+  },
+  {
+    "id": "PAY-05091",
+    "leg": "insurer_to_broker",
+    "debitNoteId": "DN-26-10920",
+    "policyId": "P/MP/26/00406",
+    "claimId": null,
+    "payerId": "APAG",
+    "payerLabel": "ACMA Insurance",
+    "payeeId": "ORG-SAVANNA",
+    "payeeLabel": "Savanna Brokers Ltd",
+    "amount": 1583,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "methodDetail": {
+      "bank": "HDFC Bank",
+      "reference": "NEFT-APA-PAYOUT-2439"
+    },
+    "status": "confirmed",
+    "gatewayRef": "FBCVQTABCA",
+    "receiptNo": "RCP-77111",
+    "initiatedAt": "2026-10-11T04:05:41Z",
+    "confirmedAt": "2026-10-11T04:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-10-11T04:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-11T04:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-11T04:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-11T04:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-10-11T04:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10920:insurer_to_broker:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": [
+      {
+        "debitNoteId": "DN-26-10920",
+        "policyId": "P/MP/26/00406",
+        "amount": 1583
+      }
+    ],
+    "seeded": true,
+    "createdAt": "2026-10-11T04:05:41Z",
+    "updatedAt": "2026-10-11T04:05:41Z"
+  },
+  {
+    "id": "PAY-05092",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10921",
+    "policyId": "P/MP/26/00407",
+    "claimId": null,
+    "payerId": "CUS-1003",
+    "payerLabel": "Otieno Odhiambo",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 48787,
+    "currency": "INR",
+    "method": "card",
+    "methodDetail": {
+      "brand": "Visa",
+      "last4": "7546"
+    },
+    "status": "confirmed",
+    "gatewayRef": "3GSZLVCQMU",
+    "receiptNo": "RCP-77112",
+    "initiatedAt": "2026-09-27T19:05:41Z",
+    "confirmedAt": "2026-09-27T19:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-09-27T19:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-09-27T19:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-09-27T19:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-09-27T19:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-09-27T19:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10921:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-09-27T19:05:41Z",
+    "updatedAt": "2026-09-27T19:05:41Z"
+  },
+  {
+    "id": "PAY-05093",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10922",
+    "policyId": "P/MP/26/00408",
+    "claimId": null,
+    "payerId": "CUS-1001",
+    "payerLabel": "Ameya Chauhan",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 61281,
+    "currency": "INR",
+    "method": "upi",
+    "methodDetail": {
+      "vpa": "am•••@okhdfcbank"
+    },
+    "status": "confirmed",
+    "gatewayRef": "ZVXS1B46BT",
+    "receiptNo": "RCP-77113",
+    "initiatedAt": "2026-10-04T06:05:41Z",
+    "confirmedAt": "2026-10-04T06:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-10-04T06:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-04T06:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-04T06:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-04T06:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-10-04T06:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10922:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-10-04T06:05:41Z",
+    "updatedAt": "2026-10-04T06:05:41Z"
+  },
+  {
+    "id": "PAY-05094",
+    "leg": "insurer_to_broker",
+    "debitNoteId": "DN-26-10922",
+    "policyId": "P/MP/26/00408",
+    "claimId": null,
+    "payerId": "APAG",
+    "payerLabel": "ACMA Insurance",
+    "payeeId": "ORG-SAVANNA",
+    "payeeLabel": "Savanna Brokers Ltd",
+    "amount": 6709,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "methodDetail": {
+      "bank": "HDFC Bank",
+      "reference": "NEFT-APA-PAYOUT-7649"
+    },
+    "status": "confirmed",
+    "gatewayRef": "1M1AF4WNUF",
+    "receiptNo": "RCP-77114",
+    "initiatedAt": "2026-10-15T07:05:41Z",
+    "confirmedAt": "2026-10-15T07:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-10-15T07:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-15T07:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-15T07:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-15T07:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-10-15T07:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10922:insurer_to_broker:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": [
+      {
+        "debitNoteId": "DN-26-10922",
+        "policyId": "P/MP/26/00408",
+        "amount": 6709
+      }
+    ],
+    "seeded": true,
+    "createdAt": "2026-10-15T07:05:41Z",
+    "updatedAt": "2026-10-15T07:05:41Z"
+  },
+  {
+    "id": "PAY-05095",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10923",
+    "policyId": "P/MP/26/00409",
+    "claimId": null,
+    "payerId": "CUS-1004",
+    "payerLabel": "Fatuma Hassan",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 5414,
+    "currency": "INR",
+    "method": "upi",
+    "methodDetail": {
+      "vpa": "fa•••@okhdfcbank"
+    },
+    "status": "confirmed",
+    "gatewayRef": "UX54YYJE55",
+    "receiptNo": "RCP-77115",
+    "initiatedAt": "2026-10-09T19:05:41Z",
+    "confirmedAt": "2026-10-09T19:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-10-09T19:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-09T19:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-09T19:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-09T19:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-10-09T19:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10923:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-10-09T19:05:41Z",
+    "updatedAt": "2026-10-09T19:05:41Z"
+  },
+  {
+    "id": "PAY-05096",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10924",
+    "policyId": "P/MP/26/00410",
+    "claimId": null,
+    "payerId": "CUS-1005",
+    "payerLabel": "Kiprotich Langat",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 81419,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "methodDetail": {
+      "bank": "HDFC Bank",
+      "reference": "NEFT-APA-424944"
+    },
+    "status": "confirmed",
+    "gatewayRef": "NPF0FP2YBP",
+    "receiptNo": "RCP-77116",
+    "initiatedAt": "2026-10-14T11:05:41Z",
+    "confirmedAt": "2026-10-14T11:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-10-14T11:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-14T11:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-14T11:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-14T11:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-10-14T11:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10924:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-10-14T11:05:41Z",
+    "updatedAt": "2026-10-14T11:05:41Z"
+  },
+  {
+    "id": "PAY-05097",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10925",
+    "policyId": "P/MP/26/00411",
+    "claimId": null,
+    "payerId": "CUS-1006",
+    "payerLabel": "Achieng Ouma",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 29456,
+    "currency": "INR",
+    "method": "card",
+    "methodDetail": {
+      "brand": "Visa",
+      "last4": "5869"
+    },
+    "status": "confirmed",
+    "gatewayRef": "WCMS8S1Z80",
+    "receiptNo": "RCP-77117",
+    "initiatedAt": "2026-10-21T07:05:41Z",
+    "confirmedAt": "2026-10-21T07:06:00Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-10-21T07:06:06Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-21T07:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-21T07:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-21T07:06:00Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-10-21T07:06:06Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10925:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-10-21T07:05:41Z",
+    "updatedAt": "2026-10-21T07:05:41Z"
+  },
+  {
+    "id": "PAY-05098",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10926",
+    "policyId": "P/MP/26/00412",
+    "claimId": null,
+    "payerId": "CUS-1007",
+    "payerLabel": "Mutua Kilonzo",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 4916,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "methodDetail": {
+      "bank": "HDFC Bank",
+      "reference": "NEFT-APA-330675"
+    },
+    "status": "confirmed",
+    "gatewayRef": "UH7Y26NVVQ",
+    "receiptNo": "RCP-77118",
+    "initiatedAt": "2026-10-28T06:05:41Z",
+    "confirmedAt": "2026-10-28T06:06:00Z",
+    "reconciliation": {
+      "status": "pending",
+      "matchedAt": null,
+      "exceptionReason": "Bank credit received without debit-note reference; awaiting manual match"
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-10-28T06:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-10-28T06:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-10-28T06:06:00Z",
+        "event": "confirmed"
+      }
+    ],
+    "idempotencyKey": "DN-26-10926:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-10-28T06:05:41Z",
+    "updatedAt": "2026-10-28T06:05:41Z"
+  },
+  {
+    "id": "PAY-05099",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10927",
+    "policyId": "P/MP/26/00413",
+    "claimId": null,
+    "payerId": "CUS-1008",
+    "payerLabel": "Njeri Mwangi",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 26969,
+    "currency": "INR",
+    "method": "upi",
+    "methodDetail": {
+      "vpa": "nj•••@okhdfcbank"
+    },
+    "status": "failed",
+    "gatewayRef": null,
+    "receiptNo": null,
+    "initiatedAt": "2026-11-16T05:05:41Z",
+    "confirmedAt": null,
+    "reconciliation": {
+      "status": "not_applicable",
+      "matchedAt": null,
+      "exceptionReason": null
+    },
+    "failureReason": "The UPI request expired before it was approved. No money left the customer's account.",
+    "timeline": [
+      {
+        "at": "2026-11-16T05:05:41Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-11-16T05:05:44Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-11-16T05:06:41Z",
+        "event": "failed"
+      }
+    ],
+    "idempotencyKey": "DN-26-10927:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-11-16T05:05:41Z",
+    "updatedAt": "2026-11-16T05:05:41Z"
+  }
+]

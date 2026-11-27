@@ -1,0 +1,4887 @@
+[
+  {
+    "id": "QT-26-02194",
+    "caseId": "SUB-2026-004103",
+    "generatedAt": "2026-09-18T16:53:46Z",
+    "validUntil": "2026-10-02",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 287500,
+        "recommended": true,
+        "extrasKeys": [
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 9910,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 287500,
+            "idvBasis": {
+              "declaredValue": 1150000,
+              "ageYears": 10,
+              "depreciationRate": 0.75,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 10,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹2,87,500 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 287500,
+          "odPremium": 9662,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -248,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 14027,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 2525,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 16552,
+          "commission": 1583,
+          "commissionRate": 0.1129,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 14969,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 287500,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 287500,
+        "recommended": false,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 9910,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 287500,
+            "idvBasis": {
+              "declaredValue": 1150000,
+              "ageYears": 10,
+              "depreciationRate": 0.75,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 10,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹2,87,500 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 287500,
+          "odPremium": 9662,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -248,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 1150,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 288,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 288,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 15753,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 2836,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 18589,
+          "commission": 1842,
+          "commissionRate": 0.1169,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 16747,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 287500,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 10
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 4166,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 750,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4916,
+          "commission": 104,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4812,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-09-19T06:25:45Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-09-18T16:53:46Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-09-18T16:53:46Z",
+    "updatedAt": "2026-09-18T16:53:46Z"
+  },
+  {
+    "id": "QT-26-02195",
+    "caseId": "SUB-2026-004104",
+    "generatedAt": "2026-09-25T16:05:00Z",
+    "validUntil": "2026-10-09",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 822500,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 29709,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 822500,
+            "idvBasis": {
+              "declaredValue": 2350000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹8,22,500 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 822500,
+          "odPremium": 29209,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 3290,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 41345,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 7442,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 48787,
+          "commission": 5121,
+          "commissionRate": 0.1239,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 43666,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 822500,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 822500,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "rsa",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 29709,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 822500,
+            "idvBasis": {
+              "declaredValue": 2350000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹8,22,500 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 822500,
+          "odPremium": 29209,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 3290,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 823,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 823,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 42991,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 7738,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 50729,
+          "commission": 5368,
+          "commissionRate": 0.1249,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 45361,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 822500,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 8
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-09-26T00:15:55Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-09-25T16:05:00Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-09-25T16:05:00Z",
+    "updatedAt": "2026-09-25T16:05:00Z"
+  },
+  {
+    "id": "QT-26-02196",
+    "caseId": "SUB-2026-004105",
+    "generatedAt": "2026-10-01T20:42:59Z",
+    "validUntil": "2026-10-15",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 1060000,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 38287,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 1060000,
+            "idvBasis": {
+              "declaredValue": 2650000,
+              "ageYears": 7,
+              "depreciationRate": 0.6,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 7,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹10,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 1060000,
+          "odPremium": 37787,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 4240,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 1060,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 51933,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 9348,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 61281,
+          "commission": 6709,
+          "commissionRate": 0.1292,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 54572,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 1060000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 1060000,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 38287,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 1060000,
+            "idvBasis": {
+              "declaredValue": 2650000,
+              "ageYears": 7,
+              "depreciationRate": 0.6,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 7,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹10,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 1060000,
+          "odPremium": 37787,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 4240,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 1060,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 1060,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 52993,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 9539,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 62532,
+          "commission": 6868,
+          "commissionRate": 0.1296,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 55664,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 1060000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 7
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-10-02T04:31:18Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-10-01T20:42:59Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-10-01T20:42:59Z",
+    "updatedAt": "2026-10-01T20:42:59Z"
+  },
+  {
+    "id": "QT-26-02197",
+    "caseId": "SUB-2026-004106",
+    "generatedAt": "2026-10-07T23:37:28Z",
+    "validUntil": "2026-10-21",
+    "options": [
+      {
+        "id": "OPT-SAOD-A",
+        "name": "Standalone own damage: Standard",
+        "coverType": "own_damage",
+        "sumInsured": 130000,
+        "recommended": true,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 4588,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 130000,
+            "idvBasis": {
+              "declaredValue": 650000,
+              "ageYears": 13,
+              "depreciationRate": 0.8,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 13,
+            "rate": 0.03529,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹1,30,000 IDV × 3.529% (Private car, 1,000 to 1,500 cc, over 10 years old)"
+          },
+          "idv": 130000,
+          "odPremium": 4588,
+          "tpPremium": 0,
+          "cpaPremium": 0,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [],
+          "subtotal": 4588,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 826,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 5414,
+          "commission": 688,
+          "commissionRate": 0.15,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4726,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 130000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      },
+      {
+        "id": "OPT-SAOD-B",
+        "name": "Standalone own damage: Plus",
+        "coverType": "own_damage",
+        "sumInsured": 130000,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 4588,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 130000,
+            "idvBasis": {
+              "declaredValue": 650000,
+              "ageYears": 13,
+              "depreciationRate": 0.8,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 13,
+            "rate": 0.03529,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹1,30,000 IDV × 3.529% (Private car, 1,000 to 1,500 cc, over 10 years old)"
+          },
+          "idv": 130000,
+          "odPremium": 4588,
+          "tpPremium": 0,
+          "cpaPremium": 0,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 520,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 130,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 130,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            }
+          ],
+          "subtotal": 5567,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1002,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 6569,
+          "commission": 835,
+          "commissionRate": 0.15,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 5734,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 130000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-SAOD-A",
+      "at": "2026-10-08T06:17:49Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-10-07T23:37:28Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-10-07T23:37:28Z",
+    "updatedAt": "2026-10-07T23:37:28Z"
+  },
+  {
+    "id": "QT-26-02198",
+    "caseId": "SUB-2026-004107",
+    "generatedAt": "2026-10-12T18:01:57Z",
+    "validUntil": "2026-10-26",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 1440000,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 52013,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 1440000,
+            "idvBasis": {
+              "declaredValue": 4800000,
+              "ageYears": 9,
+              "depreciationRate": 0.7,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 9,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹14,40,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 1440000,
+          "odPremium": 51513,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 5760,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 1440,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 1440,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 68999,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 12420,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 81419,
+          "commission": 9269,
+          "commissionRate": 0.1343,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 72150,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 1440000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 9
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-10-13T02:27:26Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-10-12T18:01:57Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-10-12T18:01:57Z",
+    "updatedAt": "2026-10-12T18:01:57Z"
+  },
+  {
+    "id": "QT-26-02199",
+    "caseId": "SUB-2026-004108",
+    "generatedAt": "2026-10-18T20:17:43Z",
+    "validUntil": "2026-11-01",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 665000,
+        "recommended": true,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep"
+        ],
+        "breakdown": {
+          "basicPremium": 22923,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 665000,
+            "idvBasis": {
+              "declaredValue": 1900000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹6,65,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 665000,
+          "odPremium": 17938,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 1,
+            "rate": 0.2,
+            "amount": 4485,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2660,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 24963,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 4493,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 29456,
+          "commission": 3224,
+          "commissionRate": 0.1292,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 26232,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 665000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 665000,
+        "recommended": false,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 22923,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 665000,
+            "idvBasis": {
+              "declaredValue": 1900000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹6,65,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 665000,
+          "odPremium": 17938,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 1,
+            "rate": 0.2,
+            "amount": 4485,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2660,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 665,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 665,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 26293,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 4733,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 31026,
+          "commission": 3423,
+          "commissionRate": 0.1302,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 27603,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 665000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 8
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 1,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 4166,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 750,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4916,
+          "commission": 104,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4812,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-10-19T03:02:38Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-10-18T20:17:43Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-10-18T20:17:43Z",
+    "updatedAt": "2026-10-18T20:17:43Z"
+  },
+  {
+    "id": "QT-26-02200",
+    "caseId": "SUB-2026-004109",
+    "generatedAt": "2026-10-25T02:54:02Z",
+    "validUntil": "2026-11-08",
+    "options": [
+      {
+        "id": "OPT-TPO-A",
+        "name": "Third-party only: Standard",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": true,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 14
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 4166,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 750,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4916,
+          "commission": 104,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4812,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      },
+      {
+        "id": "OPT-COMP",
+        "name": "Comprehensive (package): Protect your vehicle",
+        "coverType": "comprehensive",
+        "sumInsured": 104000,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 3670,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 104000,
+            "idvBasis": {
+              "declaredValue": 520000,
+              "ageYears": 14,
+              "depreciationRate": 0.8,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 14,
+            "rate": 0.03529,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹1,04,000 IDV × 3.529% (Private car, 1,000 to 1,500 cc, over 10 years old)"
+          },
+          "idv": 104000,
+          "odPremium": 3670,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 7836,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1410,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 9246,
+          "commission": 655,
+          "commissionRate": 0.0836,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 8591,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 104000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-TPO-A",
+      "at": "2026-10-25T14:49:01Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-10-25T02:54:02Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-10-25T02:54:02Z",
+    "updatedAt": "2026-10-25T02:54:02Z"
+  },
+  {
+    "id": "QT-26-02201",
+    "caseId": "SUB-2026-004110",
+    "generatedAt": "2026-11-12T15:25:54Z",
+    "validUntil": "2026-11-26",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 540000,
+        "recommended": true,
+        "extrasKeys": [
+          "engine_protect"
+        ],
+        "breakdown": {
+          "basicPremium": 18614,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 540000,
+            "idvBasis": {
+              "declaredValue": 1350000,
+              "ageYears": 7,
+              "depreciationRate": 0.6,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 7,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹5,40,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 540000,
+          "odPremium": 18149,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -465,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 540,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 22855,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 4114,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 26969,
+          "commission": 2907,
+          "commissionRate": 0.1272,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 24062,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 540000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 540000,
+        "recommended": false,
+        "extrasKeys": [
+          "engine_protect",
+          "zero_dep",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 18614,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 540000,
+            "idvBasis": {
+              "declaredValue": 1350000,
+              "ageYears": 7,
+              "depreciationRate": 0.6,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 7,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹5,40,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 540000,
+          "odPremium": 18149,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -465,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 540,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2160,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 540,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 25754,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 4636,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 30390,
+          "commission": 3342,
+          "commissionRate": 0.1298,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 27048,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 540000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 7
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 4166,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 750,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4916,
+          "commission": 104,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4812,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-11-12T23:18:09Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-12T15:25:54Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-12T15:25:54Z",
+    "updatedAt": "2026-11-12T15:25:54Z"
+  },
+  {
+    "id": "QT-26-02202",
+    "caseId": "SUB-2026-004111",
+    "generatedAt": "2026-11-15T18:21:34Z",
+    "validUntil": "2026-11-29",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 1950000,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 67080,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 1950000,
+            "idvBasis": {
+              "declaredValue": 3900000,
+              "ageYears": 5,
+              "depreciationRate": 0.5,
+              "agreedValue": false,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 5,
+            "rate": 0.0344,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹19,50,000 IDV × 3.440% (Private car, above 1,500 cc, up to 5 years old)"
+          },
+          "idv": 1950000,
+          "odPremium": 66580,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 7800,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 83226,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 14981,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 98207,
+          "commission": 11403,
+          "commissionRate": 0.137,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 86804,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 1950000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 1950000,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "rsa",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 67080,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 1950000,
+            "idvBasis": {
+              "declaredValue": 3900000,
+              "ageYears": 5,
+              "depreciationRate": 0.5,
+              "agreedValue": false,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 5,
+            "rate": 0.0344,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹19,50,000 IDV × 3.440% (Private car, above 1,500 cc, up to 5 years old)"
+          },
+          "idv": 1950000,
+          "odPremium": 66580,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 7800,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 1950,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 1950,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 87126,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 15683,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 102809,
+          "commission": 11988,
+          "commissionRate": 0.1376,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 90821,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 1950000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 5
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-11-16T02:14:49Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-15T18:21:34Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-15T18:21:34Z",
+    "updatedAt": "2026-11-15T18:21:34Z"
+  },
+  {
+    "id": "QT-26-02203",
+    "caseId": "SUB-2026-004112",
+    "generatedAt": "2026-11-18T01:39:17Z",
+    "validUntil": "2026-12-02",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 441000,
+        "recommended": true,
+        "extrasKeys": [
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 15201,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 441000,
+            "idvBasis": {
+              "declaredValue": 980000,
+              "ageYears": 6,
+              "depreciationRate": 0.55,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 6,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹4,41,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 441000,
+          "odPremium": 15201,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 19566,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 3522,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 23088,
+          "commission": 2414,
+          "commissionRate": 0.1234,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 20674,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 441000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 441000,
+        "recommended": false,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 15201,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 441000,
+            "idvBasis": {
+              "declaredValue": 980000,
+              "ageYears": 6,
+              "depreciationRate": 0.55,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 6,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹4,41,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 441000,
+          "odPremium": 15201,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 1764,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 441,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 441,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 22212,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 3998,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 26210,
+          "commission": 2811,
+          "commissionRate": 0.1266,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 23399,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 441000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 6
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 4166,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 750,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4916,
+          "commission": 104,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4812,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-11-18T13:51:32Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-18T01:39:17Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-18T01:39:17Z",
+    "updatedAt": "2026-11-18T01:39:17Z"
+  },
+  {
+    "id": "QT-26-02204",
+    "caseId": "SUB-2026-004113",
+    "generatedAt": "2026-11-21T04:22:58Z",
+    "validUntil": "2026-12-05",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 960000,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 34675,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 960000,
+            "idvBasis": {
+              "declaredValue": 3200000,
+              "ageYears": 9,
+              "depreciationRate": 0.7,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 9,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹9,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 960000,
+          "odPremium": 34175,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 3840,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 960,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 47821,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 8608,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 56429,
+          "commission": 6092,
+          "commissionRate": 0.1274,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 50337,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 960000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 960000,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 34675,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 960000,
+            "idvBasis": {
+              "declaredValue": 3200000,
+              "ageYears": 9,
+              "depreciationRate": 0.7,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 9,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹9,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 960000,
+          "odPremium": 34175,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 3840,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 960,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 960,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 48781,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 8781,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 57562,
+          "commission": 6236,
+          "commissionRate": 0.1278,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 51326,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 960000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 9
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-11-21T15:15:54Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-21T04:22:58Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-21T04:22:58Z",
+    "updatedAt": "2026-11-21T04:22:58Z"
+  },
+  {
+    "id": "QT-26-02205",
+    "caseId": "SUB-2026-004114",
+    "generatedAt": "2026-11-22T23:28:36Z",
+    "validUntil": "2026-12-06",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 735000,
+        "recommended": true,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep"
+        ],
+        "breakdown": {
+          "basicPremium": 26548,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 735000,
+            "idvBasis": {
+              "declaredValue": 2100000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹7,35,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 735000,
+          "odPremium": 26048,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2940,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 37834,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 6810,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 44644,
+          "commission": 4594,
+          "commissionRate": 0.1214,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 40050,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 735000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 735000,
+        "recommended": false,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 26548,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 735000,
+            "idvBasis": {
+              "declaredValue": 2100000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹7,35,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 735000,
+          "odPremium": 26048,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2940,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 735,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 735,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 39304,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 7075,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 46379,
+          "commission": 4815,
+          "commissionRate": 0.1225,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 41564,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 735000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 8
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "customer_approved",
+    "customerDecision": {
+      "optionId": "OPT-COMP-A",
+      "at": "2026-11-23T11:15:37Z",
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-22T23:28:36Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-22T23:28:36Z",
+    "updatedAt": "2026-11-22T23:28:36Z"
+  },
+  {
+    "id": "QT-26-02206",
+    "caseId": "SUB-2026-004121",
+    "generatedAt": "2026-11-23T17:30:41Z",
+    "validUntil": "2026-12-07",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 2790000,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 100775,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 2790000,
+            "idvBasis": {
+              "declaredValue": 6200000,
+              "ageYears": 6,
+              "depreciationRate": 0.55,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 6,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹27,90,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 2790000,
+          "odPremium": 100275,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 11160,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 2790,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 2790,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 125861,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 22655,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 148516,
+          "commission": 17798,
+          "commissionRate": 0.1414,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 130718,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 2790000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 6
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "pending_checker",
+    "customerDecision": {
+      "optionId": null,
+      "at": null,
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": true,
+      "reasons": [
+        "IDV above ₹25,00,000 (MP-UW-02)"
+      ]
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": null,
+    "sentBy": null,
+    "seeded": true,
+    "createdAt": "2026-11-23T17:30:41Z",
+    "updatedAt": "2026-11-23T17:30:41Z"
+  },
+  {
+    "id": "QT-26-02207",
+    "caseId": "SUB-2026-004122",
+    "generatedAt": "2026-11-25T14:39:41Z",
+    "validUntil": "2026-12-09",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 246000,
+        "recommended": true,
+        "extrasKeys": [
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 8480,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 246000,
+            "idvBasis": {
+              "declaredValue": 820000,
+              "ageYears": 9,
+              "depreciationRate": 0.7,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 9,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹2,46,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 246000,
+          "odPremium": 8480,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 12845,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 2312,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 15157,
+          "commission": 1406,
+          "commissionRate": 0.1095,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 13751,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 246000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 246000,
+        "recommended": false,
+        "extrasKeys": [
+          "rsa",
+          "zero_dep",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 8480,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 246000,
+            "idvBasis": {
+              "declaredValue": 820000,
+              "ageYears": 9,
+              "depreciationRate": 0.7,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 9,
+            "rate": 0.03447,
+            "odBand": "1,000 to 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹2,46,000 IDV × 3.447% (Private car, 1,000 to 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 246000,
+          "odPremium": 8480,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 984,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 246,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 246,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 14321,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 2578,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 16899,
+          "commission": 1627,
+          "commissionRate": 0.1136,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 15272,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 246000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 9
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 3416,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, 1,000 to 1,500 cc)",
+              "amount": 3416,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 4166,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 750,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4916,
+          "commission": 104,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 4812,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "sent_to_customer",
+    "customerDecision": {
+      "optionId": null,
+      "at": null,
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-25T14:39:41Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-25T14:39:41Z",
+    "updatedAt": "2026-11-25T14:39:41Z"
+  },
+  {
+    "id": "QT-26-02208",
+    "caseId": "SUB-2026-004123",
+    "generatedAt": "2026-11-23T12:23:41Z",
+    "validUntil": "2026-12-07",
+    "options": [
+      {
+        "id": "OPT-COMP-A",
+        "name": "Comprehensive (package): Standard",
+        "coverType": "comprehensive",
+        "sumInsured": 560000,
+        "recommended": true,
+        "extrasKeys": [
+          "zero_dep",
+          "rsa"
+        ],
+        "breakdown": {
+          "basicPremium": 20227,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 560000,
+            "idvBasis": {
+              "declaredValue": 1600000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹5,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 560000,
+          "odPremium": 19727,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2240,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 30813,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 5546,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 36359,
+          "commission": 3541,
+          "commissionRate": 0.1149,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 32818,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 560000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-COMP-B",
+        "name": "Comprehensive (package): Plus",
+        "coverType": "comprehensive",
+        "sumInsured": 560000,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "rsa",
+          "engine_protect",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 20227,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 560000,
+            "idvBasis": {
+              "declaredValue": 1600000,
+              "ageYears": 8,
+              "depreciationRate": 0.65,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 8,
+            "rate": 0.03612,
+            "odBand": "above 1,500 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹5,60,000 IDV × 3.612% (Private car, above 1,500 cc, 5 to 10 years old)"
+          },
+          "idv": 560000,
+          "odPremium": 19727,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [
+            {
+              "key": "antiTheftDiscount",
+              "label": "Anti-theft device discount (2.5%, at most ₹500)",
+              "rate": -0.025,
+              "amount": -500,
+              "ruleId": "MP-LOAD-01"
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 2240,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 560,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 560,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            },
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 31933,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 5748,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 37681,
+          "commission": 3709,
+          "commissionRate": 0.1161,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 33972,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 560000,
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹2,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      },
+      {
+        "id": "OPT-TPO",
+        "name": "Third-party only: Legal minimum",
+        "coverType": "third_party",
+        "sumInsured": 0,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 0,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 0,
+            "idvBasis": null,
+            "ageYears": 8
+          },
+          "idv": 0,
+          "odPremium": 0,
+          "tpPremium": 7897,
+          "cpaPremium": 750,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "third_party",
+              "label": "Third-party liability (IRDAI tariff, above 1,500 cc)",
+              "amount": 7897,
+              "kind": "liability",
+              "ruleId": "MP-RATE-03"
+            },
+            {
+              "key": "cpa",
+              "label": "Compulsory personal accident (owner-driver) (₹15,00,000)",
+              "amount": 750,
+              "kind": "liability",
+              "ruleId": "MP-CPA-01"
+            }
+          ],
+          "subtotal": 8647,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1556,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 10203,
+          "commission": 216,
+          "commissionRate": 0.025,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 9987,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "thirdPartyProperty": 750000,
+          "thirdPartyInjury": "Unlimited",
+          "ownerDriverPA": 1500000
+        },
+        "excesses": {}
+      }
+    ],
+    "status": "sent_to_customer",
+    "customerDecision": {
+      "optionId": null,
+      "at": null,
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-23T12:23:41Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-23T12:23:41Z",
+    "updatedAt": "2026-11-23T12:23:41Z"
+  },
+  {
+    "id": "QT-26-02209",
+    "caseId": "SUB-2026-004126",
+    "generatedAt": "2026-11-07T20:15:41Z",
+    "validUntil": "2026-11-21",
+    "options": [
+      {
+        "id": "OPT-SAOD-A",
+        "name": "Standalone own damage: Standard",
+        "coverType": "own_damage",
+        "sumInsured": 84000,
+        "recommended": true,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 2824,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 84000,
+            "idvBasis": {
+              "declaredValue": 420000,
+              "ageYears": 11,
+              "depreciationRate": 0.8,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 11,
+            "rate": 0.03362,
+            "odBand": "up to 1,000 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹84,000 IDV × 3.362% (Private car, up to 1,000 cc, over 10 years old)"
+          },
+          "idv": 84000,
+          "odPremium": 2824,
+          "tpPremium": 0,
+          "cpaPremium": 0,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [],
+          "subtotal": 2824,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 508,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 3332,
+          "commission": 424,
+          "commissionRate": 0.1501,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 2908,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 84000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
+        }
+      },
+      {
+        "id": "OPT-SAOD-B",
+        "name": "Standalone own damage: Plus",
+        "coverType": "own_damage",
+        "sumInsured": 84000,
+        "recommended": false,
+        "extrasKeys": [
+          "zero_dep",
+          "engine_protect",
+          "rsa",
+          "consumables"
+        ],
+        "breakdown": {
+          "basicPremium": 2824,
+          "basicBasis": {
+            "vehicleType": "four_wheeler",
+            "classLabel": "Private car",
+            "classRuleId": "MP-CLASS-01",
+            "idv": 84000,
+            "idvBasis": {
+              "declaredValue": 420000,
+              "ageYears": 11,
+              "depreciationRate": 0.8,
+              "agreedValue": true,
+              "ruleId": "MP-IDV-01"
+            },
+            "ageYears": 11,
+            "rate": 0.03362,
+            "odBand": "up to 1,000 cc",
+            "ruleId": "MP-RATE-01",
+            "working": "₹84,000 IDV × 3.362% (Private car, up to 1,000 cc, over 10 years old)"
+          },
+          "idv": 84000,
+          "odPremium": 2824,
+          "tpPremium": 0,
+          "cpaPremium": 0,
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0,
+            "ruleId": "MP-NCD-01",
+            "label": "No Claim Bonus"
+          },
+          "extras": [
+            {
+              "key": "zero_dep",
+              "label": "Zero depreciation",
+              "amount": 336,
+              "kind": "addon",
+              "ruleId": "MP-EXT-01"
+            },
+            {
+              "key": "engine_protect",
+              "label": "Engine protection",
+              "amount": 84,
+              "kind": "addon",
+              "ruleId": "MP-EXT-02"
+            },
+            {
+              "key": "rsa",
+              "label": "Roadside assistance",
+              "amount": 199,
+              "kind": "addon",
+              "ruleId": "MP-EXT-03"
+            },
+            {
+              "key": "consumables",
+              "label": "Consumables",
+              "amount": 84,
+              "kind": "addon",
+              "ruleId": "MP-EXT-04"
+            }
+          ],
+          "subtotal": 3527,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 635,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 4162,
+          "commission": 529,
+          "commissionRate": 0.15,
+          "commissionBasis": {
+            "odRate": 0.15,
+            "tpRate": 0.025,
+            "ruleId": "MP-COMM-01",
+            "text": "Suggested payout: 15% of OD and add-ons, 2.5% of third-party and PA. APA decides the final payout."
+          },
+          "netToInsurer": 3633,
+          "notes": [],
+          "currency": "INR"
+        },
+        "limits": {
+          "idv": 84000
+        },
+        "excesses": {
+          "compulsoryDeductible": "₹1,000 per claim",
+          "partsDepreciation": "Waived (zero depreciation)"
+        }
+      }
+    ],
+    "status": "expired",
+    "customerDecision": {
+      "optionId": null,
+      "at": null,
+      "comment": null
+    },
+    "product": "MOTOR_PRIVATE",
+    "generatedBy": "USR-003",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-11-07T20:15:41Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-07T20:15:41Z",
+    "updatedAt": "2026-11-07T20:15:41Z"
+  }
+]

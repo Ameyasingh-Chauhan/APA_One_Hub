@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ORG-SAVANNA",
+    "name": "Savanna Brokers Ltd",
+    "type": "broker",
+    "iraLicence": {
+      "number": "IRA/BR/2019/0442",
+      "expiry": "2027-03-31"
+    },
+    "kraPin": "P051234567X",
+    "contact": {
+      "email": "ops@savannabrokers.example",
+      "phone": "+254 20 555 1180",
+      "address": "Riverside Drive, Nairobi",
+      "postalCode": "00100"
+    },
+    "banking": {
+      "bank": "HDFC Bank",
+      "branch": "Baner, Pune",
+      "accountName": "Savanna Brokers Ltd",
+      "accountNumber": "0170•••••4418"
+    },
+    "commissionRate": 0.15,
+    "insurer": {
+      "code": "APAG",
+      "name": "ACMA Insurance"
+    },
+    "submissionEmail": "submissions@apa-onehub.example"
+  },
+  {
+    "id": "ORG-APA",
+    "name": "ACMA Insurance",
+    "type": "insurer",
+    "insurerCode": "APAG",
+    "iraLicence": {
+      "number": "IRA/INS/0007",
+      "expiry": "2027-12-31"
+    },
+    "contact": {
+      "email": "motor.uw@apainsurance.example",
+      "phone": "+254 20 555 2200",
+      "address": "Apollo Centre, Westlands, Nairobi",
+      "postalCode": "00100"
+    }
+  }
+]
