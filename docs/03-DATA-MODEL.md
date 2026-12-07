@@ -665,3 +665,26 @@ extraction.
 
 Keep every seeded name, registration number, PIN and phone number obviously fictitious, and
 show a `Demo data` chip in the header so nobody mistakes it for live business.
+
+
+## Case fields added for the proposal review and quote generation (Dec 2026)
+
+```jsonc
+"proposal": {                       // set when the broker reviews the proposal form (gate 3)
+  "reviewedAt": "2026-12-07T06:22:27Z", "reviewedBy": "USR-001",
+  "fingerprint": "3f1c9a0b7d2e4a11",  // of the form's values; a later edit makes the review stale
+  "snapshot": { "sections": [ ... ] }, // the form exactly as reviewed: what the underwriter reads
+  "pdf": "generated/proposals/SUB-2026-004128-proposal.pdf",
+  "submittedAt": "2026-12-07T06:23:02Z" // stamped when gate 3 is approved
+},
+"quoteDraft": {                     // set when the underwriter presses Generate quotes (gate 4)
+  "options": [ ... ], "ruleBookVersion": "2026.11", "amended": false, "amendments": { ... },
+  "makerChecker": { "required": false, "reasons": [] },
+  "fingerprint": "a81d2c...",       // of the rating input + amendments; a change makes the draft stale
+  "generatedAt": "...", "generatedBy": "USR-003"
+}
+```
+
+The seed (`app/store/seed_life.py`) adds eight Life cases, one at each stage, after all the Motor data so Motor references do not
+move. None belongs to the customer login. The two issued ones carry real wording, the four rendered PDFs, a rule-based briefing,
+the customer's quote explanation and both message threads.

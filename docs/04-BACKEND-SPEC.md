@@ -112,7 +112,14 @@ PATCH  /cases/{id}/extraction/fields             [B] { path, value } | { path, u
 POST   /cases/{id}/extraction/mismatches/resolve [B] { field, documentId } choose which document's value is right
 PATCH  /documents/{id}                           [B] { classifiedAs } re-classify; recomputes the checklist, recorded on the open gate
 GET    /documents/{id}/pages/{n}                 [A] one page as a PNG, for the review viewer's highlight overlays
+GET    /cases/{id}/proposal                      [B][U] the insurer's proposal form: sections and fields from the verified data, each with its
+                                                 source (document + confidence, application, broker); `submitted` is the snapshot the broker sent
+POST   /cases/{id}/proposal/review               [B] the broker has reviewed the completed form: snapshot + fingerprint + PDF; required for gate 3
+GET    /cases/{id}/proposal/pdf                  [B][U] the reviewed proposal form as a PDF (`?download=true` to save)
 ```
+Gate 3 is blocked until the form has been reviewed as it now stands: an edit after the review changes the fingerprint and asks for
+it again (`proposal_service.blocker`). The proposal form is never a second copy of the data: editing a field on it is a correction to
+the extracted data (`PATCH /cases/{id}/extraction/fields`).
 Errors: `GATE_OUT_OF_SEQUENCE` (an earlier gate is undecided), `GATE_NOT_OPEN`, `GATE_BLOCKED`, `COMMENT_REQUIRED`,
 `GATE_NOT_BUILT` (gates 4 to 8 arrive in later phases), `NOT_EDITABLE` (data can change in OCR review and proposal review only).
 
@@ -126,7 +133,10 @@ GET    /cases?product=             filter by product; every list row carries pro
 
 ### Quotes
 ```
-POST   /cases/{id}/quote           [U] runs when the underwriter accepts at gate 4: generate the FINAL options (rating engine) → quote
+POST   /cases/{id}/quotes/generate [U] the underwriter's **Generate quotes**: the rating engine rates the case at the current terms and
+                                   holds the options on the case (`quoteDraft`, with a fingerprint of the rating input and amendments).
+                                   Gate 4 approve is blocked until they are generated, and again if the terms or data change afterwards;
+                                   approving issues exactly the generated options as the FINAL quote
 GET    /quotes/{id}                [A]
 POST   /quotes/{id}/send           [B] gate 5a broker approval of the insurer's quote → notifies the customer
 POST   /quotes/{id}/requote        [B] ask the underwriter to re-quote (case returns to underwriting_review)

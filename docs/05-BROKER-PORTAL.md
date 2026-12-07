@@ -187,6 +187,17 @@ Activity · Audit · Messages**.
 
 ---
 
+### Proposal form (gate 3)
+
+At `proposal_review` the case opens on a **Proposal form** tab: the insurer's form laid out in sections (Motor: proposer, vehicle,
+use and security, cover, driver, declaration; Life: proposer, occupation and income, plan, health and lifestyle, medical,
+beneficiaries, declaration), every field pre-filled from the verified data with its source, editable in place, required fields
+marked. **Review the proposal** opens it read-only; confirming stamps the review and prints the PDF. The gate's Approve is
+**Submit to the underwriter**, blocked until the form has been reviewed as it now stands.
+
+After the customer accepts a quote the case shows the WF-04 core push with a note that it is automatic: nothing for the broker to
+do until APA issues the policy and the payment link is ready to forward (gate 7).
+
 ## 4. Final quote stage (inside the case)
 
 Shown when the case reaches `quote_review`: the **insurer's** final options, produced when the underwriter
@@ -244,9 +255,13 @@ Selecting a row loads it on the right. A tab beside *Pool* for **My cases**.
    **View source documents**, **Activity history**.
 5. **Risk summary** — a short generated narrative (Vertex, prose only) plus the driver and
    claims history at a glance. Label it *AI-prepared summary — verify against the documents.*
-6. **Decision** — the gate 4 `HitlGate`. Comment box (*required for reject / request info*),
-   then `Accept → send to checker` / `Request information` / `Reject with comments`.
-   On accept the rating engine produces the final quote options. Modify opens an **Amend terms** drawer: premium loading %, excess overrides, limit
+6. **Proposal form tab** (first) — the form exactly as the broker submitted it, with View and Download PDF; then
+   **Documents and extracted data**, Messages and Activity.
+7. **Quotes** — **Generate quotes** rates the case at the current terms (the same engine and the same two or three options as
+   before) and shows them; **Generate again** after amending terms. A change after generating marks them stale.
+8. **Decision** — the gate 4 `HitlGate`. Comment box (*required for reject / request info*),
+   then `Issue the quotes to the broker` / `Request information` / `Reject with comments`.
+   Approve is blocked until the quotes are generated, and issues exactly those options. Modify opens an **Amend terms** drawer: premium loading %, excess overrides, limit
    overrides, added clauses, each with a mandatory reason.
 
 When accepted and flagged, a **Checker review** panel appears below with its own approve/reject

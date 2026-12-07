@@ -93,7 +93,8 @@ real quote there rather than to an estimate here.
   underwriter; build and unit-test the engine and the itemised-breakdown screen now); the composition donut.
 - The `premium_rationale` two-turn verifier and the `<RationaleDrawer>` behind
   **Why this premium?**; `quote_explainer` for the customer-facing option copy.
-- Gate 3 and the proposal review (the insurer's proposal form, pre-filled from extraction).
+- Gate 3 and the proposal review (the insurer's proposal form, pre-filled from extraction). Added Dec 2026: the broker must
+  review the completed form (snapshot + PDF) before submitting; the underwriter generates the quotes explicitly at gate 4.
 
 **Check:** a case moves `submitted_to_broker → ocr_review → proposal_review → underwriting_pool`
 entirely through the UI, with no quote shown to the customer yet. Clicking a field

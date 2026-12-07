@@ -23,7 +23,7 @@ So in this build:
 - The policy-generation pipeline (premium computed in code, Gemini drafts wording, four PDFs)
   runs when the underwriter accepts the risk, and the underwriter approves the issuance.
 - **The insurer prices the risk, so the quote comes after underwriting** (flow B). The broker submits
-  the proposal pack with no price; when the underwriter accepts, the rating engine produces the
+  the reviewed proposal form and pack with no price; the underwriter reads it, presses **Generate quotes**, and approving issues the
   **final quote options** (with any amended terms already in). The broker sends them to the customer
   and the customer accepts, so the premium cannot change after acceptance. Until then the broker may
   only show a clearly-labelled indicative estimate. The **debit note**, with gross, commission and net,

@@ -184,11 +184,11 @@ Build the app so this runs start to finish without touching any JSON by hand.
 4. **Gate 2 — OCR review:** Santosh sees the extracted values beside the source document with a
    confidence heatmap and cross-document mismatch flags. He corrects what is wrong and approves.
 5. **Gate 3 — Proposal:** the broker completes the proposal / underwriting form (pre-filled from the
-   extracted data, with every field the insurer requires) and approves the assembled pack. It goes
-   to APA **before any quote**: the customer has not seen a price yet.
+   extracted data, with every field the insurer requires), **reviews it** (which prints it as a PDF) and
+   submits the pack. It goes to APA **before any quote**: the customer has not seen a price yet.
 6. **Gate 4 — Underwriting:** the case lands in **Piraji's** (APA's underwriter) workbench with
-   the broker's pack: documents, verified extracted data, mismatch flags. It shows the risk
-   summary, validation results, duplicate check and SLA timer. He **accepts** (the backend rates
+   the broker's pack: the submitted proposal form first, then documents, verified extracted data, mismatch flags. It shows the risk
+   summary, validation results, duplicate check and SLA timer. He presses **Generate quotes**, checks them, and **issues** them (the backend rates
    the risk with deterministic tables (India Motor Tariff structure) plus GST and produces two or three **final quote
    options**; Piraji can amend terms), refers back to the broker with a question, or declines
    (high-value cases route to a maker-checker step first, and Sushil can act as the checker).
