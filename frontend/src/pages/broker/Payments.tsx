@@ -5,7 +5,7 @@ import { AlertTriangle, CheckCircle2, Download, FilePlus2, HandCoins, Receipt, S
 import { Badge, Button, Card, EmptyState, KpiCard, Modal, StatusPill, Switch, TabPanel, Tabs, Table, type Column } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES, formatKESCompact } from '@/lib/format';
+import { formatDate, formatINR, formatINRCompact } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { LEG_LABEL, payoutOf, type DebitNoteView, type PaymentView, type Reconciliation } from '@/lib/paymentTypes';
 import { downloadReceipt } from '@/lib/receipt';
@@ -80,7 +80,7 @@ function Premiums({ notes, received, loading, error, onRetry }: { notes: DebitNo
     { key: 'insured', header: 'Insured', render: (n) => n.customerName, hideOnMobile: true },
     { key: 'due', header: 'Due', render: (n) => <span className={cn(n.status === 'overdue' && 'font-semibold text-danger')}>{formatDate(n.paymentLink?.dueDate ?? n.dueDate)}</span> },
     { key: 'status', header: 'Status', render: (n) => <StatusPill status={n.status} label={!n.paymentLink && n.status !== 'overdue' ? 'APA link not forwarded' : undefined} />, hideOnMobile: true },
-    { key: 'amount', header: 'Premium (with GST)', numeric: true, render: (n) => formatKES(n.grossAmount) },
+    { key: 'amount', header: 'Premium (with GST)', numeric: true, render: (n) => formatINR(n.grossAmount) },
     { key: 'act', header: '', render: (n) => (
       <div className="flex justify-end gap-2">
         {!n.paymentLink && n.caseId && <Link to={`/broker/submissions/${n.caseId}`}><Button size="sm" variant="outline" leftIcon={<Send size={14} />}>Forward APA's link</Button></Link>}
@@ -91,9 +91,9 @@ function Premiums({ notes, received, loading, error, onRetry }: { notes: DebitNo
   return (
     <>
       <div className="mb-4 grid gap-4 sm:grid-cols-3">
-        <KpiCard label="Customers yet to pay APA" value={outstanding} format={formatKESCompact} secondary={`${notes.length} debit note${notes.length === 1 ? '' : 's'}`} />
-        <KpiCard label="Overdue" value={overdue.reduce((s, n) => s + n.grossAmount, 0)} format={formatKESCompact} secondary={`${overdue.length} past the due date`} emphasis={overdue.length > 0} />
-        <KpiCard label="Received by APA" value={received.reduce((s, n) => s + n.grossAmount, 0)} format={formatKESCompact} secondary={`${received.length} premium${received.length === 1 ? '' : 's'} paid`} />
+        <KpiCard label="Customers yet to pay APA" value={outstanding} format={formatINRCompact} secondary={`${notes.length} debit note${notes.length === 1 ? '' : 's'}`} />
+        <KpiCard label="Overdue" value={overdue.reduce((s, n) => s + n.grossAmount, 0)} format={formatINRCompact} secondary={`${overdue.length} past the due date`} emphasis={overdue.length > 0} />
+        <KpiCard label="Received by APA" value={received.reduce((s, n) => s + n.grossAmount, 0)} format={formatINRCompact} secondary={`${received.length} premium${received.length === 1 ? '' : 's'} paid`} />
       </div>
       <Card padded={false}>
         {error ? <EmptyState title="We couldn't load the debit notes" body={error} action={<Button variant="outline" onClick={onRetry}>Try again</Button>} /> : (
@@ -115,10 +115,10 @@ function BrokerPayouts({ notes, loading }: { notes: DebitNoteView[]; loading: bo
   const sum = (xs: DebitNoteView[]) => xs.reduce((s, n) => s + payoutOf(n), 0);
   const cols: Column<DebitNoteView>[] = [
     { key: 'policy', header: 'Policy', render: (n) => <span>{n.policyId}<span className="block text-caption text-fg-subtle">{n.customerName} · {n.subject}</span></span> },
-    { key: 'premium', header: 'Premium APA received', numeric: true, render: (n) => formatKES(n.grossAmount), hideOnMobile: true },
+    { key: 'premium', header: 'Premium APA received', numeric: true, render: (n) => formatINR(n.grossAmount), hideOnMobile: true },
     { key: 'payout', header: 'Your payout', numeric: true, render: (n) => (
-      <span className="whitespace-nowrap"><strong>{formatKES(payoutOf(n))}</strong>
-        <span className="block text-caption text-fg-subtle">{n.brokerPayout?.status === 'pending' || !n.brokerPayout ? 'Suggested; APA decides' : n.brokerPayout.amount !== n.brokerPayout.suggested ? `Set by APA (suggested ${formatKES(n.brokerPayout.suggested)})` : 'Set by APA'}</span></span>
+      <span className="whitespace-nowrap"><strong>{formatINR(payoutOf(n))}</strong>
+        <span className="block text-caption text-fg-subtle">{n.brokerPayout?.status === 'pending' || !n.brokerPayout ? 'Suggested; APA decides' : n.brokerPayout.amount !== n.brokerPayout.suggested ? `Set by APA (suggested ${formatINR(n.brokerPayout.suggested)})` : 'Set by APA'}</span></span>
     ) },
     { key: 'status', header: 'Status', render: (n) => {
       const s = n.brokerPayout?.status ?? 'pending';
@@ -129,9 +129,9 @@ function BrokerPayouts({ notes, loading }: { notes: DebitNoteView[]; loading: bo
   return (
     <>
       <div className="mb-4 grid gap-4 sm:grid-cols-3">
-        <KpiCard label="Paid to you" value={sum(paid)} format={formatKESCompact} secondary={`${paid.length} polic${paid.length === 1 ? 'y' : 'ies'}`} />
-        <KpiCard label="Set by APA, to be paid" value={sum(decided)} format={formatKESCompact} secondary={`${decided.length} polic${decided.length === 1 ? 'y' : 'ies'}`} />
-        <KpiCard label="Awaiting APA's decision" value={sum(pending)} format={formatKESCompact} secondary="Suggested figures; APA may change them" />
+        <KpiCard label="Paid to you" value={sum(paid)} format={formatINRCompact} secondary={`${paid.length} polic${paid.length === 1 ? 'y' : 'ies'}`} />
+        <KpiCard label="Set by APA, to be paid" value={sum(decided)} format={formatINRCompact} secondary={`${decided.length} polic${decided.length === 1 ? 'y' : 'ies'}`} />
+        <KpiCard label="Awaiting APA's decision" value={sum(pending)} format={formatINRCompact} secondary="Suggested figures; APA may change them" />
       </div>
       <Card padded={false} title="Payouts on premiums APA has received" subtitle="APA sets each payout from the premium it received, then pays it by bank transfer.">
         <Table columns={cols} rows={notes} rowKey={(n) => n.id} loading={loading} mobileTitle={(n) => n.policyId} caption="Broker payouts"
@@ -179,7 +179,7 @@ export function ReconciliationTab({ data, error, notes, onChanged, canAdjust = f
     { key: 'method', header: 'Method', render: (p) => p.methodLabel, hideOnMobile: true },
     { key: 'why', header: 'Reason', className: 'min-w-[220px]', render: (p) => <span className="text-small text-fg-muted">{p.reconciliation?.exceptionReason ?? '—'}</span> },
     { key: 'status', header: 'Status', render: (p) => <StatusPill status={p.reconciliation?.status} label={p.reconciliation?.status === 'pending' ? 'Pending match' : undefined} /> },
-    { key: 'amount', header: 'Amount', numeric: true, render: (p) => formatKES(p.amount) },
+    { key: 'amount', header: 'Amount', numeric: true, render: (p) => formatINR(p.amount) },
     { key: 'act', header: '', render: (p) => <Button size="sm" variant="outline" onClick={() => { setResolving(p); setAction('match'); setNote(''); setErr(null); }}>Resolve</Button> },
   ];
   const trend = data.trend.map((t) => ({ ...t, week: t.date }));
@@ -205,7 +205,7 @@ export function ReconciliationTab({ data, error, notes, onChanged, canAdjust = f
       </div>
 
       <Modal open={!!resolving} onClose={() => !busy && setResolving(null)} dismissible={!busy} size="sm" title={`Resolve ${resolving?.id ?? ''}`}
-        description={resolving ? `${formatKES(resolving.amount)} · ${resolving.methodLabel} · ${resolving.reconciliation?.exceptionReason ?? ''}` : undefined}
+        description={resolving ? `${formatINR(resolving.amount)} · ${resolving.methodLabel} · ${resolving.reconciliation?.exceptionReason ?? ''}` : undefined}
         footer={<><Button variant="outline" onClick={() => setResolving(null)} disabled={busy}>Cancel</Button><Button loading={busy} disabled={note.trim().length < 3} onClick={() => void resolve()}>Save</Button></>}>
         <fieldset className="space-y-2">
           <legend className="mb-1 text-small font-semibold text-fg">What should happen?</legend>
@@ -254,7 +254,7 @@ function AdjustmentModal({ open, onClose, notes, onSaved }: { open: boolean; onC
       <div className="space-y-3 text-small">
         <label className="block"><span className="mb-1 block font-medium text-fg">Debit note</span>
           <select value={dn} onChange={(e) => setDn(e.target.value)} className={field}><option value="">Choose…</option>
-            {notes.map((n) => <option key={n.id} value={n.id}>{n.id} · {n.customerName} · {formatKES(n.grossAmount)}</option>)}</select></label>
+            {notes.map((n) => <option key={n.id} value={n.id}>{n.id} · {n.customerName} · {formatINR(n.grossAmount)}</option>)}</select></label>
         <label className="block"><span className="mb-1 block font-medium text-fg">Kind</span>
           <select value={kind} onChange={(e) => setKind(e.target.value as typeof kind)} className={field}>
             <option value="refund">Refund</option><option value="reversal">Reversal</option><option value="partial">Part payment</option></select></label>
@@ -277,7 +277,7 @@ export function Receipts({ rows, loading }: { rows: PaymentView[]; loading: bool
     { key: 'leg', header: 'Leg', render: (p) => <span>{LEG_LABEL[p.leg]}<span className="block text-caption text-fg-subtle">{p.payerLabel} → {p.payeeLabel}</span></span> },
     { key: 'method', header: 'Method', render: (p) => p.methodLabel, hideOnMobile: true },
     { key: 'recon', header: 'Reconciliation', render: (p) => <StatusPill status={p.reconciliation?.status} />, hideOnMobile: true },
-    { key: 'amount', header: 'Amount', numeric: true, render: (p) => formatKES(p.amount) },
+    { key: 'amount', header: 'Amount', numeric: true, render: (p) => formatINR(p.amount) },
     { key: 'pdf', header: '', render: (p) => p.hasReceipt ? (
       <Button size="sm" variant="ghost" leftIcon={<Download size={14} />} aria-label={`Download receipt ${p.receiptNo}`}
         onClick={() => void downloadReceipt(p.id, p.receiptNo).catch(() => toast.error('Receipt not downloaded', 'Please try again.'))}>PDF</Button>

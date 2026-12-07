@@ -9,8 +9,8 @@
     "entityId": "SUB-2026-004115",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-27T03:12:41Z",
-    "finishedAt": "2026-11-27T03:12:53Z",
+    "startedAt": "2026-12-07T02:45:36Z",
+    "finishedAt": "2026-12-07T02:45:48Z",
     "durationMs": 12608,
     "steps": [],
     "systemsTouched": [
@@ -19,7 +19,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-27T03:12:41Z",
+        "at": "2026-12-07T02:45:36Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -39,8 +39,8 @@
     "entityId": "SUB-2026-004116",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-26T05:36:41Z",
-    "finishedAt": "2026-11-26T05:36:53Z",
+    "startedAt": "2026-12-06T05:09:36Z",
+    "finishedAt": "2026-12-06T05:09:48Z",
     "durationMs": 12748,
     "steps": [],
     "systemsTouched": [
@@ -48,7 +48,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-26T05:36:41Z",
+        "at": "2026-12-06T05:09:36Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -68,8 +68,8 @@
     "entityId": "SUB-2026-004122",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-25T18:53:29Z",
-    "finishedAt": "2026-11-25T18:53:34Z",
+    "startedAt": "2026-12-05T18:26:24Z",
+    "finishedAt": "2026-12-05T18:26:29Z",
     "durationMs": 5480,
     "steps": [],
     "systemsTouched": [
@@ -79,7 +79,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-25T18:53:29Z",
+        "at": "2026-12-05T18:26:24Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -99,8 +99,8 @@
     "entityId": "SUB-2026-004119",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-25T15:41:29Z",
-    "finishedAt": "2026-11-25T15:41:36Z",
+    "startedAt": "2026-12-05T15:14:24Z",
+    "finishedAt": "2026-12-05T15:14:31Z",
     "durationMs": 7662,
     "steps": [],
     "systemsTouched": [
@@ -109,7 +109,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-25T15:41:29Z",
+        "at": "2026-12-05T15:14:24Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -129,8 +129,8 @@
     "entityId": "SUB-2026-004114",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-25T02:55:41Z",
-    "finishedAt": "2026-11-25T02:55:53Z",
+    "startedAt": "2026-12-05T02:28:36Z",
+    "finishedAt": "2026-12-05T02:28:48Z",
     "durationMs": 12286,
     "steps": [],
     "systemsTouched": [
@@ -139,7 +139,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-25T02:55:41Z",
+        "at": "2026-12-05T02:28:36Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -159,8 +159,8 @@
     "entityId": "SUB-2026-004120",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-25T00:48:41Z",
-    "finishedAt": "2026-11-25T00:48:47Z",
+    "startedAt": "2026-12-05T00:21:36Z",
+    "finishedAt": "2026-12-05T00:21:42Z",
     "durationMs": 6109,
     "steps": [],
     "systemsTouched": [
@@ -168,7 +168,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-25T00:48:41Z",
+        "at": "2026-12-05T00:21:36Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -188,8 +188,8 @@
     "entityId": "SUB-2026-004117",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-24T14:18:17Z",
-    "finishedAt": "2026-11-24T14:18:26Z",
+    "startedAt": "2026-12-04T13:51:12Z",
+    "finishedAt": "2026-12-04T13:51:21Z",
     "durationMs": 9437,
     "steps": [],
     "systemsTouched": [
@@ -199,7 +199,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-24T14:18:17Z",
+        "at": "2026-12-04T13:51:12Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -219,8 +219,8 @@
     "entityId": "SUB-2026-004123",
     "triggeredBy": "USR-001",
     "status": "completed",
-    "startedAt": "2026-11-23T22:02:17Z",
-    "finishedAt": "2026-11-23T22:02:27Z",
+    "startedAt": "2026-12-03T21:35:12Z",
+    "finishedAt": "2026-12-03T21:35:22Z",
     "durationMs": 10965,
     "steps": [],
     "systemsTouched": [
@@ -229,7 +229,7 @@
     ],
     "logs": [
       {
-        "at": "2026-11-23T22:02:17Z",
+        "at": "2026-12-03T21:35:12Z",
         "level": "info",
         "message": "Seeded historical run (no step detail)"
       }
@@ -238,5 +238,596 @@
     "error": null,
     "retryCount": 0,
     "seeded": true
+  },
+  {
+    "id": "AE-558120",
+    "workflowId": "WF-01",
+    "workflowName": "Intake & classification",
+    "correlationId": "6f4e-ea42-f984",
+    "idempotencyKey": null,
+    "entityType": "case",
+    "entityId": "SUB-2026-004135",
+    "triggeredBy": "USR-004",
+    "status": "completed",
+    "startedAt": "2026-12-07T10:07:01Z",
+    "finishedAt": "2026-12-07T10:07:10Z",
+    "durationMs": 8577,
+    "steps": [
+      {
+        "id": "receive",
+        "label": "Receive documents",
+        "description": "Store the files and check they open",
+        "systems": [
+          "DMS"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:01Z",
+        "durationMs": 312,
+        "detail": "4 files stored",
+        "warning": null
+      },
+      {
+        "id": "classify",
+        "label": "Classify documents",
+        "description": "Work out what each file is",
+        "systems": [
+          "VERTEX_AI"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:02Z",
+        "durationMs": 7875,
+        "detail": "4 classified",
+        "warning": null
+      },
+      {
+        "id": "checklist",
+        "label": "Check required documents",
+        "description": "Tick off the document checklist",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:10Z",
+        "durationMs": 312,
+        "detail": "All required documents present",
+        "warning": null
+      }
+    ],
+    "systemsTouched": [
+      "DMS",
+      "VERTEX_AI"
+    ],
+    "logs": [],
+    "result": {
+      "caseId": "SUB-2026-004135",
+      "classified": 4,
+      "checklist": [
+        {
+          "key": "kyc_id",
+          "label": "KYC ID (Aadhaar, PAN, national ID or passport)",
+          "required": true,
+          "status": "present",
+          "documentId": "DOC-245f3713"
+        },
+        {
+          "key": "address_proof",
+          "label": "Address proof (electricity bill or similar)",
+          "required": true,
+          "status": "present",
+          "documentId": "DOC-723d5a44"
+        },
+        {
+          "key": "birth_certificate",
+          "label": "Birth certificate",
+          "required": true,
+          "status": "present",
+          "documentId": "DOC-2545d194"
+        },
+        {
+          "key": "income_proof",
+          "label": "Income proof (last 3 months' payslips)",
+          "required": true,
+          "status": "present",
+          "documentId": "DOC-c83219a0"
+        },
+        {
+          "key": "life_proposal_form",
+          "label": "Life proposal form (signed)",
+          "required": false,
+          "status": "not_applicable",
+          "note": "Optional"
+        },
+        {
+          "key": "beneficiary_form",
+          "label": "Beneficiary / nominee form",
+          "required": false,
+          "status": "not_applicable",
+          "note": "Optional"
+        },
+        {
+          "key": "medical_report",
+          "label": "Medical examination report",
+          "required": false,
+          "status": "not_applicable",
+          "note": "The sum assured is not over ₹50,00,000"
+        },
+        {
+          "key": "bank_mandate",
+          "label": "Premium payment mandate",
+          "required": false,
+          "status": "not_applicable",
+          "note": "Optional"
+        }
+      ],
+      "missing": [],
+      "issues": [],
+      "documents": [
+        {
+          "filename": "kyc_doc.jpg",
+          "pages": 1,
+          "category": "national_id",
+          "label": "National ID / Aadhaar",
+          "confidence": 0.99,
+          "id": "DOC-245f3713",
+          "legibility": "good",
+          "issue": null,
+          "source": "vertex"
+        },
+        {
+          "filename": "address.jpg",
+          "pages": 1,
+          "category": "address_proof",
+          "label": "Address proof",
+          "confidence": 0.98,
+          "id": "DOC-723d5a44",
+          "legibility": "good",
+          "issue": null,
+          "source": "vertex"
+        },
+        {
+          "filename": "Birth_certificate.png",
+          "pages": 1,
+          "category": "birth_certificate",
+          "label": "Birth certificate",
+          "confidence": 0.99,
+          "id": "DOC-2545d194",
+          "legibility": "good",
+          "issue": null,
+          "source": "vertex"
+        },
+        {
+          "filename": "salary_slip.png",
+          "pages": 1,
+          "category": "income_proof",
+          "label": "Payslips",
+          "confidence": 0.99,
+          "id": "DOC-c83219a0",
+          "legibility": "good",
+          "issue": null,
+          "source": "vertex"
+        }
+      ]
+    },
+    "error": null,
+    "retryCount": 0,
+    "retryOf": null,
+    "payload": {
+      "caseId": "SUB-2026-004135",
+      "documentIds": [
+        "DOC-723d5a44",
+        "DOC-2545d194",
+        "DOC-245f3713",
+        "DOC-c83219a0"
+      ]
+    },
+    "createdAt": "2026-12-07T10:07:01Z",
+    "updatedAt": "2026-12-07T10:07:10Z"
+  },
+  {
+    "id": "AE-558121",
+    "workflowId": "WF-02",
+    "workflowName": "Document intelligence",
+    "correlationId": "3511-9572-9eac",
+    "idempotencyKey": "SUB-2026-004135:extract:0ee6bee250:0",
+    "entityType": "case",
+    "entityId": "SUB-2026-004135",
+    "triggeredBy": "USR-004",
+    "status": "completed",
+    "startedAt": "2026-12-07T10:07:31Z",
+    "finishedAt": "2026-12-07T10:07:57Z",
+    "durationMs": 25342,
+    "steps": [
+      {
+        "id": "upload",
+        "label": "Gather documents",
+        "description": "Collect every file on the case",
+        "systems": [
+          "DMS"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:31Z",
+        "durationMs": 312,
+        "detail": "4 documents",
+        "warning": null
+      },
+      {
+        "id": "classify",
+        "label": "Classify documents",
+        "description": "Confirm what each file is",
+        "systems": [
+          "VERTEX_AI"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:32Z",
+        "durationMs": 312,
+        "detail": "All 4 already classified",
+        "warning": null
+      },
+      {
+        "id": "ocr",
+        "label": "Read pages",
+        "description": "Open each file and prepare its pages",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:32Z",
+        "durationMs": 311,
+        "detail": "4 pages across 4 documents",
+        "warning": null
+      },
+      {
+        "id": "extract",
+        "label": "Extract fields",
+        "description": "Gemini reads every document",
+        "systems": [
+          "VERTEX_AI"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:32Z",
+        "durationMs": 12577,
+        "detail": "24 fields from 4 documents",
+        "warning": null
+      },
+      {
+        "id": "cross_check",
+        "label": "Cross-check documents",
+        "description": "Reconcile the same fact across documents",
+        "systems": [
+          "VERTEX_AI"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:45Z",
+        "durationMs": 10281,
+        "detail": "3 fields compared, 1 to confirm",
+        "warning": null
+      },
+      {
+        "id": "validate",
+        "label": "Validate",
+        "description": "Business rules and the duplicate check",
+        "systems": [
+          "APAG_CORE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:55Z",
+        "durationMs": 1140,
+        "detail": "1 blocking issue",
+        "warning": null
+      },
+      {
+        "id": "score",
+        "label": "Score confidence",
+        "description": "Overall and per-field confidence",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:07:56Z",
+        "durationMs": 312,
+        "detail": "99% overall confidence",
+        "warning": null
+      }
+    ],
+    "systemsTouched": [
+      "DMS",
+      "VERTEX_AI",
+      "APAG_CORE"
+    ],
+    "logs": [
+      {
+        "at": "2026-12-07T10:07:37Z",
+        "level": "info",
+        "message": "Gemini returned 5 fields from address.jpg"
+      },
+      {
+        "at": "2026-12-07T10:07:38Z",
+        "level": "info",
+        "message": "Gemini returned 5 fields from kyc_doc.jpg"
+      },
+      {
+        "at": "2026-12-07T10:07:38Z",
+        "level": "info",
+        "message": "Gemini returned 7 fields from Birth_certificate.png"
+      },
+      {
+        "at": "2026-12-07T10:07:45Z",
+        "level": "info",
+        "message": "Gemini returned 7 fields from salary_slip.png"
+      },
+      {
+        "at": "2026-12-07T10:07:55Z",
+        "level": "info",
+        "message": "2 of 3 fields agree across documents; Gemini judged 1 discrepancy, 1 need confirmation"
+      }
+    ],
+    "result": {
+      "caseId": "SUB-2026-004135",
+      "extractionId": "EXT-edcdd12c",
+      "fieldCount": 23,
+      "documentCount": 4,
+      "overallConfidence": 0.9912,
+      "durationMs": 25047,
+      "model": "gemini-3.8-flash",
+      "source": "vertex",
+      "fallbackDocuments": [],
+      "needingReview": 0,
+      "lowConfidenceReview": 0,
+      "blocking": 0,
+      "mismatches": 1,
+      "missingItems": [],
+      "blockers": [
+        "Cross-document fields match: 1 field(s) differ between documents",
+        "Address proof document DOC-723d5a44 names ANNES GEORGE THOMAS instead of the applicant Ameyasingh Rajkumarsingh Chauhan, violating documentation requirements under LF-DOC-01 until verified or replaced."
+      ],
+      "crossCheckSource": "vertex",
+      "rationaleStatus": "verified"
+    },
+    "error": null,
+    "retryCount": 0,
+    "retryOf": null,
+    "payload": {
+      "caseId": "SUB-2026-004135",
+      "force": false,
+      "previousStatus": "submitted_to_broker"
+    },
+    "createdAt": "2026-12-07T10:07:31Z",
+    "updatedAt": "2026-12-07T10:07:57Z"
+  },
+  {
+    "id": "AE-558122",
+    "workflowId": "WF-04",
+    "workflowName": "Core submission push",
+    "correlationId": "f949-56ce-065a",
+    "idempotencyKey": "SUB-2026-004135:corepush:OPT-LF-A",
+    "entityType": "case",
+    "entityId": "SUB-2026-004135",
+    "triggeredBy": "USR-004",
+    "status": "completed",
+    "startedAt": "2026-12-07T10:12:44Z",
+    "finishedAt": "2026-12-07T10:12:49Z",
+    "durationMs": 5047,
+    "steps": [
+      {
+        "id": "package",
+        "label": "Assemble the policy package",
+        "description": "Customer, risk, chosen option and premium",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:44Z",
+        "durationMs": 312,
+        "detail": "Term life: Standard · ₹3,540",
+        "warning": null
+      },
+      {
+        "id": "connect",
+        "label": "Connect to the APAG core",
+        "description": "Open a session with the insurer's system",
+        "systems": [
+          "APAG_CORE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:45Z",
+        "durationMs": 922,
+        "detail": "Session open",
+        "warning": null
+      },
+      {
+        "id": "customer",
+        "label": "Register the customer",
+        "description": "Create or match the customer record",
+        "systems": [
+          "APAG_CORE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:46Z",
+        "durationMs": 1125,
+        "detail": "Customer record ready",
+        "warning": null
+      },
+      {
+        "id": "risk",
+        "label": "Register the risk",
+        "description": "The vehicle or the life assured, with the terms",
+        "systems": [
+          "APAG_CORE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:47Z",
+        "durationMs": 593,
+        "detail": "Life assured registered",
+        "warning": null
+      },
+      {
+        "id": "reserve",
+        "label": "Reserve the policy number",
+        "description": "Hold a number for the policy",
+        "systems": [
+          "APAG_CORE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:47Z",
+        "durationMs": 875,
+        "detail": "Policy number held",
+        "warning": null
+      },
+      {
+        "id": "confirm",
+        "label": "Core acceptance",
+        "description": "The core confirms it holds the risk",
+        "systems": [
+          "APAG_CORE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:48Z",
+        "durationMs": 577,
+        "detail": "Accepted by the core",
+        "warning": null
+      }
+    ],
+    "systemsTouched": [
+      "APAG_CORE"
+    ],
+    "logs": [],
+    "result": {
+      "caseId": "SUB-2026-004135",
+      "coreRef": "COR-601B0BA9",
+      "option": "Term life: Standard",
+      "premium": 3540,
+      "quoteId": "QT-26-02213",
+      "nextRunId": "AE-558123"
+    },
+    "error": null,
+    "retryCount": 0,
+    "retryOf": null,
+    "payload": {
+      "caseId": "SUB-2026-004135"
+    },
+    "createdAt": "2026-12-07T10:12:44Z",
+    "updatedAt": "2026-12-07T10:12:49Z"
+  },
+  {
+    "id": "AE-558123",
+    "workflowId": "WF-05",
+    "workflowName": "Policy issuance",
+    "correlationId": "f949-56ce-065a",
+    "idempotencyKey": "SUB-2026-004135:issue:COR-601B0BA9",
+    "entityType": "case",
+    "entityId": "SUB-2026-004135",
+    "triggeredBy": "USR-004",
+    "status": "completed",
+    "startedAt": "2026-12-07T10:12:49Z",
+    "finishedAt": "2026-12-07T10:13:17Z",
+    "durationMs": 27454,
+    "steps": [
+      {
+        "id": "gather",
+        "label": "Gather the accepted terms",
+        "description": "The quote the customer chose, and the verified data",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:49Z",
+        "durationMs": 484,
+        "detail": "Term life: Standard · P/LF/26/00041",
+        "warning": null
+      },
+      {
+        "id": "rate",
+        "label": "Confirm the premium",
+        "description": "The rating engine is run again to prove the accepted price still stands",
+        "systems": [
+          "RATING_ENGINE"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:50Z",
+        "durationMs": 327,
+        "detail": "₹3,540 confirmed",
+        "warning": null
+      },
+      {
+        "id": "wording",
+        "label": "Draft the policy wording",
+        "description": "Gemini writes the prose and picks the clauses. It writes no figures",
+        "systems": [
+          "VERTEX_AI"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:12:50Z",
+        "durationMs": 24141,
+        "detail": "2 clauses",
+        "warning": null
+      },
+      {
+        "id": "figures",
+        "label": "Insert the figures",
+        "description": "Every amount, limit and date comes from the quote, never from the model",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:13:14Z",
+        "durationMs": 327,
+        "detail": "11 figures inserted from the quote; no number came from the model unless the rule book or quote prints it",
+        "warning": null
+      },
+      {
+        "id": "render",
+        "label": "Render the four documents",
+        "description": "Schedule, policy document, certificate and debit note",
+        "systems": [
+          "DMS"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:13:15Z",
+        "durationMs": 547,
+        "detail": "Schedule, policy document, certificate, debit note",
+        "warning": null
+      },
+      {
+        "id": "register",
+        "label": "Register the certificate",
+        "description": "The certificate is lodged so it can be verified",
+        "systems": [
+          "DMVIC"
+        ],
+        "status": "done",
+        "startedAt": "2026-12-07T10:13:16Z",
+        "durationMs": 782,
+        "detail": "Certificate filed with the core",
+        "warning": null
+      },
+      {
+        "id": "handoff",
+        "label": "Hand over for approval",
+        "description": "The underwriter reviews and issues the policy",
+        "systems": [],
+        "status": "done",
+        "startedAt": "2026-12-07T10:13:16Z",
+        "durationMs": 358,
+        "detail": "With the underwriter for approval",
+        "warning": null
+      }
+    ],
+    "systemsTouched": [
+      "RATING_ENGINE",
+      "VERTEX_AI",
+      "APAG_CORE"
+    ],
+    "logs": [],
+    "result": {
+      "caseId": "SUB-2026-004135",
+      "policyId": "P/LF/26/00041",
+      "debitNoteId": "DN-26-10934",
+      "wordingSource": "vertex",
+      "documents": [
+        "schedule",
+        "policy",
+        "certificate",
+        "debitNote"
+      ],
+      "premium": 3540,
+      "dmvicRef": null,
+      "note": null
+    },
+    "error": null,
+    "retryCount": 0,
+    "retryOf": null,
+    "payload": {
+      "caseId": "SUB-2026-004135"
+    },
+    "createdAt": "2026-12-07T10:12:49Z",
+    "updatedAt": "2026-12-07T10:13:17Z"
   }
 ]

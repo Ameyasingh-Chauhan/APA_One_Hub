@@ -11,7 +11,7 @@ import { QuoteOptions } from '@/components/quote/QuoteOptions';
 import { Badge, Button, Card, CopyRef, EmptyState, Modal, Skeleton, Spinner, TabPanel, Tabs, Timeline, type TimelineItem } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { CustomerCaseView } from '@/lib/caseTypes';
-import { formatDate, formatKES, formatRelative } from '@/lib/format';
+import { formatDate, formatINR, formatRelative } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import type { DebitNoteView } from '@/lib/paymentTypes';
 import type { PolicyDocLink } from '@/lib/policyTypes';
@@ -139,7 +139,7 @@ export default function ApplicationDetail() {
           actions={<Badge tone={d.paymentRequest.status === 'paid' ? 'ok' : 'warn'} dot>{d.paymentRequest.status === 'paid' ? 'Paid' : 'Awaiting payment'}</Badge>}>
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
-              <p className="tabular text-h1 font-semibold text-fg">{formatKES(d.paymentRequest.amount)}</p>
+              <p className="tabular text-h1 font-semibold text-fg">{formatINR(d.paymentRequest.amount)}</p>
               {d.paymentRequest.status === 'paid'
                 ? <p className="mt-1 flex items-center gap-1.5 text-small font-medium text-ok"><CheckCircle2 size={16} aria-hidden="true" />Paid. Your policy is active and its documents are in My policies.</p>
                 : <p className="mt-1 text-small text-fg-muted">Pay ACMA Insurance directly by <strong className="text-fg">{formatDate(d.paymentRequest.dueDate)}</strong> and your policy becomes active. {d.broker?.name ?? 'Your broker'} sent you APA's payment link.</p>}
@@ -150,7 +150,7 @@ export default function ApplicationDetail() {
                 onClick={() => setDebitNote({ kind: 'debit_note', label: 'Premium invoice', url: `/api/policies/${d.paymentRequest?.policyId}/documents/debit_note`, generatedAt: null })}>View the premium invoice</Button>
               {d.paymentRequest.status === 'paid'
                 ? <Link to="/customer/policies"><Button leftIcon={<FileText size={16} />}>My policies</Button></Link>
-                : <Button size="lg" leftIcon={<Wallet size={18} />} loading={opening} onClick={() => void openPay(d.paymentRequest?.debitNoteId ?? '')}>Pay {formatKES(d.paymentRequest.amount)}</Button>}
+                : <Button size="lg" leftIcon={<Wallet size={18} />} loading={opening} onClick={() => void openPay(d.paymentRequest?.debitNoteId ?? '')}>Pay {formatINR(d.paymentRequest.amount)}</Button>}
             </div>
           </div>
           <p className="mt-3 flex items-center gap-2 text-caption text-fg-subtle"><Wallet size={14} aria-hidden="true" />Your policy documents appear in My policies as soon as the premium is paid.</p>
@@ -171,7 +171,7 @@ export default function ApplicationDetail() {
               <p className="text-small text-fg-subtle">{q.explanation?.nextStep ?? 'When you accept, your application is registered with the insurer and your policy is prepared.'}</p>
             </div>
           )}
-          {accepted && <p className="mt-4 flex items-center gap-2 text-small font-medium text-ok"><CheckCircle2 size={16} aria-hidden="true" />You accepted {accepted.name} for {formatKES(accepted.breakdown.totalPayable)}{q.customerDecision?.at ? ` on ${formatDate(q.customerDecision.at)}` : ''}. {d.step.key === 'issuing' && 'Your policy is being prepared.'}</p>}
+          {accepted && <p className="mt-4 flex items-center gap-2 text-small font-medium text-ok"><CheckCircle2 size={16} aria-hidden="true" />You accepted {accepted.name} for {formatINR(accepted.breakdown.totalPayable)}{q.customerDecision?.at ? ` on ${formatDate(q.customerDecision.at)}` : ''}. {d.step.key === 'issuing' && 'Your policy is being prepared.'}</p>}
         </Card>
       )}
 
@@ -219,8 +219,8 @@ export default function ApplicationDetail() {
       <Modal open={confirm === 'accept'} onClose={() => !busy && setConfirm(null)} dismissible={!busy} size="sm" title={chosen ? `Accept ${chosen.name}?` : 'Accept this quote?'}
         footer={<><Button variant="outline" onClick={() => setConfirm(null)} disabled={busy}>Not yet</Button><Button variant="success" loading={busy} onClick={() => void decide('approve')}>Yes, accept</Button></>}>
         <div className="space-y-2 text-small text-fg-muted">
-          {chosen && <p>You are choosing <strong className="text-fg">{chosen.name}</strong> for <strong className="text-fg">{formatKES(chosen.breakdown.totalPayable)}</strong>
-            {chosen.breakdown.instalment && chosen.breakdown.instalment.periodsPerYear > 1 ? <> ({formatKES(chosen.breakdown.instalment.amount)} {chosen.breakdown.instalment.frequency.replace('_', '-')})</> : null}. The price will not change after you accept.</p>}
+          {chosen && <p>You are choosing <strong className="text-fg">{chosen.name}</strong> for <strong className="text-fg">{formatINR(chosen.breakdown.totalPayable)}</strong>
+            {chosen.breakdown.instalment && chosen.breakdown.instalment.periodsPerYear > 1 ? <> ({formatINR(chosen.breakdown.instalment.amount)} {chosen.breakdown.instalment.frequency.replace('_', '-')})</> : null}. The price will not change after you accept.</p>}
           <p>Your application is then registered with the insurer and your policy is prepared. You pay your broker once it is ready.</p>
           {error && <p role="alert" className="text-danger">{error}</p>}
         </div>

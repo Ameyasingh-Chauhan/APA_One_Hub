@@ -4,7 +4,7 @@ import { HitlGate, type ModifySpec } from '@/components/hitl/HitlGate';
 import { Badge, Button, Card, Skeleton } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { GateResult, GatesView } from '@/lib/gateTypes';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import type { PolicyDocLink, PolicyView, Wording } from '@/lib/policyTypes';
 import { useApi } from '@/lib/useApi';
 import { toast } from '@/store/toast';
@@ -106,9 +106,9 @@ export function IssuanceReview({ caseId, gates, onChanged, onDecided }: { caseId
       <Card title={`Policy ${p.id} is ready to issue`} subtitle={`${p.subject ?? ''} · version ${p.version ?? 1} · drafted ${p.draftedAt ? formatDate(p.draftedAt) : ''}`}
         actions={<Badge tone={ai ? 'info' : 'warn'} dot>{p.wordingSource === 'vertex' ? 'Wording drafted by AI' : p.wordingSource === 'edited' ? 'AI wording, edited by you' : 'Standard wording'}</Badge>}>
         <dl className="grid gap-3 sm:grid-cols-4">
-          <div><dt className="text-caption text-fg-subtle">Total payable to APA</dt><dd className="tabular text-h3 font-semibold">{formatKES(p.grossPremium)}</dd></div>
-          <div><dt className="text-caption text-fg-subtle">Suggested broker payout</dt><dd className="tabular text-h3 font-semibold">{formatKES(p.commission ?? 0)}</dd></div>
-          <div><dt className="text-caption text-fg-subtle">APA's share</dt><dd className="tabular text-h3 font-semibold">{formatKES(p.netToInsurer ?? 0)}</dd></div>
+          <div><dt className="text-caption text-fg-subtle">Total payable to APA</dt><dd className="tabular text-h3 font-semibold">{formatINR(p.grossPremium)}</dd></div>
+          <div><dt className="text-caption text-fg-subtle">Suggested broker payout</dt><dd className="tabular text-h3 font-semibold">{formatINR(p.commission ?? 0)}</dd></div>
+          <div><dt className="text-caption text-fg-subtle">APA's share</dt><dd className="tabular text-h3 font-semibold">{formatINR(p.netToInsurer ?? 0)}</dd></div>
           <div><dt className="text-caption text-fg-subtle">Period</dt><dd className="text-small font-medium">{formatDate(p.periodFrom)} to {formatDate(p.periodTo)}</dd></div>
         </dl>
         <p className="mt-3 flex items-start gap-2 text-small text-fg-muted"><Sparkles size={15} className="mt-0.5 shrink-0 text-info" aria-hidden="true" />
@@ -145,7 +145,7 @@ export function IssuanceReview({ caseId, gates, onChanged, onDecided }: { caseId
           summary={<p className="text-small text-fg-muted">Issuing the policy sends the documents and the debit note to the broker. Nothing reaches the customer until the broker sends the payment link.</p>}
           approveLabel="Issue the policy" rejectLabel="Regenerate" rejectPrompt="What should be different when the documents are regenerated?"
           approveConfirm={{ title: `Issue ${p.id}`, confirm: 'Issue it', noteLabel: 'A note for the broker (optional)',
-            body: <p>The policy and its debit note ({p.debitNoteId}) go to {p.debitNote ? 'the broker' : 'the broker'}. The premium is {formatKES(p.grossPremium)}, as accepted.</p> }} />
+            body: <p>The policy and its debit note ({p.debitNoteId}) go to {p.debitNote ? 'the broker' : 'the broker'}. The premium is {formatINR(p.grossPremium)}, as accepted.</p> }} />
       )}
       <DocViewer doc={doc} onClose={() => setDoc(null)} />
     </div>

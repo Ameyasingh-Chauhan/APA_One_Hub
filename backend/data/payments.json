@@ -18,29 +18,29 @@
     "status": "confirmed",
     "gatewayRef": "M8P1EF70T9",
     "receiptNo": "RCP-77110",
-    "initiatedAt": "2026-09-22T10:05:41Z",
-    "confirmedAt": "2026-09-22T10:06:00Z",
+    "initiatedAt": "2026-10-02T09:38:36Z",
+    "confirmedAt": "2026-10-02T09:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-09-22T10:06:06Z",
+      "matchedAt": "2026-10-02T09:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-09-22T10:05:41Z",
+        "at": "2026-10-02T09:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-09-22T10:05:44Z",
+        "at": "2026-10-02T09:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-09-22T10:06:00Z",
+        "at": "2026-10-02T09:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-09-22T10:06:06Z",
+        "at": "2026-10-02T09:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -48,8 +48,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-09-22T10:05:41Z",
-    "updatedAt": "2026-09-22T10:05:41Z"
+    "createdAt": "2026-10-02T09:38:36Z",
+    "updatedAt": "2026-10-02T09:38:36Z"
   },
   {
     "id": "PAY-05091",
@@ -71,29 +71,29 @@
     "status": "confirmed",
     "gatewayRef": "FBCVQTABCA",
     "receiptNo": "RCP-77111",
-    "initiatedAt": "2026-10-11T04:05:41Z",
-    "confirmedAt": "2026-10-11T04:06:00Z",
+    "initiatedAt": "2026-10-21T03:38:36Z",
+    "confirmedAt": "2026-10-21T03:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-10-11T04:06:06Z",
+      "matchedAt": "2026-10-21T03:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-11T04:05:41Z",
+        "at": "2026-10-21T03:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-11T04:05:44Z",
+        "at": "2026-10-21T03:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-11T04:06:00Z",
+        "at": "2026-10-21T03:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-10-11T04:06:06Z",
+        "at": "2026-10-21T03:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -107,8 +107,8 @@
       }
     ],
     "seeded": true,
-    "createdAt": "2026-10-11T04:05:41Z",
-    "updatedAt": "2026-10-11T04:05:41Z"
+    "createdAt": "2026-10-21T03:38:36Z",
+    "updatedAt": "2026-10-21T03:38:36Z"
   },
   {
     "id": "PAY-05092",
@@ -130,29 +130,29 @@
     "status": "confirmed",
     "gatewayRef": "3GSZLVCQMU",
     "receiptNo": "RCP-77112",
-    "initiatedAt": "2026-09-27T19:05:41Z",
-    "confirmedAt": "2026-09-27T19:06:00Z",
+    "initiatedAt": "2026-10-07T18:38:36Z",
+    "confirmedAt": "2026-10-07T18:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-09-27T19:06:06Z",
+      "matchedAt": "2026-10-07T18:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-09-27T19:05:41Z",
+        "at": "2026-10-07T18:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-09-27T19:05:44Z",
+        "at": "2026-10-07T18:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-09-27T19:06:00Z",
+        "at": "2026-10-07T18:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-09-27T19:06:06Z",
+        "at": "2026-10-07T18:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -160,8 +160,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-09-27T19:05:41Z",
-    "updatedAt": "2026-09-27T19:05:41Z"
+    "createdAt": "2026-10-07T18:38:36Z",
+    "updatedAt": "2026-10-07T18:38:36Z"
   },
   {
     "id": "PAY-05093",
@@ -182,29 +182,29 @@
     "status": "confirmed",
     "gatewayRef": "ZVXS1B46BT",
     "receiptNo": "RCP-77113",
-    "initiatedAt": "2026-10-04T06:05:41Z",
-    "confirmedAt": "2026-10-04T06:06:00Z",
+    "initiatedAt": "2026-10-14T05:38:36Z",
+    "confirmedAt": "2026-10-14T05:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-10-04T06:06:06Z",
+      "matchedAt": "2026-10-14T05:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-04T06:05:41Z",
+        "at": "2026-10-14T05:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-04T06:05:44Z",
+        "at": "2026-10-14T05:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-04T06:06:00Z",
+        "at": "2026-10-14T05:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-10-04T06:06:06Z",
+        "at": "2026-10-14T05:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -212,8 +212,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-10-04T06:05:41Z",
-    "updatedAt": "2026-10-04T06:05:41Z"
+    "createdAt": "2026-10-14T05:38:36Z",
+    "updatedAt": "2026-10-14T05:38:36Z"
   },
   {
     "id": "PAY-05094",
@@ -235,29 +235,29 @@
     "status": "confirmed",
     "gatewayRef": "1M1AF4WNUF",
     "receiptNo": "RCP-77114",
-    "initiatedAt": "2026-10-15T07:05:41Z",
-    "confirmedAt": "2026-10-15T07:06:00Z",
+    "initiatedAt": "2026-10-25T06:38:36Z",
+    "confirmedAt": "2026-10-25T06:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-10-15T07:06:06Z",
+      "matchedAt": "2026-10-25T06:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-15T07:05:41Z",
+        "at": "2026-10-25T06:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-15T07:05:44Z",
+        "at": "2026-10-25T06:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-15T07:06:00Z",
+        "at": "2026-10-25T06:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-10-15T07:06:06Z",
+        "at": "2026-10-25T06:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -271,8 +271,8 @@
       }
     ],
     "seeded": true,
-    "createdAt": "2026-10-15T07:05:41Z",
-    "updatedAt": "2026-10-15T07:05:41Z"
+    "createdAt": "2026-10-25T06:38:36Z",
+    "updatedAt": "2026-10-25T06:38:36Z"
   },
   {
     "id": "PAY-05095",
@@ -293,29 +293,29 @@
     "status": "confirmed",
     "gatewayRef": "UX54YYJE55",
     "receiptNo": "RCP-77115",
-    "initiatedAt": "2026-10-09T19:05:41Z",
-    "confirmedAt": "2026-10-09T19:06:00Z",
+    "initiatedAt": "2026-10-19T18:38:36Z",
+    "confirmedAt": "2026-10-19T18:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-10-09T19:06:06Z",
+      "matchedAt": "2026-10-19T18:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-09T19:05:41Z",
+        "at": "2026-10-19T18:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-09T19:05:44Z",
+        "at": "2026-10-19T18:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-09T19:06:00Z",
+        "at": "2026-10-19T18:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-10-09T19:06:06Z",
+        "at": "2026-10-19T18:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -323,8 +323,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-10-09T19:05:41Z",
-    "updatedAt": "2026-10-09T19:05:41Z"
+    "createdAt": "2026-10-19T18:38:36Z",
+    "updatedAt": "2026-10-19T18:38:36Z"
   },
   {
     "id": "PAY-05096",
@@ -346,29 +346,29 @@
     "status": "confirmed",
     "gatewayRef": "NPF0FP2YBP",
     "receiptNo": "RCP-77116",
-    "initiatedAt": "2026-10-14T11:05:41Z",
-    "confirmedAt": "2026-10-14T11:06:00Z",
+    "initiatedAt": "2026-10-24T10:38:36Z",
+    "confirmedAt": "2026-10-24T10:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-10-14T11:06:06Z",
+      "matchedAt": "2026-10-24T10:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-14T11:05:41Z",
+        "at": "2026-10-24T10:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-14T11:05:44Z",
+        "at": "2026-10-24T10:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-14T11:06:00Z",
+        "at": "2026-10-24T10:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-10-14T11:06:06Z",
+        "at": "2026-10-24T10:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -376,8 +376,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-10-14T11:05:41Z",
-    "updatedAt": "2026-10-14T11:05:41Z"
+    "createdAt": "2026-10-24T10:38:36Z",
+    "updatedAt": "2026-10-24T10:38:36Z"
   },
   {
     "id": "PAY-05097",
@@ -399,29 +399,29 @@
     "status": "confirmed",
     "gatewayRef": "WCMS8S1Z80",
     "receiptNo": "RCP-77117",
-    "initiatedAt": "2026-10-21T07:05:41Z",
-    "confirmedAt": "2026-10-21T07:06:00Z",
+    "initiatedAt": "2026-10-31T06:38:36Z",
+    "confirmedAt": "2026-10-31T06:38:55Z",
     "reconciliation": {
       "status": "matched",
-      "matchedAt": "2026-10-21T07:06:06Z",
+      "matchedAt": "2026-10-31T06:39:01Z",
       "exceptionReason": null
     },
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-21T07:05:41Z",
+        "at": "2026-10-31T06:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-21T07:05:44Z",
+        "at": "2026-10-31T06:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-21T07:06:00Z",
+        "at": "2026-10-31T06:38:55Z",
         "event": "confirmed"
       },
       {
-        "at": "2026-10-21T07:06:06Z",
+        "at": "2026-10-31T06:39:01Z",
         "event": "reconciled"
       }
     ],
@@ -429,8 +429,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-10-21T07:05:41Z",
-    "updatedAt": "2026-10-21T07:05:41Z"
+    "createdAt": "2026-10-31T06:38:36Z",
+    "updatedAt": "2026-10-31T06:38:36Z"
   },
   {
     "id": "PAY-05098",
@@ -452,8 +452,8 @@
     "status": "confirmed",
     "gatewayRef": "UH7Y26NVVQ",
     "receiptNo": "RCP-77118",
-    "initiatedAt": "2026-10-28T06:05:41Z",
-    "confirmedAt": "2026-10-28T06:06:00Z",
+    "initiatedAt": "2026-11-07T05:38:36Z",
+    "confirmedAt": "2026-11-07T05:38:55Z",
     "reconciliation": {
       "status": "pending",
       "matchedAt": null,
@@ -462,15 +462,15 @@
     "failureReason": null,
     "timeline": [
       {
-        "at": "2026-10-28T06:05:41Z",
+        "at": "2026-11-07T05:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-10-28T06:05:44Z",
+        "at": "2026-11-07T05:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-10-28T06:06:00Z",
+        "at": "2026-11-07T05:38:55Z",
         "event": "confirmed"
       }
     ],
@@ -478,8 +478,8 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-10-28T06:05:41Z",
-    "updatedAt": "2026-10-28T06:05:41Z"
+    "createdAt": "2026-11-07T05:38:36Z",
+    "updatedAt": "2026-11-07T05:38:36Z"
   },
   {
     "id": "PAY-05099",
@@ -500,7 +500,7 @@
     "status": "failed",
     "gatewayRef": null,
     "receiptNo": null,
-    "initiatedAt": "2026-11-16T05:05:41Z",
+    "initiatedAt": "2026-11-26T04:38:36Z",
     "confirmedAt": null,
     "reconciliation": {
       "status": "not_applicable",
@@ -510,15 +510,15 @@
     "failureReason": "The UPI request expired before it was approved. No money left the customer's account.",
     "timeline": [
       {
-        "at": "2026-11-16T05:05:41Z",
+        "at": "2026-11-26T04:38:36Z",
         "event": "initiated"
       },
       {
-        "at": "2026-11-16T05:05:44Z",
+        "at": "2026-11-26T04:38:39Z",
         "event": "gateway_accepted"
       },
       {
-        "at": "2026-11-16T05:06:41Z",
+        "at": "2026-11-26T04:39:36Z",
         "event": "failed"
       }
     ],
@@ -526,7 +526,118 @@
     "organisationId": "ORG-SAVANNA",
     "payouts": null,
     "seeded": true,
-    "createdAt": "2026-11-16T05:05:41Z",
-    "updatedAt": "2026-11-16T05:05:41Z"
+    "createdAt": "2026-11-26T04:38:36Z",
+    "updatedAt": "2026-11-26T04:38:36Z"
+  },
+  {
+    "id": "PAY-05100",
+    "leg": "customer_to_insurer",
+    "debitNoteId": "DN-26-10932",
+    "policyId": "P/LF/26/00007",
+    "claimId": null,
+    "payerId": "CUS-1004",
+    "payerLabel": "Fatuma Hassan",
+    "payeeId": "APAG",
+    "payeeLabel": "ACMA Insurance",
+    "amount": 31350,
+    "currency": "INR",
+    "method": "upi",
+    "methodDetail": {
+      "vpa": "fa•••@okhdfcbank"
+    },
+    "status": "confirmed",
+    "gatewayRef": "V1DL3PY6U6",
+    "receiptNo": "RCP-77119",
+    "initiatedAt": "2026-11-17T17:38:36Z",
+    "confirmedAt": "2026-11-17T17:38:55Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-11-17T17:39:01Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-11-17T17:38:36Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-11-17T17:38:39Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-11-17T17:38:55Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-11-17T17:39:01Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10932:customer_to_insurer:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": null,
+    "seeded": true,
+    "createdAt": "2026-11-17T17:38:36Z",
+    "updatedAt": "2026-11-17T17:38:36Z"
+  },
+  {
+    "id": "PAY-05101",
+    "leg": "insurer_to_broker",
+    "debitNoteId": "DN-26-10932",
+    "policyId": "P/LF/26/00007",
+    "claimId": null,
+    "payerId": "APAG",
+    "payerLabel": "ACMA Insurance",
+    "payeeId": "ORG-SAVANNA",
+    "payeeLabel": "Savanna Brokers Ltd",
+    "amount": 7500,
+    "currency": "INR",
+    "method": "bank_transfer",
+    "methodDetail": {
+      "bank": "HDFC Bank",
+      "reference": "NEFT-APA-PAYOUT-8282"
+    },
+    "status": "confirmed",
+    "gatewayRef": "LKSYAZ6LYH",
+    "receiptNo": "RCP-77120",
+    "initiatedAt": "2026-11-28T04:38:36Z",
+    "confirmedAt": "2026-11-28T04:38:55Z",
+    "reconciliation": {
+      "status": "matched",
+      "matchedAt": "2026-11-28T04:39:01Z",
+      "exceptionReason": null
+    },
+    "failureReason": null,
+    "timeline": [
+      {
+        "at": "2026-11-28T04:38:36Z",
+        "event": "initiated"
+      },
+      {
+        "at": "2026-11-28T04:38:39Z",
+        "event": "gateway_accepted"
+      },
+      {
+        "at": "2026-11-28T04:38:55Z",
+        "event": "confirmed"
+      },
+      {
+        "at": "2026-11-28T04:39:01Z",
+        "event": "reconciled"
+      }
+    ],
+    "idempotencyKey": "DN-26-10932:insurer_to_broker:1",
+    "organisationId": "ORG-SAVANNA",
+    "payouts": [
+      {
+        "debitNoteId": "DN-26-10932",
+        "policyId": "P/LF/26/00007",
+        "amount": 7500
+      }
+    ],
+    "seeded": true,
+    "createdAt": "2026-11-28T04:38:36Z",
+    "updatedAt": "2026-11-28T04:38:36Z"
   }
 ]

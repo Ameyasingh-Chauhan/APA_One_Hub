@@ -72,7 +72,7 @@ def proposal(path: Path, discrepancy: bool) -> None:
     field("KRA PIN:", PERSON["pin"], 680, 355, 500)
     field("Occupation:", PERSON["occupation"], 60, 405, 600)
     field("Employer:", "Savanna Digital Ltd", 680, 405, 500)
-    field("Annual Income (KES):", "3,600,000", 60, 455, 600)
+    field("Annual Income (Rs.):", "3,600,000", 60, 455, 600)
     field("Tel (Mobile):", PERSON["phone"], 680, 455, 500)
     field("Email:", PERSON["email"], 60, 505, 600)
     field("Postal Address:", f"{PERSON['box']}  {PERSON['code']}  {PERSON['town']}", 680, 505, 560)
@@ -83,7 +83,7 @@ def proposal(path: Path, discrepancy: bool) -> None:
         x = 150 + i * 270
         tick(x, 626, on)
         d.text((x + 36, 628), lab, font=printed, fill=(70, 70, 70))
-    field("Sum Assured (KES):", "5,000,000", 60, 690, 600)
+    field("Sum Assured (Rs.):", "5,000,000", 60, 690, 600)
     field("Term (years):", "20", 680, 690, 500)
     field("Premium frequency:", "Monthly", 60, 740, 600)
     field("Commencement Date:", "01/12/2026", 680, 740, 560)
@@ -205,8 +205,8 @@ def renewal_notice(path: Path) -> None:
     c.drawString(40, h - 68, "Premium & Renewal Notice")
     c.setFillColor(HexColor("#111111"))
     rows = [("Policy holder", PERSON["name"]), ("Policy number", "P/LF/25/00001"), ("Plan", "Education Plan"),
-            ("Sum assured (KES)", "1,500,000"), ("Term (years)", "12"), ("Renewal date", "08/12/2026"),
-            ("Premium due (KES)", "22,500"), ("Premium frequency", "Annual"), ("Beneficiary 1", "Aarav Chauhan, Child, 100%"),
+            ("Sum assured (Rs.)", "1,500,000"), ("Term (years)", "12"), ("Renewal date", "08/12/2026"),
+            ("Premium due (Rs.)", "22,500"), ("Premium frequency", "Annual"), ("Beneficiary 1", "Aarav Chauhan, Child, 100%"),
             ("Any change in health since last renewal?", "No")]
     y = h - 140
     for k, v in rows:

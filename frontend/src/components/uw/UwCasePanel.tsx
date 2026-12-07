@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { AlertTriangle, CheckCircle2, FileSearch, HandHeart, Info, UserCog, XCircle } from 'lucide-react';
+import { AlertTriangle, Calculator, CheckCircle2, FileSearch, HandHeart, Info, RefreshCw, UserCog, XCircle } from 'lucide-react';
 import { BusinessTypeBadge, ProductBadge, SlaChip } from '@/components/cases/CaseBits';
 import { HitlGate, type ModifySpec } from '@/components/hitl/HitlGate';
 import { MessageThread } from '@/components/messages/MessageThread';
@@ -10,10 +10,11 @@ import { CorePush } from '@/components/quote/CorePush';
 import { QuoteOptions } from '@/components/quote/QuoteOptions';
 import { RationaleDrawer } from '@/components/quote/RationaleDrawer';
 import { OcrReview } from '@/components/review/OcrReview';
+import { ProposalPanel } from '@/components/proposal/ProposalPanel';
 import { Badge, Button, Card, CopyRef, EmptyState, Skeleton, StatusPill, TabPanel, Tabs, Timeline, type TimelineItem } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { CaseDetailData, StartedRun } from '@/lib/caseTypes';
-import { formatKES, formatRelative } from '@/lib/format';
+import { formatDateTime, formatINR, formatRelative } from '@/lib/format';
 import type { GateResult, GatesView } from '@/lib/gateTypes';
 import type { QuoteOption, RiskBriefing as Briefing, UwOverview } from '@/lib/quoteTypes';
 import { useApi } from '@/lib/useApi';
@@ -21,7 +22,8 @@ import { toast } from '@/store/toast';
 import { AmendTermsPanel } from './AmendTermsPanel';
 import { RiskBriefing } from './RiskBriefing';
 
-const TABS = [{ id: 'pack', label: 'Broker\'s pack' }, { id: 'messages', label: 'Messages' }, { id: 'activity', label: 'Activity' }];
+const TABS = [{ id: 'proposal', label: 'Proposal form' }, { id: 'pack', label: 'Documents and extracted data' }, { id: 'messages', label: 'Messages' },
+  { id: 'activity', label: 'Activity' }];
 
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return <div className="min-w-0"><dt className="text-caption text-fg-subtle">{label}</dt><dd className="truncate text-body font-medium text-fg">{children}</dd></div>;
@@ -34,7 +36,8 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
   const ov = useApi<UwOverview>(`/cases/${encodeURIComponent(caseId)}/underwriting`);
   const gatesApi = useApi<GatesView>(`/cases/${encodeURIComponent(caseId)}/gates`);
   const people = useApi<{ id: string; displayName: string }[]>('/underwriting/underwriters');
-  const [tab, setTab] = useState('pack');
+  const [tab, setTab] = useState('proposal');
+  const [generating, setGenerating] = useState(false);
   const [brief, setBrief] = useState<Briefing | null>(null);
   const [briefing, setBriefing] = useState(false);
   const [why, setWhy] = useState<QuoteOption | null>(null);
@@ -65,7 +68,9 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
   const quote = [...d.quotes].reverse().find((q) => q.status !== 'superseded') ?? null;
   const g4 = gates.gates.find((g) => g.stage === 4);
   const checker = status === 'awaiting_checker';
-  const recommended = (quote?.options ?? o.preview.options).find((x) => x.recommended);
+  const draft = o.draft;
+  const shown = quote?.options ?? draft?.options ?? null;
+  const recommended = shown ? (shown.find((x) => x.recommended) ?? shown[0]) : undefined;
   const risk = brief ?? o.risk;
 
   const act = async (path: string, ok: string) => {
@@ -89,6 +94,18 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
       toast.error('Could not reassign', e instanceof ApiError ? e.message : 'Please try again.');
     }
   };
+  const generate = async () => {
+    setGenerating(true);
+    try {
+      await api.post(`/cases/${caseId}/quotes/generate`);
+      toast.success('Quotes generated', 'Check the options, then issue them to the broker.');
+      await refetch();
+    } catch (e) {
+      toast.error('The quotes could not be generated', e instanceof ApiError ? e.message : 'Please try again.');
+    } finally {
+      setGenerating(false);
+    }
+  };
   const writeBriefing = async () => {
     setBriefing(true);
     try {
@@ -106,7 +123,7 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
       void refetch();
       return;
     }
-    toast.success(r.decision === 'approve' ? (checker ? 'Approved as checker' : 'Accepted and priced') : 'Sent back', r.gates.gates.length === 0 ? 'The case has left your queue.' : '');
+    toast.success(r.decision === 'approve' ? (checker ? 'Approved as checker' : 'Quotes issued to the broker') : 'Sent back', r.gates.gates.length === 0 ? 'The case has left your queue.' : '');
     if (r.gates.gates.length === 0) onGone();
     void refetch();
   };
@@ -127,8 +144,10 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
         </>
       ) : (
         <>
-          <p>Accepting prices the risk with the engine and issues the options to the broker. {recommended && <>At the current terms the recommended option is <strong className="text-fg">{formatKES(recommended.breakdown.totalPayable)}</strong>.</>}</p>
-          {mc?.required && <p className="flex items-start gap-2 text-warn"><AlertTriangle size={15} className="mt-0.5 shrink-0" aria-hidden="true" />This will need a checker: {mc.reasons.join('; ')}.</p>}
+          {draft && !draft.stale
+            ? <p>Approving issues the {draft.options.length} options you generated to the broker. {recommended && <>The recommended one is <strong className="text-fg">{formatINR(recommended.breakdown.totalPayable)}</strong>.</>}</p>
+            : <p>Read the proposal form, the documents and the extracted data, then <strong className="text-fg">generate the quotes</strong>. Approving issues them to the broker.</p>}
+          {(draft?.makerChecker ?? mc)?.required && <p className="flex items-start gap-2 text-warn"><AlertTriangle size={15} className="mt-0.5 shrink-0" aria-hidden="true" />This will need a checker: {(draft?.makerChecker ?? mc)?.reasons.join('; ')}.</p>}
         </>
       )}
     </div>
@@ -158,8 +177,8 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
         </div>
         <dl className="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2 xl:grid-cols-4">
           <Fact label={product === 'LIFE' ? 'Plan' : 'Vehicle'}>{product === 'LIFE' ? (c.life?.planType ? String(c.life.planType).replace('_', ' ') : '—') : [c.vehicle.registrationNo, c.vehicle.make, c.vehicle.model].filter(Boolean).join(' ') || '—'}</Fact>
-          <Fact label={product === 'LIFE' ? 'Sum assured' : 'Sum insured'}>{formatKES(Number(c.requestedCover.sumInsured ?? c.life?.sumAssured ?? 0))}</Fact>
-          <Fact label="Premium at current terms">{recommended ? formatKES(recommended.breakdown.totalPayable) : <span className="text-fg-subtle">{o.preview.message ?? 'Not priced yet'}</span>}</Fact>
+          <Fact label={product === 'LIFE' ? 'Sum assured' : 'Sum insured'}>{formatINR(Number(c.requestedCover.sumInsured ?? c.life?.sumAssured ?? 0))}</Fact>
+          <Fact label="Recommended premium">{recommended ? formatINR(recommended.breakdown.totalPayable) : <span className="text-fg-subtle">{o.preview.ok ? 'Quotes not generated yet' : (o.preview.message ?? 'Not priced yet')}</span>}</Fact>
           <Fact label="Extraction confidence">{d.extraction ? `${Math.round(d.extraction.overallConfidence * 100)}%` : '—'}</Fact>
         </dl>
       </Card>
@@ -206,16 +225,33 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
           subtitle={`${quote.id} · valid until ${quote.validUntil ?? '—'} · rule book ${quote.ruleBookVersion ?? '—'}`} actions={<Badge tone={quote.amended ? 'info' : 'neutral'}>{quote.amended ? 'Terms amended' : 'Standard terms'}</Badge>}>
           <QuoteOptions quote={quote} product={product} internal onWhy={setWhy} />
         </Card>
-      ) : o.preview.ok ? (
-        <Card title="Price at the current terms" subtitle={`Worked out by the engine from rule book ${o.preview.ruleBookVersion}. It moves as you amend terms. Nothing is issued until you accept.`}>
-          <QuoteOptions quote={{ options: o.preview.options, customerDecision: null }} product={product} internal />
+      ) : !o.preview.ok ? (
+        <Card title="Quotes"><p className="flex items-start gap-2 text-small text-warn"><AlertTriangle size={16} className="mt-0.5 shrink-0" aria-hidden="true" />This cannot be priced yet: {o.preview.message}</p></Card>
+      ) : draft ? (
+        <Card title="Quotes generated" subtitle={`By ${draft.generatedByName ?? 'the underwriter'} at ${formatDateTime(draft.generatedAt)} · rule book ${draft.ruleBookVersion ?? '—'}. Nothing is issued until you approve.`}
+          actions={status === 'underwriting_review' ? <Button size="sm" variant="outline" leftIcon={<RefreshCw size={14} />} loading={generating} onClick={() => void generate()}>Generate again</Button> : undefined}>
+          {draft.stale && (
+            <p role="status" className="mb-3 flex items-start gap-2 rounded-input border border-warn bg-warn-soft px-3 py-2 text-small text-fg">
+              <AlertTriangle size={16} className="mt-0.5 shrink-0 text-warn" aria-hidden="true" />The terms or the data changed after these were generated. Generate them again before you issue them.</p>
+          )}
+          <div className={draft.stale ? 'opacity-60' : undefined}><QuoteOptions quote={{ options: draft.options, customerDecision: null }} product={product} internal /></div>
         </Card>
       ) : (
-        <Card title="Price"><p className="flex items-start gap-2 text-small text-warn"><AlertTriangle size={16} className="mt-0.5 shrink-0" aria-hidden="true" />This cannot be priced yet: {o.preview.message}</p></Card>
+        <Card title="Quotes">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <p className="max-w-xl text-small text-fg-muted">{status === 'underwriting_review'
+              ? 'Review the proposal form, the documents and the extracted data, amend the terms if you need to, then generate the quotes. The engine rates the risk from the rule book and gives you the options to issue.'
+              : 'Pick the case up to review it and generate the quotes.'}</p>
+            {status === 'underwriting_review' && <Button leftIcon={<Calculator size={16} />} loading={generating} onClick={() => void generate()}>Generate quotes</Button>}
+          </div>
+        </Card>
       )}
 
       {/* the pack */}
       <Tabs label="The pack" value={tab} onChange={setTab} items={TABS} />
+      <TabPanel id="proposal" value={tab}>
+        {tab === 'proposal' && <ProposalPanel caseId={caseId} mode="insurer" />}
+      </TabPanel>
       <TabPanel id="pack" value={tab}>
         {d.extraction ? <OcrReview data={d} onChanged={() => void refetch()} readOnly compact /> : <Card><EmptyState icon={<FileSearch size={22} />} title="Nothing extracted" body="The broker has not read the documents." /></Card>}
       </TabPanel>
@@ -226,7 +262,7 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
         <Card title="Activity"><Timeline items={[...c.timeline].reverse().map((t, i): TimelineItem => ({ id: `${t.at}-${i}`, at: t.at, title: t.label, tone: t.event.includes('fail') || t.event.includes('reject') ? 'danger' : 'neutral' }))} /></Card>
       </TabPanel>
 
-      <CorePush data={d} onChanged={() => void refetch()} />
+      <CorePush data={d} audience="insurer" onChanged={() => void refetch()} />
       {status === 'generating_policy' && <PolicyIssue data={d} start={issueRun} onChanged={() => void refetch()} />}
       {status === 'issuance_review' && <IssuanceReview caseId={caseId} gates={gates} onChanged={() => void refetch()} onDecided={decided} />}
       {['payment_pending', 'policy_active'].includes(status) && <PolicyCard caseId={caseId} />}
@@ -234,7 +270,7 @@ export function UwCasePanel({ caseId, onGone, onChanged }: { caseId: string; onG
       {/* the decision */}
       {g4 && ['underwriting_review', 'awaiting_checker'].includes(status) && (
         <HitlGate caseId={caseId} gate={g4} summary={gateSummary} modify={modify} onDecided={decided} onChanged={() => void refetch()}
-          approveLabel={checker ? 'Approve as checker' : 'Accept and price it'} rejectLabel={checker ? 'Return to the maker' : 'Refer or decline'}
+          approveLabel={checker ? 'Approve as checker' : 'Issue the quotes to the broker'} rejectLabel={checker ? 'Return to the maker' : 'Refer or decline'}
           rejectPrompt={checker ? 'What does the maker need to look at again?' : 'What is the question for the broker, or why are you declining?'}
           rejectOptions={checker
             ? [{ id: 'return', label: 'Return to the underwriter', hint: 'The quote is withdrawn and the case goes back for another look.', confirm: 'Return it' }]

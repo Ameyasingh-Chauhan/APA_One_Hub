@@ -4,7 +4,7 @@ import { Badge, Button, Drawer, Skeleton, Spinner } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { ProductId } from '@/lib/caseTypes';
 import { cn } from '@/lib/cn';
-import { formatKES } from '@/lib/format';
+import { formatINR } from '@/lib/format';
 import type { QuoteOption, RationaleResult, RuleText } from '@/lib/quoteTypes';
 
 export function RuleChip({ id, product }: { id: string; product: ProductId }) {
@@ -62,7 +62,7 @@ export function RationaleDrawer({ quoteId, option, product, onClose }: { quoteId
   }, [id, quoteId]);
 
   return (
-    <Drawer open={!!option} onClose={onClose} width="lg" title={option ? `Why ${formatKES(option.breakdown.totalPayable)}?` : ''}
+    <Drawer open={!!option} onClose={onClose} width="lg" title={option ? `Why ${formatINR(option.breakdown.totalPayable)}?` : ''}
       description={option ? `${option.name}. The engine's figure is what is charged; this is an independent re-derivation from the rule book.` : undefined}>
       {loading && !res && (
         <div className="space-y-3" aria-busy="true">
@@ -93,8 +93,8 @@ export function RationaleDrawer({ quoteId, option, product, onClose }: { quoteId
                 <thead><tr className="text-left text-caption text-fg-subtle"><th className="py-1 font-medium">Line</th><th className="py-1 text-right font-medium">Engine</th><th className="py-1 text-right font-medium">Independent</th><th className="py-1 text-right font-medium" /></tr></thead>
                 <tbody>{res.reconciliation.lines.map((l) => (
                   <tr key={l.line} className={cn('border-t border-border', !l.agreed && 'bg-warn-soft')}>
-                    <td className="py-1.5 text-fg-muted">{l.label}</td><td className="tabular py-1.5 text-right text-fg">{formatKES(l.engine)}</td>
-                    <td className="tabular py-1.5 text-right text-fg">{l.model === null ? '—' : formatKES(l.model)}</td>
+                    <td className="py-1.5 text-fg-muted">{l.label}</td><td className="tabular py-1.5 text-right text-fg">{formatINR(l.engine)}</td>
+                    <td className="tabular py-1.5 text-right text-fg">{l.model === null ? '—' : formatINR(l.model)}</td>
                     <td className="py-1.5 text-right text-caption">{l.agreed ? <span className="text-ok">{l.rounding ? `rounding (${l.difference && l.difference > 0 ? '+' : ''}${l.difference})` : 'agrees'}</span> : <span className="text-warn">{l.difference && l.difference > 0 ? '+' : ''}{l.difference}</span>}</td>
                   </tr>))}</tbody>
               </table>

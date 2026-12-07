@@ -9,6 +9,10 @@ SUBMITTED_A, SUBMITTED_B, PROPOSAL = "SUB-2026-004115", "SUB-2026-004116", "SUB-
 
 
 def _decide(client: TestClient, h: Headers, case: str, stage: int, decision: str, **body):
+    if decision == "approve" and stage == 3:
+        client.post(f"/api/cases/{case}/proposal/review", headers=h)     # the broker reviews the completed form first
+    if decision == "approve" and stage == 4:
+        client.post(f"/api/cases/{case}/quotes/generate", headers=h)     # the underwriter generates the quotes first
     return client.post(f"/api/cases/{case}/gates/{stage}/decision", json={"decision": decision, **body}, headers=h)
 
 
@@ -71,7 +75,7 @@ def test_field_corrections_are_persisted_audited_and_recorded_on_the_gate(client
     assert client.patch(url, json={"path": "insured.phone"}, headers=broker).status_code == 422       # nothing to do
 
 
-def test_the_three_gates_in_order_with_reopen(client: TestClient, broker: Headers, underwriter: Headers) -> None:
+def test_the_three_gates_in_order_with_reopen(client: TestClient, broker: Headers, underwriter: Headers, customer: Headers) -> None:
     # Gate 3 rejected: back to OCR review, gate 2 open again as a fresh decision.
     assert _decide(client, broker, PROPOSAL, 3, "reject", comment="Check the sum insured again").status_code == 200
     assert _case(client, broker, PROPOSAL)["status"] == "ocr_review"
@@ -86,8 +90,27 @@ def test_the_three_gates_in_order_with_reopen(client: TestClient, broker: Header
     c = _case(client, broker, PROPOSAL)
     assert c["status"] == "ocr_review" and c["gates"]["2"]["status"] == "pending" and c["gates"]["2"]["history"]
     assert _decide(client, broker, PROPOSAL, 2, "approve").status_code == 200
-    # Gate 3 approved: the case reaches the underwriter, who is told.
+    # The proposal form: the broker sees it, the customer does not, and it cannot be submitted before the broker has reviewed it.
+    form = client.get(f"/api/cases/{PROPOSAL}/proposal", headers=broker).json()["data"]
+    assert form["editable"] and form["form"]["sections"] and form["review"]["reviewedAt"] is None
+    assert any(r["path"] == "vehicle.registrationNo" for s in form["form"]["sections"] for r in s["fields"])
+    assert client.get(f"/api/cases/{PROPOSAL}/proposal", headers=customer).status_code == 403
+    blocked = client.post(f"/api/cases/{PROPOSAL}/gates/3/decision", json={"decision": "approve"}, headers=broker).json()
+    assert blocked["error"]["code"] == "GATE_BLOCKED" and "Review the completed proposal form" in blocked["error"]["message"]
+    reviewed = client.post(f"/api/cases/{PROPOSAL}/proposal/review", headers=broker).json()["data"]
+    assert reviewed["review"]["reviewedAt"] and reviewed["review"]["hasPdf"] and not reviewed["review"]["stale"]
+    pdf = client.get(f"/api/cases/{PROPOSAL}/proposal/pdf", headers=broker)
+    assert pdf.status_code == 200 and pdf.content[:4] == b"%PDF"
+    # A change after the review makes it stale: review again before submitting.
+    assert client.patch(f"/api/cases/{PROPOSAL}/extraction/fields", json={"path": "insured.occupation", "value": "Teacher"}, headers=broker).status_code == 200
+    assert client.get(f"/api/cases/{PROPOSAL}/proposal", headers=broker).json()["data"]["review"]["stale"] is True
+    again = client.post(f"/api/cases/{PROPOSAL}/gates/3/decision", json={"decision": "approve"}, headers=broker).json()
+    assert "review it again" in again["error"]["message"]
+    # Gate 3 approved (the helper reviews first): the case reaches the underwriter, who is told, and can read the submitted form.
     assert _decide(client, broker, PROPOSAL, 3, "approve").status_code == 200, "proposal gate"
+    sub = client.get(f"/api/cases/{PROPOSAL}/proposal", headers=underwriter).json()["data"]
+    assert sub["submitted"] and sub["review"]["submittedAt"] and not sub["editable"]
+    assert any(r["value"] == "Teacher" for s in sub["submitted"]["sections"] for r in s["fields"])
     c = _case(client, broker, PROPOSAL)
     assert c["status"] == "underwriting_pool" and c["sla"]["targetMinutes"] and c["gates"]["3"]["by"] == "USR-001"
     ids = [i["id"] for i in client.get("/api/cases?pageSize=200", headers=underwriter).json()["data"]["items"]]

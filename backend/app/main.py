@@ -19,7 +19,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from app.ai import vertex_client
 from app.config import PROJECT_ROOT, settings
 from app.core import ApiError, RequestContext, new_correlation_id, ok, set_context
-from app.routers import admin, auth, cases, claims, customers, me, reports, documents, gates, payments, policies, products, shell, underwriting
+from app.routers import admin, auth, cases, claims, customers, me, reports, documents, gates, payments, policies, products, proposal, shell, underwriting
 from app.routers import workflows as workflows_router
 from app.store.json_store import get_store
 from app.store.seed import build_seed, needs_seed
@@ -159,6 +159,7 @@ app.include_router(workflows_router.router)
 app.include_router(customers.router)
 app.include_router(products.router)
 app.include_router(gates.router)
+app.include_router(proposal.router)
 app.include_router(underwriting.router)
 app.include_router(policies.router)
 app.include_router(payments.router)

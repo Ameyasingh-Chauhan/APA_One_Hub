@@ -24,9 +24,9 @@ Money moves twice for every policy, and the demo must make both visible.
 ```
          premium (gross)                    net premium
 CUSTOMER ──────────────────► BROKER ──────────────────────► APA (insurer)
- Ameya      KES 58,078      Savanna Brokers   KES 52,303      APAG
+ Ameya      ₹58,078      Savanna Brokers   ₹52,303      APAG
                              keeps commission
-                             KES 5,775 (10%)
+                             ₹5,775 (10%)
 ```
 
 | | Leg 1 | Leg 2 |
@@ -71,20 +71,20 @@ has four stages and never navigates away from the page.
 │  Period          20 Nov 2026 – 19 Nov 2027               │
 │  Due             27 Nov 2026                             │
 │  ──────────────────────────────────────────────────────  │
-│  Basic premium                            KES  50,000    │
-│  Extras (3)                               KES   7,750    │
-│  Training Levy                            KES     144    │
-│  PCF Levy                                 KES     144    │
-│  Stamp Duty                               KES      40    │
+│  Basic premium                            ₹50,000    │
+│  Extras (3)                               ₹7,750    │
+│  Training Levy                            ₹144    │
+│  PCF Levy                                 ₹144    │
+│  Stamp Duty                               ₹40    │
 │  ──────────────────────────────────────────────────────  │
-│  Total                                    KES  58,078    │
+│  Total                                    ₹58,078    │
 │                                                          │
 │  Pay with                                                │
 │  ◉  M-PESA          0711 ••• 982            [ change ]   │
 │  ○  Bank transfer   reference generated                  │
 │  ○  Card            secure hosted page                   │
 │                                                          │
-│                    [ Cancel ]  [ Pay KES 58,078 ]        │
+│                    [ Cancel ]  [ Pay ₹58,078 ]        │
 └──────────────────────────────────────────────────────────┘
 ```
 
@@ -141,7 +141,7 @@ A Google-Pay-style confirmation. This is the moment the room watches, so get the
 
               Payment successful
 
-                KES 58,078
+                ₹58,078
 
    Receipt          RCP-77121
    Method           M-PESA · QJ73KD91LM

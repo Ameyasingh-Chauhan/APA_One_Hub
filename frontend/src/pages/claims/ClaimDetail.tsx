@@ -11,7 +11,7 @@ import { api, ApiError } from '@/lib/api';
 import type { StepDef } from '@/lib/caseTypes';
 import type { ClaimView, ValidityStrip } from '@/lib/claimTypes';
 import { cn } from '@/lib/cn';
-import { formatDate, formatDateTime, formatKES } from '@/lib/format';
+import { formatDate, formatDateTime, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { downloadReceipt } from '@/lib/receipt';
 import { useApi } from '@/lib/useApi';
@@ -155,8 +155,8 @@ export default function ClaimDetail({ mode }: { mode: 'broker' | 'underwriter' }
                     <p className="mt-2 text-fg-muted">{ver.summary}</p>
                     {ver.lines && ver.lines.length > 0 && (
                       <table className="mt-2 w-full text-caption"><thead><tr className="text-left text-fg-subtle"><th className="py-1">Line</th><th className="text-right">Engine</th><th className="text-right">Model</th><th className="text-right">Agreed</th></tr></thead>
-                        <tbody>{ver.lines.map((l) => <tr key={l.line} className="border-t border-border"><td className="py-1">{l.label}</td><td className="tabular text-right">{formatKES(l.engine)}</td>
-                          <td className="tabular text-right">{l.model === null ? '—' : formatKES(l.model)}</td><td className="text-right">{l.agreed ? 'Yes' : <span className="font-semibold text-danger">No</span>}</td></tr>)}</tbody></table>
+                        <tbody>{ver.lines.map((l) => <tr key={l.line} className="border-t border-border"><td className="py-1">{l.label}</td><td className="tabular text-right">{formatINR(l.engine)}</td>
+                          <td className="tabular text-right">{l.model === null ? '—' : formatINR(l.model)}</td><td className="text-right">{l.agreed ? 'Yes' : <span className="font-semibold text-danger">No</span>}</td></tr>)}</tbody></table>
                     )}
                     {(ver.rationale ?? []).length > 0 && <ol className="mt-2 list-decimal space-y-1 pl-5 text-caption text-fg-muted">{(ver.rationale ?? []).map((r) => <li key={r.step}><span className="text-fg">{r.claim}</span> {r.working} <span className="font-mono">{r.ruleIds.join(', ')}</span></li>)}</ol>}
                     {s.plainLanguage && <p className="mt-2 rounded-input bg-surface-2 p-2 text-caption text-fg">What the customer reads: “{s.plainLanguage}”</p>}
@@ -173,22 +173,22 @@ export default function ClaimDetail({ mode }: { mode: 'broker' | 'underwriter' }
 
             {c.gate && ['lodged', 'awaiting_checker', 'approved', 'settled', 'repudiated'].includes(c.status) && (
               <HitlGate caseId={c.id} gate={c.gate} decisionPath={`/claims/${encodeURIComponent(c.id)}/gates/8/decision`}
-                approveLabel={c.gate.phase === 'checker' ? 'Give the second approval' : s ? `Approve ${formatKES(s.netPayable)}` : 'Approve'} rejectLabel="Repudiate"
+                approveLabel={c.gate.phase === 'checker' ? 'Give the second approval' : s ? `Approve ${formatINR(s.netPayable)}` : 'Approve'} rejectLabel="Repudiate"
                 rejectPrompt="The reason is sent to the policyholder in writing (MP-CLM-06). State it plainly."
                 readOnlyNote={mode === 'broker' ? 'APA decides this claim at gate 8. You are told the moment they do.' : undefined}
-                summary={c.recommendation && <p className="text-small text-fg-muted">The broker recommends <strong className="text-fg">{c.recommendation.recommendation === 'settle' ? `settling at ${formatKES(s?.netPayable ?? 0)}` : 'repudiation'}</strong>{c.recommendation.comment ? `: “${c.recommendation.comment}”` : '.'}</p>}
+                summary={c.recommendation && <p className="text-small text-fg-muted">The broker recommends <strong className="text-fg">{c.recommendation.recommendation === 'settle' ? `settling at ${formatINR(s?.netPayable ?? 0)}` : 'repudiation'}</strong>{c.recommendation.comment ? `: “${c.recommendation.comment}”` : '.'}</p>}
                 modify={mode === 'underwriter' && s ? { title: 'Adjust the settlement', label: 'Modify', render: (close) => <SettlementModify c={c} onDone={() => { close(); void reload(); }} /> } : undefined}
                 onDecided={() => void reload()} onChanged={() => void reload()} />
             )}
 
             {c.status === 'approved' && s && (
               <Card className="border-ok" title="Settlement approved" subtitle={`Expected payment by ${formatDate(s.expectedPaymentDate)}`}
-                actions={isBroker && <Button leftIcon={<Wallet size={16} />} onClick={() => setSettling(true)}>Settle {formatKES(s.netPayable)}</Button>}>
+                actions={isBroker && <Button leftIcon={<Wallet size={16} />} onClick={() => setSettling(true)}>Settle {formatINR(s.netPayable)}</Button>}>
                 <p className="text-small text-fg-muted">{isBroker ? 'Issue the payment to the policyholder. The claim closes when it is confirmed.' : 'The broker issues the payment to the policyholder.'}</p>
               </Card>
             )}
             {c.status === 'settled' && c.payment && (
-              <Card className="border-ok" title="Settled" subtitle={`${formatKES(c.payment.amount)} paid ${formatDateTime(c.payment.confirmedAt)} · ${c.payment.methodLabel}`}
+              <Card className="border-ok" title="Settled" subtitle={`${formatINR(c.payment.amount)} paid ${formatDateTime(c.payment.confirmedAt)} · ${c.payment.methodLabel}`}
                 actions={c.payment.receiptNo && <Button variant="outline" leftIcon={<Download size={16} />} onClick={() => void downloadReceipt(c.payment!.id, c.payment!.receiptNo).catch(() => toast.error('Not downloaded', 'Please try again.'))}>Payment advice</Button>}>
                 <p className="text-small text-fg-muted">Advice {c.payment.receiptNo}. The policyholder has been told.</p>
               </Card>
@@ -201,12 +201,12 @@ export default function ClaimDetail({ mode }: { mode: 'broker' | 'underwriter' }
                 <div><dt className="text-caption text-fg-subtle">When</dt><dd className="text-fg">{formatDate(c.incidentDate)}{c.incidentTime ? `, ${c.incidentTime}` : ''}</dd></div>
                 <div><dt className="text-caption text-fg-subtle">Where</dt><dd className="text-fg">{c.incidentLocation}</dd></div>
                 <div><dt className="text-caption text-fg-subtle">What happened</dt><dd className="text-fg">{c.description}</dd></div>
-                <div><dt className="text-caption text-fg-subtle">Estimated loss</dt><dd className="tabular text-fg">{formatKES(c.estimatedLoss)}</dd></div>
+                <div><dt className="text-caption text-fg-subtle">Estimated loss</dt><dd className="tabular text-fg">{formatINR(c.estimatedLoss)}</dd></div>
               </dl>
             </Card>
-            <Card title="Policy validation" subtitle={`${String(c.policy.coverType ?? '').replace(/_/g, ' ')} · IDV ${formatKES(c.policy.sumInsured)}`}>
+            <Card title="Policy validation" subtitle={`${String(c.policy.coverType ?? '').replace(/_/g, ' ')} · IDV ${formatINR(c.policy.sumInsured)}`}>
               {strips.length ? <ValidityStrips checks={strips} compact /> : <p className="text-small text-fg-subtle">Not checked yet.</p>}
-              {c.policyValidation.excessApplicable !== undefined && <p className="mt-2 text-caption text-fg-subtle">Deductions on the estimate (depreciation and deductible): about {formatKES(c.policyValidation.excessApplicable)}</p>}
+              {c.policyValidation.excessApplicable !== undefined && <p className="mt-2 text-caption text-fg-subtle">Deductions on the estimate (depreciation and deductible): about {formatINR(c.policyValidation.excessApplicable)}</p>}
             </Card>
             <Card title="Documents" subtitle="Against the claim checklist"
               actions={isBroker && ['registered', 'under_assessment', 'awaiting_documents'].includes(c.status) && <Button size="sm" variant="outline" onClick={() => setRequesting(true)}>Request documents</Button>}>
@@ -247,8 +247,8 @@ function AssessmentEditor({ c, editable, busy, onSave }: { c: ClaimView; editabl
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="min-w-0">
           <p className="text-small font-semibold text-fg">{a.assessorName}{a.edited && <span className="ml-2 font-normal text-fg-subtle">(edited)</span>}</p>
-          <p className="tabular text-h3 font-semibold text-fg">{formatKES(a.assessedAmount)}</p>
-          {a.quotationAmount ? <p className="text-caption text-fg-subtle">Quotation {formatKES(a.quotationAmount)}</p> : null}
+          <p className="tabular text-h3 font-semibold text-fg">{formatINR(a.assessedAmount)}</p>
+          {a.quotationAmount ? <p className="text-caption text-fg-subtle">Quotation {formatINR(a.quotationAmount)}</p> : null}
         </div>
         <div className="flex items-center gap-2">
           {a.source === 'simulated_assessor' && <Badge tone="neutral">Simulated assessor report (demo)</Badge>}
@@ -331,7 +331,7 @@ function LodgeModal({ open, c, onClose, onDone }: { open: boolean; c: ClaimView;
       footer={<><Button variant="outline" onClick={onClose} disabled={busy}>Cancel</Button><Button loading={busy} leftIcon={<Gavel size={16} />} disabled={rec === 'repudiate' && comment.trim().length < 5} onClick={() => void go()}>Lodge</Button></>}>
       <fieldset className="space-y-2">
         <legend className="mb-1 text-small font-semibold text-fg">Your recommendation</legend>
-        {([['settle', `Settle at ${formatKES(c.settlement?.netPayable ?? 0)}`, 'The claim is covered and the figure is right.'], ['repudiate', 'Repudiate', 'There are grounds to decline. Say what they are.']] as const).map(([id, label, hint]) => (
+        {([['settle', `Settle at ${formatINR(c.settlement?.netPayable ?? 0)}`, 'The claim is covered and the figure is right.'], ['repudiate', 'Repudiate', 'There are grounds to decline. Say what they are.']] as const).map(([id, label, hint]) => (
           <label key={id} className={cn('flex min-h-[44px] cursor-pointer items-start gap-3 rounded-input border p-3', rec === id ? 'border-primary bg-primary-soft' : 'border-border')}>
             <input type="radio" name="rec" checked={rec === id} onChange={() => setRec(id)} className="mt-1 accent-[var(--primary)]" />
             <span><span className="block font-medium text-fg">{label}</span><span className="text-caption text-fg-subtle">{hint}</span></span>

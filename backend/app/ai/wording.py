@@ -33,11 +33,6 @@ PROSE_FIELDS = ("preamble", "coverDescription", "claimsProcedure", "statutoryNot
 CERT_FIELDS = ("personsEntitledToDrive", "limitationsAsToUse", "certificationStatement", "validityNote", "dmvicNote", "fraudWarning")
 
 
-def kes(n: Any) -> str:
-    """Money for the policy documents: Rs. with Indian grouping (the PDF fonts have no ₹ glyph)."""
-    return rs(n)
-
-
 def dmy(iso: str | None) -> str:
     if not iso:
         return "—"
@@ -58,14 +53,14 @@ def token_values(policy: Rec, party: Rec) -> dict[str, str]:
     v = policy.get("vehicle") or {}
     life = policy.get("life") or {}
     out = {
-        "SUM_INSURED": kes(policy["sumInsured"]), "IDV": kes(b.get("idv") or policy["sumInsured"]), "SUM_ASSURED": kes(policy["sumInsured"]),
-        "PREMIUM": kes(b["subtotal"]), "OD_PREMIUM": kes(b.get("odPremium", b.get("basicPremium", 0))), "TP_PREMIUM": kes(b.get("tpPremium", 0)),
-        "CPA_PREMIUM": kes(b.get("cpaPremium", 0)), "GST": kes(gst),
-        "TOTAL_PAYABLE": kes(b["totalPayable"]), "PERIOD_FROM": dmy(policy["periodFrom"]), "PERIOD_TO": dmy(policy["periodTo"]),
+        "SUM_INSURED": rs(policy["sumInsured"]), "IDV": rs(b.get("idv") or policy["sumInsured"]), "SUM_ASSURED": rs(policy["sumInsured"]),
+        "PREMIUM": rs(b["subtotal"]), "OD_PREMIUM": rs(b.get("odPremium", b.get("basicPremium", 0))), "TP_PREMIUM": rs(b.get("tpPremium", 0)),
+        "CPA_PREMIUM": rs(b.get("cpaPremium", 0)), "GST": rs(gst),
+        "TOTAL_PAYABLE": rs(b["totalPayable"]), "PERIOD_FROM": dmy(policy["periodFrom"]), "PERIOD_TO": dmy(policy["periodTo"]),
         "POLICY_NUMBER": policy["id"], "REGISTRATION": str(v.get("registrationNo") or "the vehicle"), "CHASSIS": str(v.get("chassisNo") or "—"),
         "ENGINE": str(v.get("engineNo") or "—"), "INSURED_NAME": party["customerName"], "BROKER_NAME": party["brokerName"],
-        "ISSUE_DATE": dmy(policy.get("issuedAt") or policy.get("draftedAt")), "COMMISSION": kes(b["commission"]),
-        "LIMIT_TPP": kes(lim.get("thirdPartyProperty", 0)), "LIMIT_CPA": kes(lim.get("ownerDriverPA", 0)),
+        "ISSUE_DATE": dmy(policy.get("issuedAt") or policy.get("draftedAt")), "COMMISSION": rs(b["commission"]),
+        "LIMIT_TPP": rs(lim.get("thirdPartyProperty", 0)), "LIMIT_CPA": rs(lim.get("ownerDriverPA", 0)),
         "COMPULSORY_DEDUCTIBLE": str(exc.get("compulsoryDeductible", "not applicable")).replace("₹", "Rs. "),
         "PLAN": LIFE_PLAN_LABEL.get(str(life.get("planType")), "Life plan"),
         "TERM": f"{life['termYears']} years" if life.get("termYears") else "the term of the policy",
@@ -330,4 +325,4 @@ async def generate(case: Rec, policy: Rec) -> Rec:
     return out
 
 
-__all__ = ["AiUnavailable", "check_edit", "check_no_figures", "fill", "fill_wording", "generate", "kes", "static_certificate", "static_wording", "token_values"]
+__all__ = ["AiUnavailable", "check_edit", "check_no_figures", "fill", "fill_wording", "generate", "rs", "static_certificate", "static_wording", "token_values"]

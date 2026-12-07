@@ -35,7 +35,7 @@ owes an action, in a tinted orange panel with a single primary button:
 |---|---|
 | `awaiting_customer_docs` | *"Your broker needs 1 more document"* → **Upload document** |
 | `awaiting_customer_quote` | *"Your quote is ready — 2 options"* → **Review quote** |
-| `payment_pending` | *"Premium due: KES 58,078 by 27 Nov"* → **Pay now** |
+| `payment_pending` | *"Premium due: ₹58,078 by 27 Nov"* → **Pay now** |
 | Claim documents requested | *"Your claim needs a police abstract"* → **Upload** |
 
 If there is nothing to do, this becomes a calm green *"You're all set — nothing needs your
@@ -70,7 +70,7 @@ to continue; the rest is filled from extraction later.
 
 ### Step 2 — Choose your cover
 Three cards: **Comprehensive** (recommended badge), **Third Party Fire & Theft**,
-**Third Party Only**. Each with a two-line plain-English description and a *from KES …*
+**Third Party Only**. Each with a two-line plain-English description and a *from ₹…*
 indicative figure. Below, optional extras as toggles with short explanations:
 windscreen, excess protector, political violence & terrorism, entertainment system,
 personal accident. Then the cover start date.
@@ -170,8 +170,8 @@ The customer's most consequential screen, so give it room.
   the current step pulsing and a plain-language description.
 - When documents are requested, an orange action card appears at the top with exactly which
   items are needed and an upload control for each.
-- On approval, the settlement is shown as a simple breakdown: *assessed KES 162,000, less your
-  excess KES 20,000, you receive KES 142,000*, with the expected payment date.
+- On approval, the settlement is shown as a simple breakdown: *assessed ₹162,000, less your
+  excess ₹20,000, you receive ₹142,000*, with the expected payment date.
 - On repudiation, show the documented reason in full, plainly, with a **Query this decision**
   button that raises a message to the broker. Do not soften it and do not hide it.
 
@@ -225,7 +225,7 @@ mirroring the real requirement.
   `case → application` · `extraction → reading your documents` · `underwriting → the insurer's
   review` · `gate → step` · `debit note → premium invoice` · `intimate a claim → file a claim`.
 - Every waiting state says **who** has it and **what happens next**. Never just "Pending".
-- Money is always written in full with the currency: `KES 58,078`.
+- Money is always written in full with the currency: `₹58,078`.
 - Errors are apologetic, specific and actionable: *"That file is 24 MB — the limit is 20 MB.
   Try a photo instead of a scan."*
 - No jargon in buttons. `Pay now`, not `Initiate payment`. `Upload document`, not `Submit

@@ -170,7 +170,21 @@ export interface Amendments {
   clauses: { text: string; reason: string | null }[];
 }
 
+/** The quotes the underwriter generated (gate 4), held on the case until gate 4 is approved. */
+export interface QuoteDraft {
+  options: QuoteOption[];
+  ruleBookVersion?: string;
+  amended: boolean;
+  makerChecker?: { required: boolean; reasons: string[] };
+  generatedAt: string;
+  generatedBy: string;
+  generatedByName: string | null;
+  generated: boolean;
+  stale: boolean;
+}
+
 export interface UwOverview {
+  draft: QuoteDraft | null;
   preview: { ok: boolean; message?: string; options: QuoteOption[]; ruleBookVersion?: string; makerChecker?: { required: boolean; reasons: string[] } };
   signals: Signal[];
   amendments: Amendments;

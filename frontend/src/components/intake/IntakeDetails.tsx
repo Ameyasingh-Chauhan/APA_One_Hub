@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, Bike, Bus, Car, CarTaxiFront, FileCheck2, Gradua
 import { Button, Card, Field } from '@/components/ui';
 import type { ProductDoc, ProductId, ProductInfo } from '@/lib/caseTypes';
 import { cn } from '@/lib/cn';
-import { formatKES } from '@/lib/format';
+import { formatINR } from '@/lib/format';
 
 /** What the applicant tells us before any document is read. It decides which documents are asked for and it is the price's starting point. */
 export interface Intake {
@@ -135,7 +135,7 @@ export function IntakeDetails({ product, info, value, onChange, onBack, onContin
             </Group>
             <Field label="Sum assured (₹)" type="number" inputMode="numeric" min={100000} step={100000} value={value.sumAssured} placeholder="e.g. 10000000 (₹1 crore)"
               onChange={(e) => set({ sumAssured: e.target.value })}
-              hint={Number(value.sumAssured) > 0 ? formatKES(Number(value.sumAssured)) : 'The amount paid out on a claim. Above ₹50,00,000 a medical report is also needed.'} />
+              hint={Number(value.sumAssured) > 0 ? formatINR(Number(value.sumAssured)) : 'The amount paid out on a claim. Above ₹50,00,000 a medical report is also needed.'} />
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {value.planType && TERM_PLANS.includes(value.planType) ? (
                 <label className="block">
@@ -172,7 +172,7 @@ export function IntakeDetails({ product, info, value, onChange, onBack, onContin
             <div className="grid gap-4 sm:grid-cols-2">
               <Field label="Ex-showroom price (₹)" type="number" inputMode="numeric" min={20000} step={5000} value={value.sumInsured} placeholder="e.g. 750000"
                 disabled={value.coverType === 'third_party'} onChange={(e) => set({ sumInsured: e.target.value })}
-                hint={value.coverType === 'third_party' ? 'Not needed for third-party only cover.' : Number(value.sumInsured) > 0 ? `${formatKES(Number(value.sumInsured))}. The IDV (sum insured) is this less depreciation for the vehicle's age.` : 'The IDV (sum insured) is worked out from this and the vehicle\'s age.'} />
+                hint={value.coverType === 'third_party' ? 'Not needed for third-party only cover.' : Number(value.sumInsured) > 0 ? `${formatINR(Number(value.sumInsured))}. The IDV (sum insured) is this less depreciation for the vehicle's age.` : 'The IDV (sum insured) is worked out from this and the vehicle\'s age.'} />
               <Field label="Cover starts on" type="date" min={todayIso()} value={value.periodFrom} onChange={(e) => set({ periodFrom: e.target.value })} hint="Motor cover runs for one year and is renewed each year." />
             </div>
           </>

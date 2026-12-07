@@ -14,7 +14,7 @@ export function KpiRow({ kpis, links = {}, emphasis, cols = 'xl:grid-cols-6' }: 
     <div className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-3 ${cols}`}>
       {kpis ? kpis.map((k) => (
         <div key={k.key} data-enter>
-          <KpiCard label={k.label} value={k.value} format={(n) => fmt(n, k.format === 'kes' ? 'kesCompact' : k.format)} delta={k.delta ?? undefined}
+          <KpiCard label={k.label} value={k.value} format={(n) => fmt(n, k.format === 'inr' ? 'inrCompact' : k.format)} delta={k.delta ?? undefined}
             deltaLabel={k.deltaLabel} invertDelta={k.invert} secondary={k.secondary} target={k.target} spark={k.spark} icon={ICONS[k.key] ?? Gauge}
             emphasis={k.key === emphasis} to={links[k.key]} />
         </div>

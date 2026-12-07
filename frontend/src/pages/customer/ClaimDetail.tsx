@@ -6,7 +6,7 @@ import { MessageThread } from '@/components/messages/MessageThread';
 import { Button, Card, CopyRef, EmptyState, Modal, Skeleton, Stepper, TabPanel, Tabs, Timeline, type TimelineItem } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { ClaimView } from '@/lib/claimTypes';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { downloadReceipt } from '@/lib/receipt';
 import { useApi } from '@/lib/useApi';
@@ -70,10 +70,10 @@ export default function CustomerClaimDetail() {
         <Card data-enter className={`mb-5 border-ok ${c.status === 'settled' ? '' : ''}`} title={c.status === 'settled' ? 'Your claim has been paid' : 'Your claim is approved'}
           subtitle={c.status === 'settled' ? `Paid ${formatDate(c.payment?.confirmedAt ?? null)}` : `Expected payment by ${formatDate(s.expectedPaymentDate ?? null)}`}>
           <dl className="space-y-1.5 text-body">
-            <div className="flex justify-between gap-4"><dt className="text-fg-muted">Assessed</dt><dd className="tabular text-fg">{formatKES(s.assessedAmount)}</dd></div>
-            <div className="flex justify-between gap-4"><dt className="text-fg-muted">Less depreciation on parts and the compulsory deductible</dt><dd className="tabular text-fg">− {formatKES(s.excess)}</dd></div>
-            {s.salvage > 0 && <div className="flex justify-between gap-4"><dt className="text-fg-muted">Less salvage you keep</dt><dd className="tabular text-fg">− {formatKES(s.salvage)}</dd></div>}
-            <div className="flex justify-between gap-4 border-t border-border pt-2 font-semibold"><dt className="text-fg">You receive</dt><dd className="tabular text-h2 text-ok">{formatKES(s.netPayable)}</dd></div>
+            <div className="flex justify-between gap-4"><dt className="text-fg-muted">Assessed</dt><dd className="tabular text-fg">{formatINR(s.assessedAmount)}</dd></div>
+            <div className="flex justify-between gap-4"><dt className="text-fg-muted">Less depreciation on parts and the compulsory deductible</dt><dd className="tabular text-fg">− {formatINR(s.excess)}</dd></div>
+            {s.salvage > 0 && <div className="flex justify-between gap-4"><dt className="text-fg-muted">Less salvage you keep</dt><dd className="tabular text-fg">− {formatINR(s.salvage)}</dd></div>}
+            <div className="flex justify-between gap-4 border-t border-border pt-2 font-semibold"><dt className="text-fg">You receive</dt><dd className="tabular text-h2 text-ok">{formatINR(s.netPayable)}</dd></div>
           </dl>
           {s.plainLanguage && <p className="mt-3 text-small text-fg-muted">{s.plainLanguage}</p>}
           {c.status === 'settled' && c.payment?.receiptNo && (
@@ -103,7 +103,7 @@ export default function CustomerClaimDetail() {
               <div><dt className="text-caption text-fg-subtle">When</dt><dd>{formatDate(c.incidentDate)}{c.incidentTime ? `, ${c.incidentTime}` : ''}</dd></div>
               <div><dt className="text-caption text-fg-subtle">Where</dt><dd>{c.incidentLocation}</dd></div>
               <div className="sm:col-span-2"><dt className="text-caption text-fg-subtle">What happened</dt><dd>{c.description}</dd></div>
-              <div><dt className="text-caption text-fg-subtle">Your estimate</dt><dd className="tabular">{formatKES(c.estimatedLoss)}</dd></div>
+              <div><dt className="text-caption text-fg-subtle">Your estimate</dt><dd className="tabular">{formatINR(c.estimatedLoss)}</dd></div>
               <div><dt className="text-caption text-fg-subtle">Policy</dt><dd>{c.policyId}</dd></div>
             </dl>
           </Card>

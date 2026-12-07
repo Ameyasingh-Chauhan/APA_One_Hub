@@ -276,3 +276,45 @@ def new_quote(tx: Tx, case: Rec, user: Rec, options: list[Rec], amendments: Rec,
     tx.insert("quotes", rec, action="quote.create", summary=f"Quote {qid} issued ({len(options)} options)")
     tx.update("cases", case["id"], {"quoteIds": [*case.get("quoteIds", []), qid]}, action="case.quote", summary=f"Quote {qid} attached")
     return rec
+
+
+# ---------------------------------------------------------------------------
+# The underwriter's "Generate quotes" (gate 4): the options are produced on request, looked at, then issued
+# ---------------------------------------------------------------------------
+
+def draft_fingerprint(case: Rec, extraction: Rec | None) -> str | None:
+    """What the quotes were generated from: the rating input and the underwriter's amendments. None when it cannot be rated."""
+    import dataclasses
+    import hashlib
+    import json
+
+    amendments = amendments_of(case)
+    try:
+        inp = pricing_input(case, vals_of(extraction), amendments)
+    except (rr.RatingError, ValueError):
+        return None
+    raw = json.dumps({"inp": dataclasses.asdict(inp), "a": amendments}, sort_keys=True, default=str)
+    return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:16]
+
+
+def draft_state(case: Rec, extraction: Rec | None) -> Rec:
+    """Have the quotes been generated, and are they still the quotes for the case as it stands?"""
+    d = case.get("quoteDraft")
+    if not d:
+        return {"generated": False, "stale": False}
+    return {"generated": True, "stale": d.get("fingerprint") != draft_fingerprint(case, extraction)}
+
+
+async def generate_draft(case: Rec, extraction: Rec | None) -> Rec:
+    """Rate the risk at the current terms: the same options the engine has always produced, held on the case until issued."""
+    rcfg = await rated_config()
+    amendments = amendments_of(case)
+    try:
+        inp = pricing_input(case, vals_of(extraction), amendments)
+        options = apply_amendments(options_for(case, rcfg, inp), amendments)
+    except (rr.RatingError, ValueError) as e:
+        raise ApiError("CANNOT_PRICE", f"It cannot be priced: {getattr(e, 'message', str(e))}", 409) from e
+    cfg = await get_store().read("config")
+    return {"options": options, "ruleBookVersion": rcfg.get("ruleBookVersion"), "amended": is_amended(amendments),
+            "amendments": amendments, "fingerprint": draft_fingerprint(case, extraction),
+            "makerChecker": maker_checker(case, options, case.get("validation"), extraction, cfg, is_amended(amendments))}

@@ -60,7 +60,7 @@ def quotation_total(readings: list[Rec]) -> int | None:
         for f in rd.get("fields", []):
             if f["path"].split(".")[-1] in ("total", "grandTotal", "totalAmount"):
                 try:
-                    v = int(round(float(str(f["value"]).replace(",", "").replace("KES", "").replace("₹", "").replace("Rs.", "").replace("INR", "").strip())))
+                    v = int(round(float(str(f["value"]).replace(",", "").replace("₹", "").replace("Rs.", "").replace("INR", "").strip())))
                     if v > 0:
                         return v
                 except ValueError:

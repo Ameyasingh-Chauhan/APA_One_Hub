@@ -3,7 +3,7 @@ import { ArrowRight, FilePlus2, Wrench } from 'lucide-react';
 import { Badge, Button, Card, EmptyState, NewBadge, Skeleton } from '@/components/ui';
 import type { ClaimRow } from '@/lib/claimTypes';
 import { CLAIM_STATUS_TONE } from '@/lib/claimTypes';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { useApi } from '@/lib/useApi';
 import { PageHeader } from '../common/PageHeader';
@@ -36,7 +36,7 @@ export default function CustomerClaims() {
                     {c.status === 'awaiting_documents' ? 'Documents needed' : c.step.label}</Badge>
                 </div>
                 <div className="mt-2 flex items-center justify-between text-small text-fg-muted">
-                  <span>{c.netPayable !== null && c.netPayable !== undefined && ['approved', 'settled'].includes(c.status) ? `You receive ${formatKES(c.netPayable)}` : `Estimated ${formatKES(c.estimatedLoss)}`}</span>
+                  <span>{c.netPayable !== null && c.netPayable !== undefined && ['approved', 'settled'].includes(c.status) ? `You receive ${formatINR(c.netPayable)}` : `Estimated ${formatINR(c.estimatedLoss)}`}</span>
                   <ArrowRight size={16} aria-hidden="true" />
                 </div>
               </Link>

@@ -33,7 +33,7 @@ Type of business -> New or renewal -> Customer / Policy -> Details (new only) ->
   the type of vehicle, the type of cover, the value of the vehicle (the sum insured) and the start date. Life: the plan
   and the sum assured. The server validates it (`case_service._validated_intake`), writes it to the case, and puts it on
   the extraction as fields with `source: "intake"` (certain, no document). The checklist changes with it (the permit for a
-  commercial vehicle; the medical report above KES 5,000,000) and the price starts from it. The live list of required
+  commercial vehicle; the medical report above ₹5,000,000) and the price starts from it. The live list of required
   documents is shown beside the form.
 
 - **Tiles**, not a dropdown: large, with the product icon, a one-line description and the documents it needs.
@@ -57,11 +57,11 @@ Type of business -> New or renewal -> Customer / Policy -> Details (new only) ->
 | Birth certificate, required | Medical report (if cover increased or the policy lapsed), optional |
 | Income proof (last 3 months' payslips), required | Current policy schedule, optional |
 | Life proposal form, beneficiary form, premium mandate: optional | |
-| Medical examination report, required when sum assured is over KES 5,000,000 | |
+| Medical examination report, required when sum assured is over ₹5,000,000 | |
 
 **Motor** (`config.checklists.MOTOR_PRIVATE`), new business: Registration certificate (RC), KYC ID, driving licence and
 address proof are required; the bill of purchase of the vehicle is optional; the operating permit / fitness certificate is
-required for a commercial or passenger vehicle; a valuation report is required above KES 2,000,000. A KRA PIN certificate
+required for a commercial or passenger vehicle; a valuation report is required above ₹2,000,000. A KRA PIN certificate
 or a PAN card counts as the KYC ID (both map to the `kyc_id` checklist key). Renewals need the risk note and the RC.
 
 Six supporting documents (driving licence, address proof, bill of purchase, operating permit, birth certificate,
@@ -82,7 +82,7 @@ over the proposal, rule `LF-ID-01`), sum assured, plan, KRA PIN, national ID, na
 **Rules** (`rules.json`, tagged `"product": "LIFE"`, cited by the AI and the validator): `LF-DOC-01..03` documents,
 `LF-UW-01` no straight-through processing, `LF-UW-02` entry age 18 to 65 and maturity age at most 75, `LF-UW-03`
 beneficiary shares total 100%, `LF-UW-04` medical referral triggers (condition, medication, previous decline,
-smoker), `LF-UW-05` maker-checker above KES 10,000,000, `LF-ID-01` source authority. The reference pack for a Life
+smoker), `LF-UW-05` maker-checker above ₹10,000,000, `LF-ID-01` source authority. The reference pack for a Life
 case contains only Life rules (and `ALL` rules such as data protection); a Motor case never sees them.
 
 **Validation** (`validation_service._life_rules`): entry age, sum assured present, beneficiary shares total 100%,

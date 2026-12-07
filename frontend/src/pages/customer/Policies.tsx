@@ -4,7 +4,7 @@ import { ArrowLeft, CheckCircle2, Download, FileText, MessageSquare, RefreshCw, 
 import { ProductBadge } from '@/components/cases/CaseBits';
 import { DocViewer } from '@/components/policy/PolicyDocs';
 import { Badge, Button, Card, EmptyState, NewBadge, Skeleton, Tabs } from '@/components/ui';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import type { PolicyDocLink, PolicyRow, PolicyView } from '@/lib/policyTypes';
 import { useApi } from '@/lib/useApi';
@@ -24,10 +24,10 @@ function daysTo(d: string): number {
 /** What the cover does and does not do, in plain words, from the cover type and the policy's own limits. */
 function coverLists(p: PolicyView): { yes: string[]; no: string[] } {
   if (p.product === 'LIFE') {
-    return { yes: [`A payment of ${formatKES(p.sumInsured)} to your beneficiaries`, 'Death by accident from the first day', 'Death by natural causes after the waiting period', ...(p.extrasLabels ?? [])],
+    return { yes: [`A payment of ${formatINR(p.sumInsured)} to your beneficiaries`, 'Death by accident from the first day', 'Death by natural causes after the waiting period', ...(p.extrasLabels ?? [])],
       no: ['Natural death in the first 12 months', 'Anything not disclosed on the application', 'Death while taking part in a hazardous activity you did not declare'] };
   }
-  const limits = Object.entries(p.limits ?? {}).map(([k, v]) => (typeof v === 'number' ? `${LIMIT_LABEL[k] ?? k}: up to ${formatKES(v)}` : `${LIMIT_LABEL[k] ?? k}: ${String(v)}`));
+  const limits = Object.entries(p.limits ?? {}).map(([k, v]) => (typeof v === 'number' ? `${LIMIT_LABEL[k] ?? k}: up to ${formatINR(v)}` : `${LIMIT_LABEL[k] ?? k}: ${String(v)}`));
   const base = p.coverType === 'comprehensive' || p.coverType === 'own_damage' ? ['Accidental damage to your vehicle', 'Theft of your vehicle', 'Fire, flood and natural calamities'] : [];
   return { yes: [...base, ...limits, ...(p.extrasLabels ?? [])],
     no: ['Wear and tear, and mechanical or electrical breakdown', 'Driving under the influence of alcohol or drugs', 'A driver without a valid licence',
@@ -68,7 +68,7 @@ export default function CustomerPolicies() {
                     : days <= 60 ? <Badge tone={days <= 14 ? 'danger' : 'warn'} dot>Renew in {Math.max(0, days)} days</Badge> : <Badge tone="ok" dot>Active</Badge>}
                 </span>
                 <span className="mt-3 flex flex-wrap justify-between gap-2 text-small text-fg-muted">
-                  <span>{formatDate(p.periodFrom)} to {formatDate(p.periodTo)}</span><span className="tabular">{formatKES(p.grossPremium)} a year</span>
+                  <span>{formatDate(p.periodFrom)} to {formatDate(p.periodTo)}</span><span className="tabular">{formatINR(p.grossPremium)} a year</span>
                 </span>
               </button>
             </li>
@@ -93,8 +93,8 @@ function PolicyDetail({ id, onBack }: { id: string; onBack: () => void }) {
   const motor = p.product !== 'LIFE';
   const active = p.status === 'active';
   const summary = motor
-    ? `${COVER[p.coverType ?? ''] ?? 'Motor'} cover for your ${[v.make, v.model].filter(Boolean).join(' ') || 'vehicle'}${v.registrationNo ? ` (${String(v.registrationNo)})` : ''}, insured for ${formatKES(p.sumInsured)}, from ${formatDate(p.periodFrom)} to ${formatDate(p.periodTo)}.`
-    : `Life cover of ${formatKES(p.sumInsured)} from ${formatDate(p.periodFrom)} to ${formatDate(p.periodTo)}.`;
+    ? `${COVER[p.coverType ?? ''] ?? 'Motor'} cover for your ${[v.make, v.model].filter(Boolean).join(' ') || 'vehicle'}${v.registrationNo ? ` (${String(v.registrationNo)})` : ''}, insured for ${formatINR(p.sumInsured)}, from ${formatDate(p.periodFrom)} to ${formatDate(p.periodTo)}.`
+    : `Life cover of ${formatINR(p.sumInsured)} from ${formatDate(p.periodFrom)} to ${formatDate(p.periodTo)}.`;
   return (
     <div ref={ref} className="mx-auto max-w-3xl space-y-5">
       <button type="button" onClick={onBack} className="inline-flex items-center gap-1 text-small text-fg-subtle hover:text-fg"><ArrowLeft size={14} aria-hidden="true" />My policies</button>
@@ -102,9 +102,9 @@ function PolicyDetail({ id, onBack }: { id: string; onBack: () => void }) {
 
       <Card data-enter>
         <p className="text-body text-fg">{summary}</p>
-        <p className="mt-1 text-small text-fg-muted">Premium {formatKES(p.grossPremium)} a year.{active && days <= 60 ? ` It ends in ${Math.max(0, days)} days.` : ''}</p>
+        <p className="mt-1 text-small text-fg-muted">Premium {formatINR(p.grossPremium)} a year.{active && days <= 60 ? ` It ends in ${Math.max(0, days)} days.` : ''}</p>
         <div className="mt-4 flex flex-wrap gap-2">
-          {p.status === 'pending_payment' && p.debitNote?.paymentLink && <Link to={`/customer/pay/${encodeURIComponent(p.debitNote.id)}`}><Button leftIcon={<Wallet size={16} />}>Pay {formatKES(p.grossPremium)}</Button></Link>}
+          {p.status === 'pending_payment' && p.debitNote?.paymentLink && <Link to={`/customer/pay/${encodeURIComponent(p.debitNote.id)}`}><Button leftIcon={<Wallet size={16} />}>Pay {formatINR(p.grossPremium)}</Button></Link>}
           {active && motor && <Link to={`/customer/claims/new?policy=${encodeURIComponent(p.id)}`}><Button variant="outline" leftIcon={<Wrench size={16} />}>File a claim</Button></Link>}
           {(active || p.status === 'lapsed') && <Link to={`/customer/buy?renew=${encodeURIComponent(p.id)}&product=${p.product}`}><Button variant="outline" leftIcon={<RefreshCw size={16} />}>Renew</Button></Link>}
           <Link to={p.caseId ? `/customer/messages?thread=${p.caseId}` : '/customer/messages'}><Button variant="ghost" leftIcon={<MessageSquare size={16} />}>Ask about this policy</Button></Link>
@@ -143,7 +143,7 @@ function PolicyDetail({ id, onBack }: { id: string; onBack: () => void }) {
           <dl className="divide-y divide-border text-small">
             {Object.entries(p.excesses).map(([k, val]) => (
               <div key={k} className="flex flex-wrap justify-between gap-2 py-2"><dt className="text-fg-muted">{EXCESS_LABEL[k] ?? k}</dt>
-                <dd className="font-medium text-fg">{typeof val === 'number' ? formatKES(val) : String(val)}</dd></div>
+                <dd className="font-medium text-fg">{typeof val === 'number' ? formatINR(val) : String(val)}</dd></div>
             ))}
           </dl>
         </Card>

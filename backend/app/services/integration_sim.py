@@ -89,7 +89,7 @@ async def check_duplicate(reg_no: str | None, kra_pin: str | None, ctx: Any | No
                 "note": "No registration number to check"}
     store = get_store()
     for p in await store.read("policies"):
-        if p["status"] in ("active", "pending_payment") and _norm(p.get("vehicle", {}).get("registrationNo")) == reg:
+        if p["status"] in ("active", "pending_payment") and _norm((p.get("vehicle") or {}).get("registrationNo")) == reg:
             return {"run": True, "duplicateFound": True, "matchedPolicyNo": p["id"], "matchedCaseId": p.get("caseId"),
                     "note": f"Active policy {p['id']} already covers {reg_no}"}
     open_states = {"underwriting_pool", "underwriting_review", "awaiting_checker", "quote_review", "awaiting_customer_quote",
@@ -97,7 +97,7 @@ async def check_duplicate(reg_no: str | None, kra_pin: str | None, ctx: Any | No
                    "issuance_review", "payment_pending"}
     for c in await store.read("cases"):
         if (c["id"] != exclude_case_id and c["status"] in open_states
-                and _norm(c.get("vehicle", {}).get("registrationNo")) == reg):
+                and _norm((c.get("vehicle") or {}).get("registrationNo")) == reg):
             return {"run": True, "duplicateFound": True, "matchedPolicyNo": None, "matchedCaseId": c["id"],
                     "note": f"Case {c['id']} for {reg_no} is already with the insurer"}
     return {"run": True, "duplicateFound": False, "matchedPolicyNo": None, "matchedCaseId": None,

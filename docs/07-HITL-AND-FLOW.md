@@ -26,8 +26,8 @@ Phases 6 to 8:
 |---|---|---|---|---|---|
 | 1 | **Intake — document collection** | Broker | The document set is complete enough to extract | Request missing items from the customer | Add, replace or re-classify a document |
 | 2 | **OCR review** | Broker | The extracted data is correct | Send back for better documents | Correct field values inline |
-| 3 | **Proposal approval** | Broker | Submit the proposal pack to underwriting (no quote yet) | Return to OCR review | Edit the proposal before submitting |
-| 4 | **Underwriting** | Underwriter (+ checker if flagged) | Accept the risk; the rating engine produces the **final quote options** | Decline, with comments to the broker (or refer back with a question) | Accept with amended terms (loading, excess, limits) |
+| 3 | **Proposal approval** | Broker | Submit the reviewed proposal form and pack to underwriting (no quote yet). Blocked until the broker has reviewed the completed form as it now stands (review prints it as a PDF) | Return to OCR review | Edit the proposal form before submitting |
+| 4 | **Underwriting** | Underwriter (+ checker if flagged) | After reading the proposal form, documents and data, the underwriter presses **Generate quotes** (the rating engine produces the options); Approve issues exactly those options. Blocked until generated, and again if the terms or data change afterwards | Decline, with comments to the broker (or refer back with a question) | Accept with amended terms (loading, excess, limits) |
 | 5 | **Final quote approval** | Broker (5a), then **Customer** (5b) | Broker: send the insurer's quote options to the customer. Customer: I accept this option | Broker: ask the underwriter to re-quote. Customer: decline, with a reason | Broker: adjust extras or sum insured, which sends it back to the underwriter to re-rate |
 | 6 | **Policy issuance** | **Underwriter** (the insurer issues) | Issue the policy and release the documents to the broker | Regenerate | Edit the schedule or clause wording before release |
 | 7 | **Payment link** | Broker | Send the payment request to the customer | Hold — do not send yet | Change the amount, due date or instalment terms |

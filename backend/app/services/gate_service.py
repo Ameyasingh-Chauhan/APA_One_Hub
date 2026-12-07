@@ -24,6 +24,7 @@ Gates in the order they happen (flow B: the underwriter prices the risk, so the 
 
 from __future__ import annotations
 
+import copy
 import uuid
 from datetime import date
 from typing import Any
@@ -32,7 +33,7 @@ from app.ai import field_sets as fs
 from app.core import ApiError, Forbidden, iso_now
 from app.money import inr
 from app.products import product_of, subject_label
-from app.services import case_service, case_state, notification_service, quote_service
+from app.services import case_service, case_state, notification_service, proposal_service, quote_service
 from app.services import rating_rules as rr
 from app.services.scope import is_admin, is_broker
 from app.store.json_store import get_store
@@ -139,6 +140,10 @@ def blockers_for(case: Rec, stage: int, docs: list[Rec], extraction: Rec | None,
         if missing:
             out.append("Required by the insurer and not filled in: " + ", ".join(missing))
         out += [b for b in v.get("blockers", []) if b.startswith(("Declaration", "Proposal form signed", "Entry age", "Beneficiary"))]
+        if not missing:
+            pb = proposal_service.blocker(case, extraction)
+            if pb:
+                out.append(pb)
     if stage == 4 and case["status"] == "underwriting_review":
         # The underwriter cannot fix the data, so anything the broker was meant to clear is a reason to send it back.
         if (v.get("duplicateCheck") or {}).get("duplicateFound"):
@@ -148,6 +153,12 @@ def blockers_for(case: Rec, stage: int, docs: list[Rec], extraction: Rec | None,
             quote_service.pricing_input(case, quote_service.vals_of(extraction), quote_service.amendments_of(case))
         except rr.RatingError as e:
             out.append(f"It cannot be priced yet: {e.message}")
+        else:
+            ds = quote_service.draft_state(case, extraction)
+            if not ds["generated"]:
+                out.append("Generate the quotes first, so you can see what is issued")
+            elif ds["stale"]:
+                out.append("The terms or the data changed after the quotes were generated: generate them again")
     return list(dict.fromkeys(out))
 
 
@@ -290,7 +301,9 @@ async def decide(user: Rec, case_id: str, stage: int, decision: str, *, comment:
                 sla = {"startedAt": now, "targetMinutes": cfg["sla"]["underwritingMinutes"], "breached": False, "pausedForBrokerInput": False}
                 case_state.transition(tx, case_id, "underwriting_pool", actor_user_id=user["id"], actor_role=role,
                                       event="gate_approved", label="Proposal pack submitted to underwriting",
-                                      meta={"stage": 3, "comment": comment}, patch={"gates": gates, "sla": sla, "stage": 4})
+                                      meta={"stage": 3, "comment": comment},
+                                      patch={"gates": gates, "sla": sla, "stage": 4,
+                                             "proposal": proposal_service.mark_submitted(case, now)})
                 notification_service.notify(
                     tx, "proposal_submitted", customer=None, broker_user_ids=_staff_ids(users, "underwriter"), href_customer=None,
                     href_broker=f"/underwriter/cases/{case_id}", related=("case", case_id), **base)
@@ -435,12 +448,17 @@ def _decide_underwriting(tx: Any, user: Rec, case: Rec, g: Rec, decision: str, c
     # ---- the underwriter (maker) -----------------------------------------------------------------------------------
     if decision == "approve":
         amendments = quote_service.amendments_from_mods(g.get("modifications", []))
-        try:
-            inp = quote_service.pricing_input(case, quote_service.vals_of(ext), amendments)
-            options = quote_service.options_for(case, rcfg, inp)
-        except (rr.RatingError, ValueError) as e:
-            raise ApiError("CANNOT_PRICE", f"It cannot be priced: {getattr(e, 'message', str(e))}", 409) from e
-        quote_service.apply_amendments(options, amendments)
+        draft = case.get("quoteDraft") or {}
+        if draft.get("options") and not quote_service.draft_state(case, ext)["stale"]:
+            # Issue exactly the options the underwriter generated and looked at.
+            options = copy.deepcopy(draft["options"])
+        else:
+            try:
+                inp = quote_service.pricing_input(case, quote_service.vals_of(ext), amendments)
+                options = quote_service.options_for(case, rcfg, inp)
+            except (rr.RatingError, ValueError) as e:
+                raise ApiError("CANNOT_PRICE", f"It cannot be priced: {getattr(e, 'message', str(e))}", 409) from e
+            quote_service.apply_amendments(options, amendments)
         mc = quote_service.maker_checker(case, options, case.get("validation"), ext, cfg, quote_service.is_amended(amendments))
         maker = {"by": user["id"], "at": now, "decision": "approve", "comment": comment}
         if mc["required"]:

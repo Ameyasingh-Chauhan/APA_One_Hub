@@ -348,7 +348,7 @@ and drives the grouping on the OCR review screen.
   "limits": { /* from the selected quote option */ },
   "excesses": { /* … */ },
   "clauses": [ "Agreed value clause", "Political violence & terrorism extension",
-               "Excess protector", "Windscreen extension — limit KES 50,000" ],
+               "Excess protector", "Windscreen extension — limit ₹50,000" ],
   "issuedAt": "2026-11-13T10:14:02Z",
   "issuedBy": "USR-001",
   "documents": {
@@ -396,7 +396,7 @@ and drives the grouping on the OCR review screen.
   "payerId": "CUS-1001", "payerLabel": "Ameya Chauhan",
   "payeeId": "ORG-SAVANNA", "payeeLabel": "Savanna Brokers Ltd",
   "amount": 58078,
-  "currency": "KES",
+  "currency": "INR",
   "method": "mpesa",                    // mpesa | bank_transfer | card
   "methodDetail": { "msisdn": "0711•••982" },
   "status": "confirmed",                // initiated | processing | confirmed | failed | reversed

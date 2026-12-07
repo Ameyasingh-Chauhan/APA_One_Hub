@@ -104,21 +104,21 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-RATE-01",
       "category": "rating",
-      "statement": "Comprehensive motor private cover is rated at 4.0% of the sum insured, subject to a minimum premium of KES 25,000.",
+      "statement": "Comprehensive motor private cover is rated at 4.0% of the sum insured, subject to a minimum premium of ₹25,000.",
       "basis": { "coverType": "comprehensive", "rate": 0.040, "minPremium": 25000 },
       "source": "APA Motor Private rate schedule 2026, section 2.1"
     },
     {
       "id": "MP-RATE-02",
       "category": "rating",
-      "statement": "Third Party Fire & Theft is rated at 2.5% of the sum insured, minimum KES 15,000.",
+      "statement": "Third Party Fire & Theft is rated at 2.5% of the sum insured, minimum ₹15,000.",
       "basis": { "coverType": "tpft", "rate": 0.025, "minPremium": 15000 },
       "source": "APA Motor Private rate schedule 2026, section 2.2"
     },
     {
       "id": "MP-RATE-03",
       "category": "rating",
-      "statement": "Third Party Only cover is a flat premium of KES 7,500 irrespective of vehicle value.",
+      "statement": "Third Party Only cover is a flat premium of ₹7,500 irrespective of vehicle value.",
       "basis": { "coverType": "third_party", "flatPremium": 7500 },
       "source": "APA Motor Private rate schedule 2026, section 2.3"
     },
@@ -147,7 +147,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-LOAD-04",
       "category": "loading",
-      "statement": "A 5% loading applies where no approved anti-theft or tracking device is fitted and the sum insured exceeds KES 1,000,000.",
+      "statement": "A 5% loading applies where no approved anti-theft or tracking device is fitted and the sum insured exceeds ₹1,000,000.",
       "basis": { "trigger": "!vehicle.antiTheftDevice && sumInsured > 1000000", "rate": 0.05 },
       "source": "APA underwriting guidelines 2026, motor section 4.5"
     },
@@ -177,21 +177,21 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-EXT-03",
       "category": "extension",
-      "statement": "Windscreen extension is a flat KES 1,500 and raises the windscreen limit to KES 50,000.",
+      "statement": "Windscreen extension is a flat ₹1,500 and raises the windscreen limit to ₹50,000.",
       "basis": { "key": "windscreen", "flat": 1500, "limit": 50000 },
       "source": "APA Motor Private rate schedule 2026, section 5.3"
     },
     {
       "id": "MP-EXT-04",
       "category": "extension",
-      "statement": "Entertainment system cover is a flat KES 900 with a limit of KES 30,000.",
+      "statement": "Entertainment system cover is a flat ₹900 with a limit of ₹30,000.",
       "basis": { "key": "entertainment", "flat": 900, "limit": 30000 },
       "source": "APA Motor Private rate schedule 2026, section 5.4"
     },
     {
       "id": "MP-EXT-05",
       "category": "extension",
-      "statement": "Personal Accident cover for the driver is a flat KES 2,000 with a limit of KES 500,000.",
+      "statement": "Personal Accident cover for the driver is a flat ₹2,000 with a limit of ₹500,000.",
       "basis": { "key": "personal_accident", "flat": 2000, "limit": 500000 },
       "source": "APA Motor Private rate schedule 2026, section 5.5"
     },
@@ -213,7 +213,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "KE-LEVY-03",
       "category": "statutory",
-      "statement": "Stamp Duty of KES 40 is charged per policy document.",
+      "statement": "Stamp Duty of ₹40 is charged per policy document.",
       "basis": { "flat": 40 },
       "source": "Stamp Duty Act (Cap 480)"
     },
@@ -236,21 +236,21 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-LIM-01",
       "category": "limit",
-      "statement": "Third party property damage limit is KES 10,000,000 for private motor comprehensive cover.",
+      "statement": "Third party property damage limit is ₹10,000,000 for private motor comprehensive cover.",
       "basis": { "key": "thirdPartyProperty", "amount": 10000000 },
       "source": "APA Motor Private policy wording 2026, section 2"
     },
     {
       "id": "MP-LIM-02",
       "category": "limit",
-      "statement": "Passenger legal liability is limited to KES 3,000,000 per event.",
+      "statement": "Passenger legal liability is limited to ₹3,000,000 per event.",
       "basis": { "key": "passengerLegalLiability", "amount": 3000000 },
       "source": "APA Motor Private policy wording 2026, section 2"
     },
     {
       "id": "MP-LIM-03",
       "category": "limit",
-      "statement": "Medical expenses are limited to KES 50,000 and towing to KES 50,000 per event.",
+      "statement": "Medical expenses are limited to ₹50,000 and towing to ₹50,000 per event.",
       "basis": { "medical": 50000, "towing": 50000 },
       "source": "APA Motor Private policy wording 2026, section 2"
     },
@@ -258,7 +258,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-EXC-01",
       "category": "excess",
-      "statement": "The own-damage excess is 7.5% of the claim amount, subject to a minimum of KES 20,000, unless Excess Protector is in force.",
+      "statement": "The own-damage excess is 7.5% of the claim amount, subject to a minimum of ₹20,000, unless Excess Protector is in force.",
       "basis": { "rate": 0.075, "minimum": 20000, "waivedBy": "excess_protector" },
       "source": "APA Motor Private policy wording 2026, section 6.1"
     },
@@ -272,7 +272,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-EXC-03",
       "category": "excess",
-      "statement": "An additional young or inexperienced driver excess of KES 10,000 applies where the driver is under 25 or has held a licence for less than two years.",
+      "statement": "An additional young or inexperienced driver excess of ₹10,000 applies where the driver is under 25 or has held a licence for less than two years.",
       "basis": { "amount": 10000 },
       "source": "APA Motor Private policy wording 2026, section 6.3"
     },
@@ -287,7 +287,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-DOC-02",
       "category": "documentation",
-      "statement": "A valuation report is required where the sum insured exceeds KES 2,000,000.",
+      "statement": "A valuation report is required where the sum insured exceeds ₹2,000,000.",
       "basis": { "trigger": "sumInsured > 2000000", "document": "valuation" },
       "source": "APA underwriting guidelines 2026, motor section 2.4"
     },
@@ -309,7 +309,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-UW-02",
       "category": "underwriting",
-      "statement": "Maker-checker review is required where the sum insured exceeds KES 3,000,000, the premium exceeds KES 200,000, terms were amended, a duplicate was found, or extraction confidence is below 80%.",
+      "statement": "Maker-checker review is required where the sum insured exceeds ₹3,000,000, the premium exceeds ₹200,000, terms were amended, a duplicate was found, or extraction confidence is below 80%.",
       "basis": { "sumInsured": 3000000, "premium": 200000 },
       "source": "APA underwriting guidelines 2026, motor section 7"
     },
@@ -352,7 +352,7 @@ cite a rule id.** No rule, no assertion.
     {
       "id": "MP-CLM-04",
       "category": "claims",
-      "statement": "A claim settlement above KES 250,000 requires second-level approval within the claims authority matrix.",
+      "statement": "A claim settlement above ₹250,000 requires second-level approval within the claims authority matrix.",
       "basis": { "authorityLimit": 250000 },
       "source": "APA claims authority matrix 2026"
     },
@@ -471,10 +471,10 @@ a fixed shape across the whole library:
 "rationale": [
   {
     "step": 1,
-    "claim": "Basic premium is KES 50,000",
+    "claim": "Basic premium is ₹50,000",
     "ruleIds": ["MP-RATE-01"],
     "inputs":  { "sumInsured": 1250000, "rate": 0.040 },
-    "working": "1,250,000 × 4.0% = 50,000; above the KES 25,000 minimum, so the rated figure stands",
+    "working": "1,250,000 × 4.0% = 50,000; above the ₹25,000 minimum, so the rated figure stands",
     "confidence": 0.99
   },
   {

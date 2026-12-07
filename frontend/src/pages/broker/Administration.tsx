@@ -7,7 +7,7 @@ import { ArrowDown, ArrowUp, Building2, Calculator, ClipboardList, Database, Gau
 import { Badge, Button, Card, EmptyState, Field, Modal, Skeleton, Switch, Table } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import { cn } from '@/lib/cn';
-import { formatDateTime, formatKES } from '@/lib/format';
+import { formatDateTime, formatINR } from '@/lib/format';
 import type { RatingExample, RatingView } from '@/lib/reportTypes';
 import { useApi } from '@/lib/useApi';
 import { HOME, personaOf, useAuth } from '@/store/auth';
@@ -170,8 +170,8 @@ function RatingEditor() {
               return (
                 <div key={k} className={cn('flex items-baseline justify-between gap-3', k === 'totalPayable' && 'border-t border-border pt-1.5 font-semibold')}>
                   <dt className="text-fg-muted">{label}</dt>
-                  <dd className="text-right tabular-nums text-fg">{formatKES(ex[k])}
-                    {preview && diff !== 0 && <span className={cn('ml-2 inline-flex items-center text-caption', diff > 0 ? 'text-danger' : 'text-ok')}>{diff > 0 ? <ArrowUp size={11} /> : <ArrowDown size={11} />}{formatKES(Math.abs(diff))}</span>}</dd>
+                  <dd className="text-right tabular-nums text-fg">{formatINR(ex[k])}
+                    {preview && diff !== 0 && <span className={cn('ml-2 inline-flex items-center text-caption', diff > 0 ? 'text-danger' : 'text-ok')}>{diff > 0 ? <ArrowUp size={11} /> : <ArrowDown size={11} />}{formatINR(Math.abs(diff))}</span>}</dd>
                 </div>
               );
             })}
@@ -196,14 +196,14 @@ function RatingEditor() {
 
 /* ------------------------------------------------------------------ config forms */
 
-const LABELS: Record<string, { label: string; hint?: string; unit?: 'pct' | 'kes' | 'min' | 'h' | 'ms' }> = {
+const LABELS: Record<string, { label: string; hint?: string; unit?: 'pct' | 'inr' | 'min' | 'h' | 'ms' }> = {
   confidenceReviewBelow: { label: 'Send a field to review below', hint: 'Extraction confidence', unit: 'pct' },
   confidenceBlockBelow: { label: 'Block approval below', hint: 'Must be below the review threshold', unit: 'pct' },
-  makerCheckerSumInsuredAbove: { label: 'Maker-checker: motor IDV above', unit: 'kes' },
-  makerCheckerSumAssuredAbove: { label: 'Maker-checker: life sum assured above', unit: 'kes' },
-  makerCheckerPremiumAbove: { label: 'Maker-checker: premium above', unit: 'kes' },
+  makerCheckerSumInsuredAbove: { label: 'Maker-checker: motor IDV above', unit: 'inr' },
+  makerCheckerSumAssuredAbove: { label: 'Maker-checker: life sum assured above', unit: 'inr' },
+  makerCheckerPremiumAbove: { label: 'Maker-checker: premium above', unit: 'inr' },
   makerCheckerConfidenceBelow: { label: 'Maker-checker: extraction confidence below', unit: 'pct' },
-  claimAuthorityLimit: { label: 'Claim settlement needs a second approval above', unit: 'kes' },
+  claimAuthorityLimit: { label: 'Claim settlement needs a second approval above', unit: 'inr' },
   completenessIsHardGate: { label: 'Missing required documents block intake (hard gate)', hint: 'Off: the broker may proceed with a recorded reason' },
   extractionMinutes: { label: 'Extraction', unit: 'min' }, underwritingMinutes: { label: 'Underwriting decision', unit: 'min' }, quoteMinutes: { label: 'Quote to customer', unit: 'min' },
   claimAssessmentHours: { label: 'Claim assessment', unit: 'h' }, serviceRequestHours: { label: 'Service request (default)', unit: 'h' },
@@ -218,7 +218,7 @@ const LABELS: Record<string, { label: string; hint?: string; unit?: 'pct' | 'kes
 function unitHint(k: string, v: unknown): string | undefined {
   const u = LABELS[k]?.unit;
   if (typeof v !== 'number') return LABELS[k]?.hint;
-  const extra = u === 'pct' ? `${Math.round(v * 100)}%` : u === 'kes' ? formatKES(v) : u === 'min' ? (v >= 60 ? `${(v / 60).toFixed(v % 60 ? 1 : 0)} h` : `${v} min`) : u === 'h' ? `${v} h` : u === 'ms' ? `${v} ms` : undefined;
+  const extra = u === 'pct' ? `${Math.round(v * 100)}%` : u === 'inr' ? formatINR(v) : u === 'min' ? (v >= 60 ? `${(v / 60).toFixed(v % 60 ? 1 : 0)} h` : `${v} min`) : u === 'h' ? `${v} h` : u === 'ms' ? `${v} ms` : undefined;
   return [LABELS[k]?.hint, extra].filter(Boolean).join(' · ') || undefined;
 }
 

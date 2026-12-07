@@ -55,7 +55,7 @@ The sections below are the original design; these are the deliberate differences
 | Open submissions | count | delta vs last week, green/red arrow |
 | Awaiting your input | count, in **orange** | "missing items / low-confidence fields" |
 | Issued this week | count | "avg 5h 20m to issue" |
-| Premium due | `KES 1.84M` | "7 debit notes · 2 overdue" (overdue in red) |
+| Premium due | `₹1.84 Cr` | "7 debit notes · 2 overdue" (overdue in red) |
 
 **Row 2, left (2/3) — Recent submissions.** Table: reference, insured, reg. no., type, status
 pill, time with underwriter / age. Row click opens the case. A **View all →** link to
@@ -297,7 +297,7 @@ Matches the architecture mockup.
   - **Status timeline** as a horizontal tracker: Received → Validated → Documents → Assessment →
     Decision → Settlement, with the current step pulsing.
   - **Policy validation** card: policy active, incident in period, cover includes claim type,
-    excess applicable `KES 20,000`.
+    excess applicable `₹20,000`.
   - **Documents** with the claim checklist and a **Request documents** action that notifies the
     customer.
   - **Assessment** — run assessment starts WF-07 with its `<ProcessRunner>`; the result fills
@@ -328,12 +328,12 @@ and a right-hand **Settlement summary** card totals the selection:
 
 ```
 3 debit notes selected
-Gross premium collected      KES 412,300
-Less broker commission        KES  41,230
+Gross premium collected      ₹412,300
+Less broker commission        ₹41,230
 ──────────────────────────────────────────
-Net payable to APA           KES 371,070
+Net payable to APA           ₹371,070
 Pay with  ( ) M-PESA  ( ) Bank transfer  ( ) Card
-[ Pay KES 371,070 ]
+[ Pay ₹371,070 ]
 ```
 
 This is the broker→insurer leg. The same payment modal handles it.

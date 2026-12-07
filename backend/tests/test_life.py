@@ -49,7 +49,7 @@ def test_life_case_gets_the_life_checklist(client: TestClient, broker: Headers) 
     keys = {c["key"] for c in case["checklist"]}
     assert "life_proposal_form" in keys and "logbook" not in keys
     medical = next(c for c in case["checklist"] if c["key"] == "medical_report")
-    # the plan and the sum assured are declared up front now, so the medical report's condition is decidable at once (KES 3M: not needed)
+    # the plan and the sum assured are declared up front now, so the medical report's condition is decidable at once (₹30 lakh: not needed)
     assert medical["status"] == "not_applicable" and "sum assured" in medical["note"]
     assert {c["key"] for c in case["checklist"] if c["required"]} == {"kyc_id", "address_proof", "birth_certificate", "income_proof"}
     big = client.post("/api/cases", json={"product": "LIFE", "businessType": "new_business", "customerId": "CUS-1001",

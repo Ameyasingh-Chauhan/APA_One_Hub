@@ -16,7 +16,7 @@ from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import mm
 from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-from app.ai.wording import dmy, kes
+from app.ai.wording import dmy, rs
 from app.products import LIFE, LIFE_PLAN_LABEL, product_of, vehicle_type_label
 
 Rec = dict[str, Any]
@@ -96,18 +96,18 @@ def _premium_table(b: Rec, *, internal: bool = False) -> Table:
     life = "idv" not in b
     rows: list[list[Any]] = []
     if life or b.get("basicPremium"):
-        rows.append(["Basic premium" if life else "Own damage premium (IDV x OD rate)", kes(b["basicPremium"])])
+        rows.append(["Basic premium" if life else "Own damage premium (IDV x OD rate)", rs(b["basicPremium"])])
     for l in b.get("loadings", []):
         amt = int(l["amount"])
-        rows.append([l["label"], f"- {kes(-amt)}" if amt < 0 else kes(amt)])
+        rows.append([l["label"], f"- {rs(-amt)}" if amt < 0 else rs(amt)])
     if (b.get("ncd") or {}).get("amount"):
-        rows.append([f"No Claim Bonus ({b['ncd']['rate'] * 100:g}%)" if not life else "No-claim discount", f"- {kes(b['ncd']['amount'])}"])
-    rows += [[e["label"], kes(e["amount"])] for e in b.get("extras", [])]
-    rows.append(["Net premium", kes(b["subtotal"])])
-    rows += [[l["label"], kes(l["amount"])] for l in b.get("levies", [])]
-    rows.append(["TOTAL PAYABLE", kes(b["totalPayable"])])
+        rows.append([f"No Claim Bonus ({b['ncd']['rate'] * 100:g}%)" if not life else "No-claim discount", f"- {rs(b['ncd']['amount'])}"])
+    rows += [[e["label"], rs(e["amount"])] for e in b.get("extras", [])]
+    rows.append(["Net premium", rs(b["subtotal"])])
+    rows += [[l["label"], rs(l["amount"])] for l in b.get("levies", [])]
+    rows.append(["TOTAL PAYABLE", rs(b["totalPayable"])])
     if internal:
-        rows += [["Suggested broker payout (paid by APA after the premium is received)", kes(b["commission"])], ["APA'S SHARE", kes(b["netToInsurer"])]]
+        rows += [["Suggested broker payout (paid by APA after the premium is received)", rs(b["commission"])], ["APA'S SHARE", rs(b["netToInsurer"])]]
     t = _grid(["Premium", "Amount"], rows, [128 * mm, 46 * mm], right=(1,))
     bold = [i + 1 for i, r in enumerate(rows) if str(r[0]).isupper() or r[0] == "Net premium"]
     t.setStyle(TableStyle([("FONTNAME", (0, i), (-1, i), "Helvetica-Bold") for i in bold] + [("BACKGROUND", (0, i), (-1, i), SOFT) for i in bold]))
@@ -122,7 +122,7 @@ def _insured_block(policy: Rec, party: Rec) -> list[tuple[str, Any]]:
 
 def _benefit_text(policy: Rec) -> list[tuple[str, Any]]:
     life = policy.get("life") or {}
-    return [("Plan", LIFE_PLAN_LABEL.get(str(life.get("planType")), "Life plan")), ("Sum assured (death benefit)", kes(policy["sumInsured"])),
+    return [("Plan", LIFE_PLAN_LABEL.get(str(life.get("planType")), "Life plan")), ("Sum assured (death benefit)", rs(policy["sumInsured"])),
             ("Term", f"{life['termYears']} years" if life.get("termYears") else "As stated in the plan"),
             ("Premium frequency", str(life.get("premiumFrequency") or "annual").replace("_", " ").title())]
 
@@ -153,10 +153,10 @@ def render_schedule(path: Path, policy: Rec, party: Rec, wording: Rec) -> None:
             ("Year of manufacture", v.get("yearOfManufacture")), ("Chassis number", v.get("chassisNo")), ("Engine number", v.get("engineNo")),
             ("Engine capacity", f"{v['cubicCapacity']} cc" if v.get("cubicCapacity") else None)])]
         el += [Paragraph("The cover", H2), _kv([("Cover", policy.get("optionName") or policy.get("coverType")),
-                                               ("Insured Declared Value (IDV)", kes(policy["sumInsured"]) if policy["sumInsured"] else "Not applicable (third-party only)")])]
+                                               ("Insured Declared Value (IDV)", rs(policy["sumInsured"]) if policy["sumInsured"] else "Not applicable (third-party only)")])]
         names = {"idv": "Own damage, up to the IDV", "thirdPartyProperty": "Third-party property damage", "ownerDriverPA": "Compulsory PA (owner-driver)"}
         lim = policy.get("limits") or {}
-        rows = [[names.get(k, k), kes(val) if isinstance(val, (int, float)) else str(val)] for k, val in lim.items() if k != "thirdPartyInjury"]
+        rows = [[names.get(k, k), rs(val) if isinstance(val, (int, float)) else str(val)] for k, val in lim.items() if k != "thirdPartyInjury"]
         if "thirdPartyInjury" in lim:
             rows.append(["Third-party death and bodily injury", "Unlimited (Motor Vehicles Act 1988)"])
         el += [Paragraph("Limits of liability", H2), _grid(["Limit", "Amount"], rows, [128 * mm, 46 * mm], right=(1,))]
@@ -251,10 +251,10 @@ def render_receipt(path: Path, payment: Rec, rows: list[Rec], method_label: str,
         doc, chrome = _doc(path, "Payment Advice", payment.get("receiptNo") or payment["id"])
         detail = payment.get("methodDetail") or {}
         how = method_label + (f" · {detail['vpa']}" if detail.get("vpa") else f" · {detail['reference']}" if detail.get("reference") else "")
-        lines = [["Assessed amount", kes(s.get("assessedAmount", 0))], ["Less depreciation and compulsory deductible", f"- {kes(s.get('excess', 0))}"]]
+        lines = [["Assessed amount", rs(s.get("assessedAmount", 0))], ["Less depreciation and compulsory deductible", f"- {rs(s.get('excess', 0))}"]]
         if s.get("salvage"):
-            lines.append(["Less salvage retained", f"- {kes(s['salvage'])}"])
-        lines.append(["NET SETTLEMENT PAID", kes(payment["amount"])])
+            lines.append(["Less salvage retained", f"- {rs(s['salvage'])}"])
+        lines.append(["NET SETTLEMENT PAID", rs(payment["amount"])])
         t = _grid(["Settlement", "Amount"], lines, [128 * mm, 46 * mm], right=(1,))
         t.setStyle(TableStyle([("FONTNAME", (0, len(lines)), (-1, len(lines)), "Helvetica-Bold"), ("BACKGROUND", (0, len(lines)), (-1, len(lines)), SOFT)]))
         el = [Paragraph("Claim payment advice", H1), Paragraph(f"Paid on {dmy(payment.get('confirmedAt'))}", SMALL), Spacer(1, 6),
@@ -273,20 +273,74 @@ def render_receipt(path: Path, payment: Rec, rows: list[Rec], method_label: str,
         Paragraph(f"Received on {dmy(payment.get('confirmedAt'))}", SMALL), Spacer(1, 6),
         _kv([("Receipt" if not payout_leg else "Advice", payment.get("receiptNo")), ("Payment", payment["id"]), ("Paid by", payment.get("payerLabel")),
              ("Paid to", payment.get("payeeLabel")), ("Method", how), ("Gateway reference", payment.get("gatewayRef")),
-             ("Amount", kes(payment["amount"]))]),
+             ("Amount", rs(payment["amount"]))]),
         Paragraph("Applied to", H2),
     ]
     if payout_leg:
         el.append(_grid(["Debit note", "Policy", "Insured", "Premium received", "Payout"],
-                        [[r["debitNote"], r["policy"], r["insured"], kes(r["gross"]), kes(r.get("payout") if r.get("payout") is not None else r["commission"])] for r in rows],
+                        [[r["debitNote"], r["policy"], r["insured"], rs(r["gross"]), rs(r.get("payout") if r.get("payout") is not None else r["commission"])] for r in rows],
                         [28 * mm, 32 * mm, 44 * mm, 36 * mm, 34 * mm], right=(3, 4)))
         el.append(Spacer(1, 6))
         el.append(Paragraph("ACMA Insurance pays the intermediary the payout it decided on each premium received, by bank transfer.", SMALL))
     else:
         el.append(_grid(["Debit note", "Policy", "Cover", "Amount"],
-                        [[r["debitNote"], r["policy"], r["subject"], kes(r["gross"])] for r in rows],
+                        [[r["debitNote"], r["policy"], r["subject"], rs(r["gross"])] for r in rows],
                         [32 * mm, 36 * mm, 66 * mm, 40 * mm], right=(3,)))
         el.append(Spacer(1, 6))
         el.append(Paragraph("Premium, including GST, received by ACMA Insurance directly (Insurance Act 1938, section 64VB). The policy is in force from the date "
                             "of this receipt for the period shown on the schedule.", SMALL))
     doc.build(el, onFirstPage=chrome, onLaterPages=chrome)
+
+
+def _proposal_value(row: Rec) -> str:
+    v = row.get("value")
+    if v in (None, ""):
+        return "—"
+    if row.get("display"):
+        return str(row["display"])
+    if row.get("kind") == "money":
+        try:
+            return rs(v)
+        except (TypeError, ValueError):
+            return str(v)
+    if row.get("kind") == "date":
+        try:
+            return dmy(str(v))
+        except ValueError:
+            return str(v)
+    return str(v)
+
+
+def _proposal_source(row: Rec) -> str:
+    s = row.get("source") or {}
+    if s.get("kind") == "document":
+        conf = s.get("confidence")
+        tail = f" ({conf * 100:.0f}%)" if isinstance(conf, (int, float)) else ""
+        return f"{s.get('docLabel', 'Document')}{tail}{', corrected' if s.get('corrected') else ''}"
+    return {"intake": "Declared on the application", "broker": "Entered by the broker", "empty": "—"}.get(str(s.get("kind")), "—")
+
+
+def render_proposal(path: Path, case: Rec, form: Rec, customer: Rec, org: Rec, *, reviewed_by: str, reviewed_at: str) -> None:
+    """The completed proposal form the broker submits to the insurer: every answer, and where it came from. No price."""
+    doc, chrome = _doc(path, "Proposal form", case["id"])
+    story: list[Any] = [
+        Paragraph(f"{_esc(form.get('productLabel', 'Insurance'))} insurance proposal", H1),
+        Paragraph(f"{'Renewal' if form.get('businessType') == 'renewal' else 'New business'}  ·  Proposer: {_esc(customer.get('fullName'))}"
+                  f"  ·  Intermediary: {_esc(org.get('name'))}", SMALL),
+        Spacer(1, 4),
+    ]
+    for sec in form.get("sections", []):
+        rows = [[Paragraph(_esc(r["label"] + (" *" if r.get("required") else "")), SMALL), Paragraph(_esc(_proposal_value(r)), CELLB),
+                 Paragraph(_esc(_proposal_source(r)), SMALL)] for r in sec["fields"]]
+        t = Table(rows, colWidths=[52 * mm, 70 * mm, 52 * mm])
+        t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
+                               ("TOPPADDING", (0, 0), (-1, -1), 3.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 3.2),
+                               ("LEFTPADDING", (0, 0), (-1, -1), 2)]))
+        story += [KeepTogether([Paragraph(_esc(sec["title"]), H2), t])]
+    story += [
+        Spacer(1, 8), HRFlowable(width="100%", thickness=0.5, color=RULE), Spacer(1, 4),
+        Paragraph("* Required by the insurer. No premium is shown: the insurer prices the risk after underwriting.", SMALL),
+        Paragraph(f"Reviewed and submitted by {_esc(reviewed_by)} ({_esc(org.get('name'))}) on {dmy(reviewed_at)}. "
+                  f"Fingerprint {form.get('fingerprint', '')}.", SMALL),
+    ]
+    doc.build(story, onFirstPage=chrome, onLaterPages=chrome)

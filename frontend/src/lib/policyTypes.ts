@@ -1,7 +1,7 @@
 import type { Breakdown } from './quoteTypes';
 
 export interface PolicyDocLink {
-  kind: 'schedule' | 'policy' | 'certificate' | 'debit_note';
+  kind: 'schedule' | 'policy' | 'certificate' | 'debit_note' | 'proposal';
   label: string;
   url: string;
   generatedAt: string | null;

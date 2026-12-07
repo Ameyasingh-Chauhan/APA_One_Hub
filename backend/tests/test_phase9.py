@@ -66,7 +66,7 @@ def test_preferences_are_honoured_by_notify(client: TestClient, customer: Header
 
     tx = Tx()
     notification_service.notify(tx, "claim_settled", customer=cust, broker_user_ids=[], href_customer=None, href_broker=None, related=None,  # type: ignore[arg-type]
-                                claim="CLM-1", amount="KES 1", receipt="RCP-1", customer_name="A")
+                                claim="CLM-1", amount="Rs. 1", receipt="RCP-1", customer_name="A")
     assert [r["channel"] for r in tx.rows] == ["in_app"]
     prefs["claim"] = {"in_app": True, "email": True, "sms": True}
     client.put("/api/me/preferences", json={"preferences": prefs}, headers=customer)

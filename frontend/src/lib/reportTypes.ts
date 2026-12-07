@@ -4,7 +4,7 @@ export interface Kpi {
   key: string;
   label: string;
   value: number | null;
-  format: 'count' | 'hours' | 'pct' | 'kes';
+  format: 'count' | 'hours' | 'pct' | 'inr';
   spark?: number[];
   delta?: number | null;
   deltaLabel?: string;

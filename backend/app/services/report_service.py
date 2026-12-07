@@ -221,7 +221,7 @@ async def dashboard(user: Rec, frm: str | None = None, to: str | None = None, pr
          "secondary": "applications never sent back for documents", "target": "80%"},
         {"key": "accuracy", "label": "Extraction accuracy", "value": acc_overall, "format": "pct",
          "secondary": f"fields not corrected · confidence {round((conf_overall or 0) * 100)}%"},
-        {"key": "premium", "label": "Premium written", "value": total_premium, "format": "kes", "spark": [t["premium"] for t in trend],
+        {"key": "premium", "label": "Premium written", "value": total_premium, "format": "inr", "spark": [t["premium"] for t in trend],
          "delta": _delta(this_w["premium"], last_w["premium"]), "deltaLabel": "vs last week", "secondary": f"{len(b['policies'])} policies"},
         {"key": "selfService", "label": "Customer self-service", "value": self_service, "format": "pct",
          "secondary": "applications started by the customer online"},
@@ -302,10 +302,10 @@ async def insurer(user: Rec, frm: str | None = None, to: str | None = None, prod
          "spark": [d["accepted"] for d in decisions.values()]},
         {"key": "uwTime", "label": "Median underwriting time", "value": _median(uw_hours), "format": "hours", "invert": True, "target": "4 h",
          "secondary": "from proposal to decision"},
-        {"key": "premium", "label": "Premium written", "value": total_premium, "format": "kes", "secondary": f"{len(b['policies'])} policies",
+        {"key": "premium", "label": "Premium written", "value": total_premium, "format": "inr", "secondary": f"{len(b['policies'])} policies",
          "spark": [w["MOTOR_PRIVATE"] + w["LIFE"] for w in prem.values()]},
-        {"key": "claimsPaid", "label": "Claims paid", "value": paid, "format": "kes", "secondary": f"{claim_status.get('settled', 0)} settled · {formatk(approved)} approved, unpaid"},
-        {"key": "payoutsDue", "label": "Broker payouts due", "value": sum(e["due"] for e in by_broker.values()), "format": "kes",
+        {"key": "claimsPaid", "label": "Claims paid", "value": paid, "format": "inr", "secondary": f"{claim_status.get('settled', 0)} settled · {formatk(approved)} approved, unpaid"},
+        {"key": "payoutsDue", "label": "Broker payouts due", "value": sum(e["due"] for e in by_broker.values()), "format": "inr",
          "invert": True, "secondary": f"{formatk(sum(e['paid'] for e in by_broker.values()))} paid · premium received, payout pending"},
     ]
     order = ["intimated", "registered", "awaiting_documents", "under_assessment", "lodged", "awaiting_checker", "approved", "settled", "repudiated"]

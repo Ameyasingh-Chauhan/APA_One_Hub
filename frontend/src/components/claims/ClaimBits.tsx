@@ -6,7 +6,7 @@ import { Badge, Button, Spinner } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { ChecklistRow, ClaimView, Settlement, Signal, ValidityStrip } from '@/lib/claimTypes';
 import { cn } from '@/lib/cn';
-import { formatKES } from '@/lib/format';
+import { formatINR } from '@/lib/format';
 import { countUp } from '@/lib/motion';
 import type { PolicyDocLink } from '@/lib/policyTypes';
 import { toast } from '@/store/toast';
@@ -112,7 +112,7 @@ function Money({ value }: { value: number }) {
     prev.current = value;
     return stop;
   }, [value]);
-  return <>{formatKES(shown)}</>;
+  return <>{formatINR(shown)}</>;
 }
 
 /** assessed − depreciation on parts − compulsory deductible − salvage = net payable, each line citing its rule; the total counts
@@ -135,23 +135,23 @@ export function SettlementCalculator({ s, editable = false, onEdit, busy = false
         <div className="flex items-center justify-between gap-3 py-2">
           <dt className="text-fg-muted">Assessed amount</dt>
           <dd>{editable ? <input aria-label="Assessed amount" className={input} inputMode="numeric" value={assessed} onChange={(e) => setAssessed(e.target.value)} />
-            : <span className="tabular text-fg">{formatKES(s.assessedAmount)}</span>}</dd>
+            : <span className="tabular text-fg">{formatINR(s.assessedAmount)}</span>}</dd>
         </div>
         {(s.excessComponents ?? []).map((c) => (
           <div key={`${c.ruleId}-${c.label}`} className="flex items-start justify-between gap-3 py-2">
             <dt className="min-w-0"><span className="text-fg-muted">{c.label}</span> <span className="font-mono text-caption text-fg-subtle">{c.ruleId}</span>
               <span className="block text-caption text-fg-subtle">{c.working}</span></dt>
-            <dd className={cn('tabular shrink-0', c.waived ? 'text-fg-subtle line-through' : 'text-fg')}>− {formatKES(c.waived ? c.calculated : c.applied)}</dd>
+            <dd className={cn('tabular shrink-0', c.waived ? 'text-fg-subtle line-through' : 'text-fg')}>− {formatINR(c.waived ? c.calculated : c.applied)}</dd>
           </div>
         ))}
-        {(s.excessComponents ?? []).length === 0 && <div className="flex justify-between gap-3 py-2"><dt className="text-fg-muted">Deductions</dt><dd className="tabular text-fg">− {formatKES(s.excess)}</dd></div>}
-        {s.excessOverridden && <div className="flex justify-between gap-3 py-2"><dt className="text-fg-muted">Deductions (adjusted at gate 8)</dt><dd className="tabular text-fg">− {formatKES(s.excess)}</dd></div>}
+        {(s.excessComponents ?? []).length === 0 && <div className="flex justify-between gap-3 py-2"><dt className="text-fg-muted">Deductions</dt><dd className="tabular text-fg">− {formatINR(s.excess)}</dd></div>}
+        {s.excessOverridden && <div className="flex justify-between gap-3 py-2"><dt className="text-fg-muted">Deductions (adjusted at gate 8)</dt><dd className="tabular text-fg">− {formatINR(s.excess)}</dd></div>}
         <div className="flex items-center justify-between gap-3 py-2">
           <dt className="text-fg-muted">Salvage retained <span className="font-mono text-caption text-fg-subtle">MP-CLM-02</span></dt>
           <dd>{editable ? <input aria-label="Salvage" className={input} inputMode="numeric" value={salvage} onChange={(e) => setSalvage(e.target.value)} />
-            : <span className="tabular text-fg">− {formatKES(s.salvage)}</span>}</dd>
+            : <span className="tabular text-fg">− {formatINR(s.salvage)}</span>}</dd>
         </div>
-        {s.capped && <div className="flex justify-between gap-3 py-2"><dt className="text-warn">Limited to the {s.capLabel} <span className="font-mono text-caption">MP-CLM-03</span></dt><dd className="tabular text-warn">{formatKES(s.cap ?? 0)}</dd></div>}
+        {s.capped && <div className="flex justify-between gap-3 py-2"><dt className="text-warn">Limited to the {s.capLabel} <span className="font-mono text-caption">MP-CLM-03</span></dt><dd className="tabular text-warn">{formatINR(s.cap ?? 0)}</dd></div>}
         <div className="flex items-baseline justify-between gap-3 pt-3">
           <dt className="text-body font-semibold text-fg">Net payable</dt>
           <dd className="tabular text-h2 font-semibold text-fg" aria-live="polite"><Money value={s.netPayable} /></dd>
@@ -159,7 +159,7 @@ export function SettlementCalculator({ s, editable = false, onEdit, busy = false
       </dl>
       {s.secondApprovalRequired && (
         <p className="mt-2 flex items-center gap-2 rounded-input bg-warn-soft px-3 py-2 text-caption text-fg"><ShieldAlert size={14} className="shrink-0 text-warn" aria-hidden="true" />
-          Above the KES {(s.authorityLimit ?? 250000).toLocaleString('en-KE')} authority limit: APA needs a second approval (MP-CLM-04).</p>
+          Above the {formatINR(s.authorityLimit ?? 250000)} authority limit: APA needs a second approval (MP-CLM-04).</p>
       )}
       {editable && dirty && (
         <div className="mt-3 flex justify-end gap-2">

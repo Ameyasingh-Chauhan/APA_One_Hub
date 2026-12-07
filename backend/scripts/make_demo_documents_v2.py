@@ -69,7 +69,7 @@ def electricity_bill(path: Path) -> None:
     c.setFont("Helvetica", 11)
     rows = [("Customer name", PERSON["name"]), ("Service address", ADDRESS), ("Account number", "5418830-02"), ("Meter number", "37002281944"),
             ("Bill date", "05/11/2026"), ("Billing period", "01/10/2026 to 31/10/2026"), ("Units consumed", "284 kWh"),
-            ("Amount due", "KES 6,420.00"), ("Due date", "25/11/2026")]
+            ("Amount due", "Rs. 6,420.00"), ("Due date", "25/11/2026")]
     y = h - 140
     for label, value in rows:
         c.setFillColor(HexColor("#555555"))
@@ -97,7 +97,7 @@ def purchase_invoice(path: Path) -> None:
     rows = [("Invoice no.", "INV-2018-04417"), ("Invoice date", "08/06/2018"), ("Seller", "Toyota Kenya Ltd"),
             ("Buyer", PERSON["name_title"]), ("Vehicle", f"{CAR['make']} {CAR['model']} {CAR['year']}"),
             ("Registration no.", CAR["reg"]), ("Chassis no.", CAR["chassis"]), ("Engine no.", CAR["engine"]),
-            ("Purchase price", f"KES {CAR['value']}"), ("Payment", "Paid in full, bank transfer")]
+            ("Purchase price", f"Rs. {CAR['value']}"), ("Payment", "Paid in full, bank transfer")]
     y = h - 130
     for label, value in rows:
         c.setFont("Helvetica", 11)
@@ -169,9 +169,9 @@ def payslips(path: Path) -> None:
         c.drawString(40, h - 80, f"Payslip for {month}")
         c.line(40, h - 92, w - 40, h - 92)
         rows = [("Employee", PERSON["name_title"]), ("Job title", PERSON["occupation"]), ("KRA PIN", PERSON["pin"]), ("Pay period", month),
-                ("Basic salary", "KES 260,000"), ("House allowance", "KES 40,000"), ("Gross pay", f"KES {gross:,}"),
-                ("PAYE", "KES 52,300"), ("NSSF", "KES 2,160"), ("SHIF", "KES 8,250"), ("Housing levy", "KES 4,500"),
-                ("Other deductions", "KES 1,390"), ("Net pay", f"KES {net:,}")]
+                ("Basic salary", "Rs. 260,000"), ("House allowance", "Rs. 40,000"), ("Gross pay", f"Rs. {gross:,}"),
+                ("PAYE", "Rs. 52,300"), ("NSSF", "Rs. 2,160"), ("SHIF", "Rs. 8,250"), ("Housing levy", "Rs. 4,500"),
+                ("Other deductions", "Rs. 1,390"), ("Net pay", f"Rs. {net:,}")]
         y = h - 130
         for label, value in rows:
             c.setFont("Helvetica", 11)

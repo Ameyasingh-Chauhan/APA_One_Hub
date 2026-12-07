@@ -1,5 +1,5 @@
 import type { Primitive } from './caseTypes';
-import { formatDate, formatKES, humanize } from './format';
+import { formatDate, formatINR, humanize } from './format';
 
 export const CATEGORY_LABEL: Record<string, string> = {
   proposal_form: 'Proposal form', risk_note: 'Risk note', logbook: 'Registration certificate (RC)', valuation: 'Valuation report',
@@ -32,7 +32,7 @@ export function modelLabel(model: string | null | undefined): string {
 export function formatFieldValue(value: Primitive, kind: string): string {
   if (value === null || value === '') return '—';
   if (typeof value === 'boolean') return value ? 'Yes' : 'No';
-  if (kind === 'money' && typeof value === 'number') return formatKES(value);
+  if (kind === 'money' && typeof value === 'number') return formatINR(value);
   if (kind === 'date' && typeof value === 'string') return formatDate(value);
   if (kind === 'enum' && typeof value === 'string') return humanize(value);
   if (typeof value === 'string' && value.startsWith('[') && value.endsWith(']')) {

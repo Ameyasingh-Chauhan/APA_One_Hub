@@ -15,7 +15,7 @@ from dataclasses import dataclass, field, replace
 from datetime import date
 from typing import Any
 
-from app.money import rupees as kes
+from app.money import rupees
 
 Rec = dict[str, Any]
 
@@ -141,7 +141,7 @@ def rate_life(cfg: Rec, inp: LifeRatingInput) -> Rec:
         raise RatingError(f"Age {inp.age} plus a {inp.term_years}-year term ends past age 75.", "LF-UW-02")
     band = next(b for b in plan["bands"] if b["ageFrom"] <= inp.age <= b["ageTo"])
     raw = inp.sum_assured * band["rate"]
-    basic = kes(max(raw, plan["minPremium"]))
+    basic = rupees(max(raw, plan["minPremium"]))
     basis = {"rate": band["rate"], "ageBand": f"{band['ageFrom']} to {band['ageTo']}", "age": inp.age, "minPremium": plan["minPremium"],
              "ruleId": plan["ruleId"], "minimumApplied": raw < plan["minPremium"]}
 
@@ -170,7 +170,7 @@ def rate_life(cfg: Rec, inp: LifeRatingInput) -> Rec:
         loadings.append({"key": "uwLoading", "label": f"Underwriter loading ({inp.uw_loading_rate * 100:g}%)", "rate": inp.uw_loading_rate,
                          "ruleId": "ALL-UW-LOAD-01", "reason": inp.uw_loading_reason})
     for item in loadings:
-        item["amount"] = kes(basic * item["rate"])
+        item["amount"] = rupees(basic * item["rate"])
     loadings_total = sum(i["amount"] for i in loadings)
 
     extras: list[Rec] = []
@@ -178,7 +178,7 @@ def rate_life(cfg: Rec, inp: LifeRatingInput) -> Rec:
         spec = life["riders"].get(key)
         if not spec:
             continue
-        amount = kes(basic * spec["rate"]) if spec["appliesTo"] == "basicPremium" else kes(inp.sum_assured * spec["rate"])
+        amount = rupees(basic * spec["rate"]) if spec["appliesTo"] == "basicPremium" else rupees(inp.sum_assured * spec["rate"])
         extras.append({"key": key, "label": RIDER_LABEL.get(key, key), "amount": amount, "ruleId": spec["ruleId"]})
     extras_total = sum(e["amount"] for e in extras)
 
@@ -190,15 +190,15 @@ def rate_life(cfg: Rec, inp: LifeRatingInput) -> Rec:
         base_part = subtotal - rider_total
         sav_rate = float(lv.get("lifeSavingsRenewal", 0.0225) if inp.business_type == "renewal" else lv.get("lifeSavingsFirstYear", 0.045))
         levies = [{"key": "gst", "label": f"GST on the plan premium ({sav_rate * 100:g}%, {'renewal' if inp.business_type == 'renewal' else 'first year'})",
-                   "amount": kes(base_part * sav_rate), "ruleId": "IN-GST-02", "rate": sav_rate}]
+                   "amount": rupees(base_part * sav_rate), "ruleId": "IN-GST-02", "rate": sav_rate}]
         if rider_total:
             g = float(lv["gst"]["rate"])
-            levies.append({"key": "gst_riders", "label": f"GST on riders ({g * 100:g}%)", "amount": kes(rider_total * g), "ruleId": "IN-GST-01", "rate": g})
+            levies.append({"key": "gst_riders", "label": f"GST on riders ({g * 100:g}%)", "amount": rupees(rider_total * g), "ruleId": "IN-GST-01", "rate": g})
     else:
         g = float(lv["gst"]["rate"])
-        levies = [{"key": "gst", "label": f"GST ({g * 100:g}%)", "amount": kes(subtotal * g), "ruleId": "IN-GST-01", "rate": g}]
+        levies = [{"key": "gst", "label": f"GST ({g * 100:g}%)", "amount": rupees(subtotal * g), "ruleId": "IN-GST-01", "rate": g}]
     total = subtotal + sum(x["amount"] for x in levies)
-    commission = kes(subtotal * life["commissionRate"])
+    commission = rupees(subtotal * life["commissionRate"])
     periods = int(mode.get("periods", {}).get(inp.frequency, 1))
     return {
         "basicPremium": basic, "basicBasis": basis, "loadings": loadings,
@@ -208,7 +208,7 @@ def rate_life(cfg: Rec, inp: LifeRatingInput) -> Rec:
         "commissionBasis": {"rate": life["commissionRate"], "ruleId": "LF-COMM-01",
                             "text": f"Suggested payout: {life['commissionRate'] * 100:g}% of the premium excluding GST. APA decides the final payout."},
         "currency": "INR",
-        "instalment": {"frequency": inp.frequency, "periodsPerYear": periods, "amount": kes(total / periods)},
+        "instalment": {"frequency": inp.frequency, "periodsPerYear": periods, "amount": rupees(total / periods)},
     }
 
 
@@ -221,7 +221,7 @@ def life_terms(cfg: Rec, inp: LifeRatingInput) -> tuple[Rec, Rec]:
         benefits["accidentalDeath"] = inp.sum_assured * 2
     if "critical_illness" in inp.riders:
         ci = life["riders"].get("critical_illness", {})
-        benefits["criticalIllness"] = kes(inp.sum_assured * ci.get("benefitRate", 0.5))
+        benefits["criticalIllness"] = rupees(inp.sum_assured * ci.get("benefitRate", 0.5))
         waits["criticalIllnessWaiting"] = f"{ci.get('waitingDays', 90)} days"
     if "waiver_of_premium" in inp.riders:
         benefits["premiumWaiver"] = "Future premiums waived on total disability"

@@ -1,8 +1,8 @@
 """Seed data for the demo (docs/03 §3).
 
 `build_seed()` writes a complete, internally consistent data set:
-2 users · 1 broker organisation · 9 customers · 24 cases · 18 policies · 4 claims ·
-12 debit notes · 10 payments · 6 service tickets · notifications, messages, audit and
+4 users · 1 broker organisation · 9 customers · 32 cases (24 Motor, 8 Life: see `seed_life.py`) · 26 policies · 4 claims ·
+14 debit notes · 12 payments · 6 service tickets · notifications, messages, audit and
 a handful of historical workflow runs — plus placeholder PDFs/PNGs for every seeded
 document so links open.
 
@@ -758,14 +758,16 @@ class _Seeder:
         outcome, c_method, i_method = plan
         dn_id = self.ref("debitNote", issued)
         due = issued + timedelta(days=self.cfg["payments"]["debitNoteDueDays"])
-        v = pol["vehicle"]
+        v = pol.get("vehicle") or {}
         b = pol["breakdown"]
+        life = pol.get("product") == "LIFE"
+        subject = (LIFE_PLAN_LABEL.get(str((pol.get("life") or {}).get("planType")), "Life cover") if life else v.get("registrationNo"))
         dn: Rec = {
             "id": dn_id, "policyId": pol["id"], "caseId": case["id"], "issuedAt": self.iso(issued),
             "dueDate": self.d(due), "payee": "ACMA Insurance",
             "grossAmount": pol["grossPremium"], "commission": pol["commission"], "netAmount": pol["netToInsurer"],
             "premiumExGst": b["subtotal"], "gst": sum(x["amount"] for x in b["levies"]),
-            "narration": f"Motor — {v['registrationNo']} — {date.fromisoformat(pol['periodFrom']):%d %b %y} to {date.fromisoformat(pol['periodTo']):%d %b %y}",
+            "narration": f"{'Life' if life else 'Motor'} — {subject} — {date.fromisoformat(pol['periodFrom']):%d %b %y} to {date.fromisoformat(pol['periodTo']):%d %b %y}",
             "customerLeg": {"status": "pending", "paymentId": None, "paidAt": None},
             "brokerPayout": {"status": "pending", "suggested": pol["commission"], "amount": None, "decidedBy": None, "decidedAt": None, "note": None,
                              "paymentId": None, "paidAt": None, "dueDate": None},
@@ -868,6 +870,9 @@ class _Seeder:
         self.make_tickets(issued_cases)
         self.make_messages_and_notifications(issued_cases)
         self.make_workflow_runs()
+        # Life cases last, so every Motor reference above stays as it was (tests and the demo script name them).
+        from app.store.seed_life import add_life_cases
+        add_life_cases(self)
         self.c["audit"].sort(key=lambda a: a["at"])
         self.c["notifications"].sort(key=lambda n: n["createdAt"])
 

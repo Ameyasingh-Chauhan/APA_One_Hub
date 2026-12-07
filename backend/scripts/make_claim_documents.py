@@ -3,7 +3,7 @@
     python scripts/make_claim_documents.py [output_root]      (default: ../demo_documents)
 
 Writes claim/1_police_abstract.pdf, 2_damage_photo_rear.jpg, 3_driving_licence.jpg, 4_repair_quotation.pdf for a rear-end
-collision on Ngong Road on 10 Nov 2026. The quotation totals KES 185,600 including VAT. All details are fictitious drawings.
+collision on Ngong Road on 10 Nov 2026. The quotation totals Rs. 1,85,600 including GST. All details are fictitious drawings.
 """
 
 from __future__ import annotations
@@ -124,7 +124,7 @@ def repair_quotation(path: Path) -> None:
     c.setFont("Helvetica-Bold", 10)
     c.drawString(40, y, "Description")
     c.drawString(330, y, "Type")
-    c.drawRightString(w - 40, y, "Amount (KES)")
+    c.drawRightString(w - 40, y, "Amount (Rs.)")
     c.setFont("Helvetica", 10)
     subtotal = 0
     for desc, kind, qty, amt in items:

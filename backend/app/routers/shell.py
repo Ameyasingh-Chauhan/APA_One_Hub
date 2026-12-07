@@ -147,7 +147,7 @@ async def search(q: str = "", types: str = "", user: Rec = Depends(current_user)
     for c in await store.read("cases"):
         if not can_see(user, c):
             continue
-        v = c.get("vehicle", {})
+        v = c.get("vehicle") or {}
         cu = customers.get(c["customerId"], {})
         fields = {"cases": (c["id"],), "reg": (v.get("registrationNo"),), "pin": (cu.get("kraPin"),)}.get(
             forced or "", (c["id"], v.get("registrationNo"), name(c["customerId"]), v.get("make"), v.get("model")))
@@ -164,7 +164,7 @@ async def search(q: str = "", types: str = "", user: Rec = Depends(current_user)
     for p in await store.read("policies"):
         if not can_see(user, p) or forced in ("cases", "claims"):
             continue
-        v = p.get("vehicle", {})
+        v = p.get("vehicle") or {}
         cu = customers.get(p["customerId"], {})
         fields = {"policies": (p["id"],), "reg": (v.get("registrationNo"),), "pin": (cu.get("kraPin"),)}.get(
             forced or "", (p["id"], v.get("registrationNo"), name(p["customerId"])))
@@ -181,7 +181,7 @@ async def search(q: str = "", types: str = "", user: Rec = Depends(current_user)
         if not can_see(user, cl) or forced in ("cases", "policies", "pin"):
             continue
         pol = policies.get(cl["policyId"], {})
-        reg = pol.get("vehicle", {}).get("registrationNo")
+        reg = (pol.get("vehicle") or {}).get("registrationNo")
         fields = {"claims": (cl["id"],), "reg": (reg,)}.get(forced or "", (cl["id"], cl["policyId"], reg, name(cl["customerId"])))
         if _hit(raw, *fields):
             groups["claims"].append({
@@ -198,7 +198,7 @@ async def search(q: str = "", types: str = "", user: Rec = Depends(current_user)
             if _hit(raw, dn["id"], dn["policyId"], dn["narration"]):
                 groups["payments"].append({
                     "type": "payments", "id": dn["id"], "ref": dn["id"],
-                    "label": f"{'Premium invoice' if cust_view else 'Debit note'} · {pol.get('vehicle', {}).get('registrationNo', '')}",
+                    "label": f"{'Premium invoice' if cust_view else 'Debit note'} · {(pol.get('vehicle') or {}).get('registrationNo', '')}",
                     "status": dn["status"], "context": f"{inr(dn['grossAmount'])} · due {_d(dn['dueDate'])}",
                     "href": f"{base}/payments?dn={quote(dn['id'], safe='')}",
                 })

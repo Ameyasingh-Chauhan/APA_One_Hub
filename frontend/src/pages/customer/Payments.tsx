@@ -4,7 +4,7 @@ import { CheckCircle2, CreditCard, Download, Landmark, Lock, Receipt, Smartphone
 import { PaymentModal } from '@/components/payment/PaymentModal';
 import { Button, Card, EmptyState, Skeleton, StatusPill, Table, type Column } from '@/components/ui';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import type { DebitNoteView, PaymentView } from '@/lib/paymentTypes';
 import { downloadReceipt } from '@/lib/receipt';
@@ -54,7 +54,7 @@ export default function CustomerPayments() {
     { key: 'receipt', header: 'Receipt', render: (p) => <span className="whitespace-nowrap font-mono text-small">{p.receiptNo}</span> },
     { key: 'policy', header: 'Policy', render: (p) => <span>{p.policyId}{p.subject ? <span className="text-fg-subtle"> · {p.subject}</span> : null}</span>, hideOnMobile: true },
     { key: 'method', header: 'Method', render: (p) => p.methodLabel },
-    { key: 'amount', header: 'Amount', numeric: true, render: (p) => formatKES(p.amount) },
+    { key: 'amount', header: 'Amount', numeric: true, render: (p) => formatINR(p.amount) },
     { key: 'pdf', header: '', render: (p) => p.hasReceipt ? (
       <Button size="sm" variant="ghost" leftIcon={<Download size={14} />} aria-label={`Download receipt ${p.receiptNo}`}
         onClick={() => void downloadReceipt(p.id, p.receiptNo).catch(() => toast.error('Receipt not downloaded', 'Please try again.'))}>PDF</Button>
@@ -86,10 +86,10 @@ export default function CustomerPayments() {
                   </div>
                   <StatusPill status={n.status === 'overdue' ? 'overdue' : 'awaiting_payment'} label={n.status === 'overdue' ? 'Overdue' : 'Due'} />
                 </div>
-                <p className="tabular mt-4 text-h1 font-semibold text-fg">{formatKES(n.grossAmount)}</p>
+                <p className="tabular mt-4 text-h1 font-semibold text-fg">{formatINR(n.grossAmount)}</p>
                 <p className={cn('text-small', n.status === 'overdue' ? 'font-semibold text-danger' : 'text-fg-muted')}>
                   Due by {formatDate(n.paymentLink?.dueDate ?? n.dueDate)}</p>
-                <p className="mt-1 text-caption text-fg-subtle">Payable to ACMA Insurance · includes GST {formatKES(n.breakdown?.levies?.reduce((s, l) => s + l.amount, 0) ?? 0)} · link from {n.brokerName ?? broker}</p>
+                <p className="mt-1 text-caption text-fg-subtle">Payable to ACMA Insurance · includes GST {formatINR(n.breakdown?.levies?.reduce((s, l) => s + l.amount, 0) ?? 0)} · link from {n.brokerName ?? broker}</p>
                 {n.paymentLink?.message && <p className="mt-2 rounded-input bg-surface-2 px-3 py-2 text-small text-fg-muted">“{n.paymentLink.message}”</p>}
                 <div className="mt-4 flex-1" />
                 <Button size="lg" fullWidth leftIcon={<Wallet size={18} />} onClick={() => setPaying(n)}>Pay now</Button>

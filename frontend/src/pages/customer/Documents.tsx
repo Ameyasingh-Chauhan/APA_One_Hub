@@ -4,7 +4,7 @@ import { Download, FileText, FolderOpen, Receipt } from 'lucide-react';
 import { DocThumb } from '@/components/documents/DocThumb';
 import { DocViewer } from '@/components/policy/PolicyDocs';
 import { Button, Card, EmptyState, Skeleton } from '@/components/ui';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import type { MyDocuments } from '@/lib/meTypes';
 import type { PolicyDocLink } from '@/lib/policyTypes';
@@ -50,7 +50,7 @@ export default function CustomerDocuments() {
                     <Receipt size={18} className="shrink-0 text-fg-subtle" aria-hidden="true" />
                     <span className="min-w-0 flex-1"><span className="block text-small font-medium text-fg">{r.label} {r.receiptNo}</span>
                       <span className="block text-caption text-fg-subtle">{formatDate(r.at)} · {r.policyId}</span></span>
-                    <span className="tabular text-small text-fg">{formatKES(r.amount)}</span>
+                    <span className="tabular text-small text-fg">{formatINR(r.amount)}</span>
                     <Button size="sm" variant="ghost" leftIcon={<Download size={14} />} aria-label={`Download ${r.label} ${r.receiptNo}`}
                       onClick={() => void downloadPdf(r.url.replace(/^\/api/, ''), `${r.receiptNo}.pdf`).catch(() => toast.error('Not downloaded', 'Please try again.'))}>PDF</Button>
                   </li>

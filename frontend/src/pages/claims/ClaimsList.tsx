@@ -4,7 +4,7 @@ import { AlertTriangle, FilePlus2, Wrench } from 'lucide-react';
 import { ClaimSla } from '@/components/claims/ClaimBits';
 import { Badge, Button, Card, CopyRef, EmptyState, NewBadge, StatusPill, Tabs, Table, type Column } from '@/components/ui';
 import type { ClaimRow } from '@/lib/claimTypes';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { useApi } from '@/lib/useApi';
 import { PageHeader } from '../common/PageHeader';
@@ -39,8 +39,8 @@ export default function ClaimsList({ mode }: { mode: 'broker' | 'underwriter' })
     { key: 'insured', header: 'Insured', render: (c) => c.customerName, hideOnMobile: true },
     { key: 'date', header: 'Incident', render: (c) => <span className="whitespace-nowrap">{formatDate(c.incidentDate)}</span>, hideOnMobile: true },
     { key: 'type', header: 'Type', render: (c) => c.claimTypeLabel, hideOnMobile: true },
-    { key: 'loss', header: 'Estimated loss', numeric: true, render: (c) => formatKES(c.estimatedLoss) },
-    { key: 'net', header: 'Net payable', numeric: true, render: (c) => (c.netPayable === null || c.netPayable === undefined ? <span className="text-fg-subtle">—</span> : formatKES(c.netPayable)), hideOnMobile: true },
+    { key: 'loss', header: 'Estimated loss', numeric: true, render: (c) => formatINR(c.estimatedLoss) },
+    { key: 'net', header: 'Net payable', numeric: true, render: (c) => (c.netPayable === null || c.netPayable === undefined ? <span className="text-fg-subtle">—</span> : formatINR(c.netPayable)), hideOnMobile: true },
     { key: 'status', header: 'Status', render: (c) => <StatusPill status={c.status} /> },
     { key: 'sla', header: 'SLA', render: (c) => <ClaimSla sla={c.sla} />, hideOnMobile: true },
   ];

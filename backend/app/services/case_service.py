@@ -391,7 +391,7 @@ async def patch_case(user: Rec, case_id: str, body: Rec) -> Rec:
         assert_can_see(user, case)
         patch: Rec = {}
         if "vehicle" in body:
-            patch["vehicle"] = {**case.get("vehicle", {}), **{k: v for k, v in body["vehicle"].items() if k in VEHICLE_KEYS}}
+            patch["vehicle"] = {**(case.get("vehicle") or {}), **{k: v for k, v in body["vehicle"].items() if k in VEHICLE_KEYS}}
         if "requestedCover" in body:
             allowed = {k: v for k, v in body["requestedCover"].items() if k in COVER_KEYS}
             patch["requestedCover"] = {**case.get("requestedCover", {}), **allowed}

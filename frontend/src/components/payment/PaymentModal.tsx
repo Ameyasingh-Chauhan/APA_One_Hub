@@ -7,7 +7,7 @@ import { Building2, Check, Copy, CreditCard, Download, Landmark, Lock, Smartphon
 import { Button, Modal } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import { cn } from '@/lib/cn';
-import { formatDate, formatDateTime, formatKES } from '@/lib/format';
+import { formatDate, formatDateTime, formatINR } from '@/lib/format';
 import { EASE, prefersReducedMotion } from '@/lib/motion';
 import { payoutOf, type DebitNoteView, type InitiateResult, type Leg, type Method, type PaymentResult } from '@/lib/paymentTypes';
 import { downloadReceipt } from '@/lib/receipt';
@@ -142,14 +142,14 @@ function PaymentModalInner({ open, onClose, leg, notes, payeeLabel, manual = fal
     : stage === 'processing' ? 'Processing payment' : stage === 'success' ? (cs ? 'Payment issued' : 'Payment complete') : 'Payment not completed';
   const dismissible = stage !== 'processing' && !busy;
   const status = stage === 'processing' ? (live.steps.find((s) => s.status === 'running')?.label ?? 'Starting the payment')
-    : stage === 'success' ? `Payment successful, ${formatKES(result?.amount ?? amount)}` : stage === 'failure' ? `Payment failed. ${live.error?.message ?? ''}` : '';
+    : stage === 'success' ? `Payment successful, ${formatINR(result?.amount ?? amount)}` : stage === 'failure' ? `Payment failed. ${live.error?.message ?? ''}` : '';
 
   const footer = stage === 'details' ? (
     <>
       <Button variant="outline" onClick={onClose} disabled={busy}>Cancel</Button>
       <Button onClick={() => void pay()} loading={busy} disabled={!method || (method === 'manual' && !manualRef.trim()) || (method === 'upi' && !cs && !phone.includes('@')) || amount <= 0}
         leftIcon={<Lock size={16} />} data-autofocus>
-        {manual ? `Record ${formatKES(amount)}` : cs ? `Issue ${formatKES(amount)}` : `Pay ${formatKES(amount)}`}
+        {manual ? `Record ${formatINR(amount)}` : cs ? `Issue ${formatINR(amount)}` : `Pay ${formatINR(amount)}`}
       </Button>
     </>
   ) : stage === 'processing' ? (
@@ -241,13 +241,13 @@ function Details({ notes, insurer, manual, payeeLabel, amount }: { notes: DebitN
             {notes.map((x) => (
               <li key={x.id} className="flex items-center justify-between gap-3 px-3 py-2 text-small">
                 <span className="min-w-0 truncate"><span className="font-mono text-fg">{x.policyId}</span> <span className="text-fg-subtle">· {x.customerName ?? x.subject}</span></span>
-                <span className="tabular shrink-0 text-fg">{formatKES(payoutOf(x))}</span>
+                <span className="tabular shrink-0 text-fg">{formatINR(payoutOf(x))}</span>
               </li>
             ))}
           </ul>
           <div className="mt-3 border-t border-border pt-2">
-            <Row label="Premium received by APA" value={formatKES(notes.reduce((s, x) => s + x.grossAmount, 0))} />
-            <div className="mt-1 border-t border-border"><Row label="Payout to the broker" value={formatKES(amount)} strong /></div>
+            <Row label="Premium received by APA" value={formatINR(notes.reduce((s, x) => s + x.grossAmount, 0))} />
+            <div className="mt-1 border-t border-border"><Row label="Payout to the broker" value={formatINR(amount)} strong /></div>
           </div>
         </div>
       ) : (
@@ -269,21 +269,21 @@ function Details({ notes, insurer, manual, payeeLabel, amount }: { notes: DebitN
 
 function Breakdown({ note, amount }: { note: DebitNoteView; amount: number }) {
   const b = note.breakdown;
-  if (!b || b.basicPremium === undefined) return <div className="mt-3 border-t border-border pt-2"><Row label="Total" value={formatKES(amount)} strong /></div>;
+  if (!b || b.basicPremium === undefined) return <div className="mt-3 border-t border-border pt-2"><Row label="Total" value={formatINR(amount)} strong /></div>;
   const motor = b.idv !== undefined;
   const loadings = (b.loadings ?? []).reduce((s, l) => s + l.amount, 0);
   const addons = (b.extras ?? []).filter((e) => e.kind !== 'liability');
   const liability = (b.extras ?? []).filter((e) => e.kind === 'liability');
   return (
     <div className="mt-3 border-t border-border pt-2">
-      {(!motor || b.basicPremium > 0) && <Row label={motor ? 'Own damage premium' : 'Basic premium'} value={formatKES(b.basicPremium)} />}
-      {loadings !== 0 && <Row label={loadings < 0 ? 'Discounts' : `Loadings (${b.loadings?.length ?? 0})`} value={formatKES(loadings)} />}
-      {b.ncd && b.ncd.amount > 0 && <Row label={motor ? 'No Claim Bonus' : 'No-claim discount'} value={`− ${formatKES(b.ncd.amount)}`} />}
-      {addons.length > 0 && <Row label={`${motor ? 'Add-ons' : 'Riders'} (${addons.length})`} value={formatKES(addons.reduce((s, e) => s + e.amount, 0))} />}
-      {liability.map((e) => <Row key={e.key} label={e.label} value={formatKES(e.amount)} />)}
-      {b.subtotal !== undefined && <Row label="Net premium" value={formatKES(b.subtotal)} />}
-      {(b.levies ?? []).map((l) => <Row key={l.key} label={l.label} value={formatKES(l.amount)} />)}
-      <div className="mt-1 border-t border-border"><Row label="Total" value={formatKES(amount)} strong /></div>
+      {(!motor || b.basicPremium > 0) && <Row label={motor ? 'Own damage premium' : 'Basic premium'} value={formatINR(b.basicPremium)} />}
+      {loadings !== 0 && <Row label={loadings < 0 ? 'Discounts' : `Loadings (${b.loadings?.length ?? 0})`} value={formatINR(loadings)} />}
+      {b.ncd && b.ncd.amount > 0 && <Row label={motor ? 'No Claim Bonus' : 'No-claim discount'} value={`− ${formatINR(b.ncd.amount)}`} />}
+      {addons.length > 0 && <Row label={`${motor ? 'Add-ons' : 'Riders'} (${addons.length})`} value={formatINR(addons.reduce((s, e) => s + e.amount, 0))} />}
+      {liability.map((e) => <Row key={e.key} label={e.label} value={formatINR(e.amount)} />)}
+      {b.subtotal !== undefined && <Row label="Net premium" value={formatINR(b.subtotal)} />}
+      {(b.levies ?? []).map((l) => <Row key={l.key} label={l.label} value={formatINR(l.amount)} />)}
+      <div className="mt-1 border-t border-border"><Row label="Total" value={formatINR(amount)} strong /></div>
     </div>
   );
 }
@@ -299,10 +299,10 @@ function ClaimAdvice({ cs, payeeLabel }: { cs: ClaimSettlementTarget; payeeLabel
         <dt className="text-fg-subtle">Approved by</dt><dd className="text-fg">ACMA Insurance, paid through Savanna Brokers Ltd</dd>
       </dl>
       <div className="mt-3 border-t border-border pt-2">
-        <Row label="Assessed loss" value={formatKES(cs.assessed)} />
-        <Row label="Less depreciation and deductible" value={`− ${formatKES(cs.excess)}`} />
-        {cs.salvage > 0 && <Row label="Less salvage retained" value={`− ${formatKES(cs.salvage)}`} />}
-        <div className="mt-1 border-t border-border"><Row label="Net settlement" value={formatKES(cs.net)} strong /></div>
+        <Row label="Assessed loss" value={formatINR(cs.assessed)} />
+        <Row label="Less depreciation and deductible" value={`− ${formatINR(cs.excess)}`} />
+        {cs.salvage > 0 && <Row label="Less salvage retained" value={`− ${formatINR(cs.salvage)}`} />}
+        <div className="mt-1 border-t border-border"><Row label="Net settlement" value={formatINR(cs.net)} strong /></div>
       </div>
       <p className="mt-2 text-caption text-fg-subtle">The approved figure is fixed and cannot be changed here (MP-CLM-02).</p>
     </div>
@@ -472,7 +472,7 @@ function Success({ result, leg }: { result: PaymentResult & { claimId?: string |
       </div>
       <div ref={text} className="mt-5" style={{ opacity: 0 }}>
         <p className="text-[20px] font-semibold leading-7 text-fg">{leg === 'claim_settlement' ? 'Payment issued' : 'Payment successful'}</p>
-        <p className="tabular mt-1 text-[28px] font-semibold leading-9 text-fg">{formatKES(result.amount)}</p>
+        <p className="tabular mt-1 text-[28px] font-semibold leading-9 text-fg">{formatINR(result.amount)}</p>
       </div>
       <dl ref={receipt} style={{ opacity: 0 }}
         className="mt-5 grid w-full max-w-sm grid-cols-[auto,1fr] gap-x-6 gap-y-1.5 rounded-card border border-border bg-surface-2 p-4 text-left text-small">

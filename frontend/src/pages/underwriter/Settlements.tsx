@@ -4,7 +4,7 @@ import { PaymentModal } from '@/components/payment/PaymentModal';
 import { Badge, Button, Card, EmptyState, KpiCard, StatusPill, TabPanel, Tabs, Table, type Column } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import { cn } from '@/lib/cn';
-import { formatDate, formatDateTime, formatKES, formatKESCompact } from '@/lib/format';
+import { formatDate, formatDateTime, formatINR, formatINRCompact } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { payoutOf, type DebitNoteView, type PaymentView, type Reconciliation } from '@/lib/paymentTypes';
 import { downloadReceipt } from '@/lib/receipt';
@@ -35,10 +35,10 @@ export default function Settlements() {
     <div ref={ref}>
       <PageHeader title="Premiums and payouts" subtitle="Customers pay APA directly. Set each broker's payout from the premium received, then pay it." />
       <div data-enter className="mb-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <KpiCard label="Premium received" value={premiums.reduce((s, p) => s + p.amount, 0)} format={formatKESCompact} secondary={`${premiums.length} customer payment${premiums.length === 1 ? '' : 's'}, with GST`} />
-        <KpiCard label="Payouts to pay" value={toPay.reduce((s, n) => s + payoutOf(n), 0)} format={formatKESCompact} secondary={`${toPay.length} polic${toPay.length === 1 ? 'y' : 'ies'}`} emphasis={toPay.length > 0} />
-        <KpiCard label="Payouts paid" value={payouts.reduce((s, p) => s + p.amount, 0)} format={formatKESCompact} secondary={`${payouts.length} transfer${payouts.length === 1 ? '' : 's'}`} />
-        <KpiCard label="Customers yet to pay" value={awaiting.reduce((s, n) => s + n.grossAmount, 0)} format={formatKESCompact} secondary={`${awaiting.filter((n) => n.status === 'overdue').length} overdue`} />
+        <KpiCard label="Premium received" value={premiums.reduce((s, p) => s + p.amount, 0)} format={formatINRCompact} secondary={`${premiums.length} customer payment${premiums.length === 1 ? '' : 's'}, with GST`} />
+        <KpiCard label="Payouts to pay" value={toPay.reduce((s, n) => s + payoutOf(n), 0)} format={formatINRCompact} secondary={`${toPay.length} polic${toPay.length === 1 ? 'y' : 'ies'}`} emphasis={toPay.length > 0} />
+        <KpiCard label="Payouts paid" value={payouts.reduce((s, p) => s + p.amount, 0)} format={formatINRCompact} secondary={`${payouts.length} transfer${payouts.length === 1 ? '' : 's'}`} />
+        <KpiCard label="Customers yet to pay" value={awaiting.reduce((s, n) => s + n.grossAmount, 0)} format={formatINRCompact} secondary={`${awaiting.filter((n) => n.status === 'overdue').length} overdue`} />
       </div>
       <Tabs label="Sections" value={tab} onChange={setTab} className="mb-4"
         items={[{ id: 'payouts', label: 'Decide and pay payouts', count: toPay.length }, { id: 'received', label: 'Premiums received', count: premiums.length },
@@ -70,7 +70,7 @@ function Payouts({ notes, loading, onDone }: { notes: DebitNoteView[]; loading: 
     setSaving(n.id);
     try {
       await api.post(`/debit-notes/${encodeURIComponent(n.id)}/payout`, { amount: asNumber(n), note: null });
-      if (!quiet) toast.success('Payout set', `${n.policyId}: ${formatKES(asNumber(n))}. The broker is told.`);
+      if (!quiet) toast.success('Payout set', `${n.policyId}: ${formatINR(asNumber(n))}. The broker is told.`);
       return true;
     } catch (e) {
       toast.error('Payout not set', e instanceof ApiError ? e.message : 'Please try again.');
@@ -104,10 +104,10 @@ function Payouts({ notes, loading, onDone }: { notes: DebitNoteView[]; loading: 
   const cols: Column<DebitNoteView>[] = [
     { key: 'policy', header: 'Policy', render: (n) => <span>{n.policyId}<span className="block text-caption text-fg-subtle">{n.customerName} · {n.brokerName}</span></span> },
     { key: 'paid', header: 'Customer paid APA', numeric: true, render: (n) => (
-      <span className="whitespace-nowrap">{formatKES(n.grossAmount)}<span className="block text-caption text-fg-subtle">{formatDate(n.customerLeg?.paidAt)} · GST {formatKES(n.gst ?? 0)}</span></span>
+      <span className="whitespace-nowrap">{formatINR(n.grossAmount)}<span className="block text-caption text-fg-subtle">{formatDate(n.customerLeg?.paidAt)} · GST {formatINR(n.gst ?? 0)}</span></span>
     ) },
-    { key: 'base', header: 'Premium ex GST', numeric: true, render: (n) => formatKES(n.premiumExGst ?? n.grossAmount), hideOnMobile: true },
-    { key: 'sugg', header: 'Suggested', numeric: true, render: (n) => <span className="text-fg-muted">{formatKES(n.brokerPayout?.suggested ?? n.commission)}</span>, hideOnMobile: true },
+    { key: 'base', header: 'Premium ex GST', numeric: true, render: (n) => formatINR(n.premiumExGst ?? n.grossAmount), hideOnMobile: true },
+    { key: 'sugg', header: 'Suggested', numeric: true, render: (n) => <span className="text-fg-muted">{formatINR(n.brokerPayout?.suggested ?? n.commission)}</span>, hideOnMobile: true },
     { key: 'payout', header: 'Payout to broker', render: (n) => (
       <div className="flex items-center justify-end gap-2">
         <label className="sr-only" htmlFor={`po-${n.id}`}>Payout for {n.policyId}</label>
@@ -128,11 +128,11 @@ function Payouts({ notes, loading, onDone }: { notes: DebitNoteView[]; loading: 
       <Card title="Pay the broker" className="h-fit xl:sticky xl:top-[88px]">
         <p className="text-small text-fg-muted">{chosen.length} polic{chosen.length === 1 ? 'y' : 'ies'} selected</p>
         <dl className="mt-3 space-y-1.5 text-small">
-          <div className="flex justify-between gap-3"><dt className="text-fg-muted">Premium received</dt><dd className="tabular text-fg">{formatKES(chosen.reduce((s, n) => s + n.grossAmount, 0))}</dd></div>
-          <div className="flex justify-between gap-3 border-t border-border pt-2 text-body font-semibold"><dt>Payout</dt><dd className="tabular">{formatKES(total)}</dd></div>
+          <div className="flex justify-between gap-3"><dt className="text-fg-muted">Premium received</dt><dd className="tabular text-fg">{formatINR(chosen.reduce((s, n) => s + n.grossAmount, 0))}</dd></div>
+          <div className="flex justify-between gap-3 border-t border-border pt-2 text-body font-semibold"><dt>Payout</dt><dd className="tabular">{formatINR(total)}</dd></div>
         </dl>
         <Button className="mt-5" fullWidth size="lg" disabled={chosen.length === 0 || total <= 0} loading={preparing} leftIcon={<Wallet size={18} />} onClick={() => void startPay()}>
-          {chosen.length ? `Pay ${formatKES(total)}` : 'Select policies'}
+          {chosen.length ? `Pay ${formatINR(total)}` : 'Select policies'}
         </Button>
         <p className="mt-2 text-caption text-fg-subtle">Paying sets each selected payout at the amount shown, then transfers it by NEFT/RTGS to the broker's registered account.</p>
       </Card>
@@ -152,9 +152,9 @@ function PremiumsReceived({ rows, notes, loading }: { rows: PaymentView[]; notes
     { key: 'payout', header: 'Broker payout', render: (p) => {
       const n = byId.get(p.debitNoteIds[0] ?? '');
       const s = n?.brokerPayout?.status ?? 'pending';
-      return <Badge tone={s === 'paid' ? 'ok' : s === 'decided' ? 'info' : 'warn'} dot>{s === 'paid' ? `Paid ${formatKES(payoutOf(n!))}` : s === 'decided' ? `Set ${formatKES(payoutOf(n!))}` : 'To decide'}</Badge>;
+      return <Badge tone={s === 'paid' ? 'ok' : s === 'decided' ? 'info' : 'warn'} dot>{s === 'paid' ? `Paid ${formatINR(payoutOf(n!))}` : s === 'decided' ? `Set ${formatINR(payoutOf(n!))}` : 'To decide'}</Badge>;
     } },
-    { key: 'amount', header: 'Received', numeric: true, render: (p) => <strong>{formatKES(p.amount)}</strong> },
+    { key: 'amount', header: 'Received', numeric: true, render: (p) => <strong>{formatINR(p.amount)}</strong> },
     { key: 'pdf', header: '', render: (p) => p.hasReceipt ? <Button size="sm" variant="ghost" leftIcon={<Download size={14} />} aria-label={`Download receipt ${p.receiptNo}`}
       onClick={() => void downloadReceipt(p.id, p.receiptNo).catch(() => toast.error('Receipt not downloaded', 'Please try again.'))}>PDF</Button> : null },
   ];
@@ -172,7 +172,7 @@ function Awaiting({ notes, loading }: { notes: DebitNoteView[]; loading: boolean
     { key: 'policy', header: 'Policy', render: (n) => <span>{n.policyId}<span className="block text-caption text-fg-subtle">{n.customerName} · {n.brokerName}</span></span> },
     { key: 'link', header: 'Payment link', render: (n) => n.paymentLink ? <Badge tone="info" dot>Forwarded {formatDate(n.paymentLink.sentAt)}</Badge> : <Badge tone="neutral">With the broker</Badge>, hideOnMobile: true },
     { key: 'due', header: 'Due', render: (n) => <span className={cn(n.status === 'overdue' && 'font-semibold text-danger')}>{formatDate(n.dueDate)}</span> },
-    { key: 'amount', header: 'Premium (with GST)', numeric: true, render: (n) => formatKES(n.grossAmount) },
+    { key: 'amount', header: 'Premium (with GST)', numeric: true, render: (n) => formatINR(n.grossAmount) },
   ];
   return (
     <Card padded={false}>
@@ -189,7 +189,7 @@ function PayoutsPaid({ rows, loading }: { rows: PaymentView[]; loading: boolean 
     { key: 'to', header: 'Paid to', render: (p) => p.payeeLabel },
     { key: 'policies', header: 'Policies', render: (p) => <span className="text-small">{(p.payouts ?? []).map((x) => x.policyId).join(', ') || p.debitNoteIds.join(', ')}</span>, hideOnMobile: true },
     { key: 'when', header: 'Paid', render: (p) => <span>{p.methodLabel}<span className="block text-caption text-fg-subtle">{formatDateTime(p.confirmedAt)}</span></span>, hideOnMobile: true },
-    { key: 'amount', header: 'Amount', numeric: true, render: (p) => <strong>{formatKES(p.amount)}</strong> },
+    { key: 'amount', header: 'Amount', numeric: true, render: (p) => <strong>{formatINR(p.amount)}</strong> },
     { key: 'pdf', header: '', render: (p) => <Button size="sm" variant="ghost" leftIcon={<Download size={14} />} aria-label={`Download advice ${p.receiptNo}`}
       onClick={() => void downloadReceipt(p.id, p.receiptNo).catch(() => toast.error('Advice not downloaded', 'Please try again.'))}>PDF</Button> },
   ];

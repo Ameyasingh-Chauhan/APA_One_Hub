@@ -59,6 +59,11 @@ async def overview(case_id: str, user: Rec = Depends(uw_only)) -> Rec:
     return ok(await underwriting_service.overview(user, case_id))
 
 
+@router.post("/cases/{case_id}/quotes/generate")
+async def generate_quotes(case_id: str, user: Rec = Depends(uw_only)) -> Rec:
+    return ok(await underwriting_service.generate_quotes(user, case_id))
+
+
 @router.post("/cases/{case_id}/risk-summary")
 async def risk_summary(case_id: str, user: Rec = Depends(uw_only)) -> Rec:
     """Write (or rewrite) the AI briefing for this case. It informs the decision and never makes it."""

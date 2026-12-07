@@ -42,8 +42,8 @@ export function InsurerAnalytics({ compact = false }: { compact?: boolean }) {
             </ChartCard>
             <ChartCard title="Premium written by product" subtitle="Gross premium on policies issued, per week" asOf={d.asOf} loading={res.loading}
               table={<Table caption="Premium by product" rowKey={(r) => r.week} rows={d.premium} columns={[{ key: 'w', header: 'Week of', render: (r) => weekLabel(r.week) },
-                { key: 'm', header: 'Motor', numeric: true, render: (r) => fmt(r.MOTOR_PRIVATE, 'kes') }, { key: 'l', header: 'Life', numeric: true, render: (r) => fmt(r.LIFE, 'kes') }]} />}>
-              <StackedWeekly data={d.premium} format="kes" series={[{ key: 'MOTOR_PRIVATE', label: 'Motor', color: 1 }, { key: 'LIFE', label: 'Life', color: 3 }]} />
+                { key: 'm', header: 'Motor', numeric: true, render: (r) => fmt(r.MOTOR_PRIVATE, 'inr') }, { key: 'l', header: 'Life', numeric: true, render: (r) => fmt(r.LIFE, 'inr') }]} />}>
+              <StackedWeekly data={d.premium} format="inr" series={[{ key: 'MOTOR_PRIVATE', label: 'Motor', color: 1 }, { key: 'LIFE', label: 'Life', color: 3 }]} />
             </ChartCard>
           </div>
 
@@ -73,9 +73,9 @@ export function InsurerAnalytics({ compact = false }: { compact?: boolean }) {
             </ChartCard>
             <ChartCard title="Broker payouts due" subtitle="Premium received by APA, payout not yet paid" asOf={d.asOf} loading={res.loading}
               table={<Table caption="By broker" rowKey={(r) => r.broker} rows={d.brokers} columns={[{ key: 'b', header: 'Broker', render: (r) => r.broker },
-                { key: 'd', header: 'Due now', numeric: true, render: (r) => fmt(r.due, 'kes') }, { key: 'p', header: 'Paid', numeric: true, render: (r) => fmt(r.paid, 'kes') },
-                { key: 'a', header: 'Awaiting the customer', numeric: true, render: (r) => fmt(r.awaiting, 'kes') }]} />}>
-              {d.brokers.length ? <HBars format="kes" color={2} secondary="Paid" items={d.brokers.map((b) => ({ key: b.broker, label: b.broker, value: b.due, extra: fmt(b.paid, 'kes') }))} />
+                { key: 'd', header: 'Due now', numeric: true, render: (r) => fmt(r.due, 'inr') }, { key: 'p', header: 'Paid', numeric: true, render: (r) => fmt(r.paid, 'inr') },
+                { key: 'a', header: 'Awaiting the customer', numeric: true, render: (r) => fmt(r.awaiting, 'inr') }]} />}>
+              {d.brokers.length ? <HBars format="inr" color={2} secondary="Paid" items={d.brokers.map((b) => ({ key: b.broker, label: b.broker, value: b.due, extra: fmt(b.paid, 'inr') }))} />
                 : <EmptyState title="No debit notes yet" className="py-6" />}
             </ChartCard>
           </div>
@@ -93,8 +93,8 @@ export function InsurerAnalytics({ compact = false }: { compact?: boolean }) {
                 <Table caption="Claims" rowKey={(r) => r.id} rows={claimRows} mobileTitle={(r) => r.id} onRowClick={(r) => navigate(`/underwriter/claims/${r.id}`)}
                   empty={<EmptyState title="Nothing matches" className="py-8" />} columns={[
                     { key: 'id', header: 'Claim', render: (r) => <span className="whitespace-nowrap font-mono text-small">{r.id}</span> },
-                    { key: 'c', header: 'Insured', render: (r) => r.customerName }, { key: 'e', header: 'Estimate', numeric: true, render: (r) => fmt(r.estimatedLoss, 'kes'), hideOnMobile: true },
-                    { key: 'n', header: 'Net payable', numeric: true, render: (r) => fmt(r.netPayable, 'kes') }, { key: 's', header: 'Status', render: (r) => <StatusPill status={r.status} label={r.statusLabel} /> },
+                    { key: 'c', header: 'Insured', render: (r) => r.customerName }, { key: 'e', header: 'Estimate', numeric: true, render: (r) => fmt(r.estimatedLoss, 'inr'), hideOnMobile: true },
+                    { key: 'n', header: 'Net payable', numeric: true, render: (r) => fmt(r.netPayable, 'inr') }, { key: 's', header: 'Status', render: (r) => <StatusPill status={r.status} label={r.statusLabel} /> },
                     { key: 'i', header: 'Incident', render: (r) => formatDate(r.incidentDate), hideOnMobile: true }]} />
               </Card>
             </div>

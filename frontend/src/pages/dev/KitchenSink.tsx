@@ -7,7 +7,7 @@ import {
   KpiCard, Modal, ProgressBar, Skeleton, Spinner, StatusPill, Stepper, Switch, Table, Tabs, Timeline, Tooltip,
   type Column, type FileRow,
 } from '@/components/ui';
-import { formatKES, formatKESCompact } from '@/lib/format';
+import { formatINR, formatINRCompact } from '@/lib/format';
 import { drawPath, shake } from '@/lib/motion';
 import { toast } from '@/store/toast';
 
@@ -25,7 +25,7 @@ const COLUMNS: Column<Row>[] = [
   { key: 'reg', header: 'Reg. no.', render: (r) => r.reg },
   { key: 'type', header: 'Type', render: (r) => r.type, hideOnMobile: true },
   { key: 'status', header: 'Status', render: (r) => <StatusPill status={r.status} /> },
-  { key: 'premium', header: 'Premium', render: (r) => (r.premium ? formatKES(r.premium) : '—'), numeric: true },
+  { key: 'premium', header: 'Premium', render: (r) => (r.premium ? formatINR(r.premium) : '—'), numeric: true },
 ];
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
@@ -120,7 +120,7 @@ export default function KitchenSink() {
             <KpiCard label="Open submissions" value={18} delta={0.12} spark={[8, 10, 9, 12, 11, 14, 13, 15, 14, 17, 16, 18]} secondary="vs last week" />
             <KpiCard label="Awaiting your input" value={5} emphasis secondary="missing items / low-confidence fields" />
             <KpiCard label="Issued this week" value={9} delta={-0.08} spark={[4, 6, 5, 7, 9, 8, 10, 9, 7, 8, 10, 9]} secondary="avg 5h 20m to issue" />
-            <KpiCard label="Premium due" value={kpi} format={formatKESCompact} secondary={<>7 debit notes · <span className="text-danger">2 overdue</span></>} />
+            <KpiCard label="Premium due" value={kpi} format={formatINRCompact} secondary={<>7 debit notes · <span className="text-danger">2 overdue</span></>} />
           </div>
           <Button variant="outline" size="sm" onClick={() => setKpi((v) => v + 125000)}>Change premium due (counts from previous)</Button>
         </Section>

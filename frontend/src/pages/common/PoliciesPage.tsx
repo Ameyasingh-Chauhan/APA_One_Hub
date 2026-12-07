@@ -6,7 +6,7 @@ import { DocList, DocViewer } from '@/components/policy/PolicyDocs';
 import { PolicyStatusBadge } from '@/components/policy/PolicyCard';
 import { Button, Card, EmptyState, NewBadge, Field, Skeleton } from '@/components/ui';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import type { PolicyDocLink, PolicyRow, PolicyView } from '@/lib/policyTypes';
 import { useApi } from '@/lib/useApi';
@@ -22,7 +22,7 @@ function Row({ p, on, onPick, mode }: { p: PolicyRow; on: boolean; onPick: () =>
         <span className="flex items-center justify-between gap-2"><span className="flex items-center gap-1.5"><span className="font-mono text-caption text-fg-muted">{p.id}</span><NewBadge at={p.issuedAt} /></span><PolicyStatusBadge status={p.status} /></span>
         <span className="mt-1 block truncate font-medium text-fg">{mode === 'customer' ? p.subject : p.customerName}</span>
         <span className="mt-0.5 flex flex-wrap items-center gap-1.5 text-caption text-fg-subtle"><ProductBadge product={p.product} />{mode !== 'customer' && p.subject}
-          <span className="tabular">{formatKES(p.grossPremium)}</span> · to {formatDate(p.periodTo)}</span>
+          <span className="tabular">{formatINR(p.grossPremium)}</span> · to {formatDate(p.periodTo)}</span>
       </button>
     </li>
   );
@@ -39,14 +39,14 @@ function Detail({ id, mode }: { id: string; mode: 'broker' | 'underwriter' | 'cu
   return (
     <Card title={p.id} subtitle={p.subject ?? ''} actions={<PolicyStatusBadge status={p.status} />}>
       <dl className="grid gap-x-6 gap-y-3 sm:grid-cols-3">
-        <div><dt className="text-caption text-fg-subtle">Premium (with GST)</dt><dd className="tabular text-h3 font-semibold">{formatKES(p.grossPremium)}</dd></div>
-        <div><dt className="text-caption text-fg-subtle">{p.product === 'LIFE' ? 'Sum assured' : 'IDV'}</dt><dd className="tabular text-h3 font-semibold">{p.sumInsured ? formatKES(p.sumInsured) : 'Third-party only'}</dd></div>
+        <div><dt className="text-caption text-fg-subtle">Premium (with GST)</dt><dd className="tabular text-h3 font-semibold">{formatINR(p.grossPremium)}</dd></div>
+        <div><dt className="text-caption text-fg-subtle">{p.product === 'LIFE' ? 'Sum assured' : 'IDV'}</dt><dd className="tabular text-h3 font-semibold">{p.sumInsured ? formatINR(p.sumInsured) : 'Third-party only'}</dd></div>
         <div><dt className="text-caption text-fg-subtle">Period</dt><dd className="text-small font-medium">{formatDate(p.periodFrom)} to {formatDate(p.periodTo)}</dd></div>
         <div><dt className="text-caption text-fg-subtle">Cover</dt><dd className="text-small font-medium">{p.optionName ?? String(p.coverType ?? '').replace(/_/g, ' ')}</dd></div>
         {p.product === 'LIFE'
           ? <div><dt className="text-caption text-fg-subtle">Plan</dt><dd className="text-small font-medium">{String(l.planType ?? '').replace(/_/g, ' ')}</dd></div>
           : <div><dt className="text-caption text-fg-subtle">Vehicle</dt><dd className="text-small font-medium">{[v.make, v.model].filter(Boolean).join(' ') || '—'} {v.registrationNo ? `· ${String(v.registrationNo)}` : ''}</dd></div>}
-        {mode !== 'customer' && p.commission !== undefined && <div><dt className="text-caption text-fg-subtle">Broker payout / APA's share</dt><dd className="tabular text-small font-medium">{formatKES(p.debitNote?.brokerPayout?.amount ?? p.commission)} / {formatKES(p.debitNote?.netAmount ?? p.netToInsurer ?? 0)}
+        {mode !== 'customer' && p.commission !== undefined && <div><dt className="text-caption text-fg-subtle">Broker payout / APA's share</dt><dd className="tabular text-small font-medium">{formatINR(p.debitNote?.brokerPayout?.amount ?? p.commission)} / {formatINR(p.debitNote?.netAmount ?? p.netToInsurer ?? 0)}
           <span className="block text-caption font-normal text-fg-subtle">{p.debitNote?.brokerPayout?.status === 'paid' ? 'Payout paid by APA' : p.debitNote?.brokerPayout?.status === 'decided' ? 'Payout set by APA' : 'Suggested; APA decides once the premium is received'}</span></dd></div>}
       </dl>
       {p.debitNote && (
@@ -58,7 +58,7 @@ function Detail({ id, mode }: { id: string; mode: 'broker' | 'underwriter' | 'cu
       <DocList docs={p.documents} onOpen={setDoc} />
       {mode === 'customer' && p.status === 'pending_payment' && (
         <div className="mt-3 flex flex-wrap items-center gap-3">
-          {p.debitNote?.paymentLink && <Link to={`/customer/pay/${encodeURIComponent(p.debitNote.id)}`}><Button leftIcon={<Wallet size={16} />}>Pay {formatKES(p.grossPremium)}</Button></Link>}
+          {p.debitNote?.paymentLink && <Link to={`/customer/pay/${encodeURIComponent(p.debitNote.id)}`}><Button leftIcon={<Wallet size={16} />}>Pay {formatINR(p.grossPremium)}</Button></Link>}
           <p className="text-caption text-fg-subtle">Your policy documents appear here as soon as your premium is paid.</p>
         </div>
       )}

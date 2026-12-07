@@ -2,8 +2,8 @@
   {
     "id": "QT-26-02194",
     "caseId": "SUB-2026-004103",
-    "generatedAt": "2026-09-18T16:53:46Z",
-    "validUntil": "2026-10-02",
+    "generatedAt": "2026-09-28T16:26:41Z",
+    "validUntil": "2026-10-12",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -320,7 +320,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-09-19T06:25:45Z",
+      "at": "2026-09-29T05:58:40Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -335,17 +335,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-09-18T16:53:46Z",
+    "sentAt": "2026-09-28T16:26:41Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-09-18T16:53:46Z",
-    "updatedAt": "2026-09-18T16:53:46Z"
+    "createdAt": "2026-09-28T16:26:41Z",
+    "updatedAt": "2026-09-28T16:26:41Z"
   },
   {
     "id": "QT-26-02195",
     "caseId": "SUB-2026-004104",
-    "generatedAt": "2026-09-25T16:05:00Z",
-    "validUntil": "2026-10-09",
+    "generatedAt": "2026-10-05T15:37:55Z",
+    "validUntil": "2026-10-19",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -670,7 +670,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-09-26T00:15:55Z",
+      "at": "2026-10-05T23:48:50Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -685,17 +685,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-09-25T16:05:00Z",
+    "sentAt": "2026-10-05T15:37:55Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-09-25T16:05:00Z",
-    "updatedAt": "2026-09-25T16:05:00Z"
+    "createdAt": "2026-10-05T15:37:55Z",
+    "updatedAt": "2026-10-05T15:37:55Z"
   },
   {
     "id": "QT-26-02196",
     "caseId": "SUB-2026-004105",
-    "generatedAt": "2026-10-01T20:42:59Z",
-    "validUntil": "2026-10-15",
+    "generatedAt": "2026-10-11T20:15:54Z",
+    "validUntil": "2026-10-25",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -1028,7 +1028,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-10-02T04:31:18Z",
+      "at": "2026-10-12T04:04:13Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -1043,17 +1043,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-10-01T20:42:59Z",
+    "sentAt": "2026-10-11T20:15:54Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-10-01T20:42:59Z",
-    "updatedAt": "2026-10-01T20:42:59Z"
+    "createdAt": "2026-10-11T20:15:54Z",
+    "updatedAt": "2026-10-11T20:15:54Z"
   },
   {
     "id": "QT-26-02197",
     "caseId": "SUB-2026-004106",
-    "generatedAt": "2026-10-07T23:37:28Z",
-    "validUntil": "2026-10-21",
+    "generatedAt": "2026-10-17T23:10:23Z",
+    "validUntil": "2026-10-31",
     "options": [
       {
         "id": "OPT-SAOD-A",
@@ -1235,7 +1235,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-SAOD-A",
-      "at": "2026-10-08T06:17:49Z",
+      "at": "2026-10-18T05:50:44Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -1250,17 +1250,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-10-07T23:37:28Z",
+    "sentAt": "2026-10-17T23:10:23Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-10-07T23:37:28Z",
-    "updatedAt": "2026-10-07T23:37:28Z"
+    "createdAt": "2026-10-17T23:10:23Z",
+    "updatedAt": "2026-10-17T23:10:23Z"
   },
   {
     "id": "QT-26-02198",
     "caseId": "SUB-2026-004107",
-    "generatedAt": "2026-10-12T18:01:57Z",
-    "validUntil": "2026-10-26",
+    "generatedAt": "2026-10-22T17:34:52Z",
+    "validUntil": "2026-11-05",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -1471,7 +1471,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-10-13T02:27:26Z",
+      "at": "2026-10-23T02:00:21Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -1486,17 +1486,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-10-12T18:01:57Z",
+    "sentAt": "2026-10-22T17:34:52Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-10-12T18:01:57Z",
-    "updatedAt": "2026-10-12T18:01:57Z"
+    "createdAt": "2026-10-22T17:34:52Z",
+    "updatedAt": "2026-10-22T17:34:52Z"
   },
   {
     "id": "QT-26-02199",
     "caseId": "SUB-2026-004108",
-    "generatedAt": "2026-10-18T20:17:43Z",
-    "validUntil": "2026-11-01",
+    "generatedAt": "2026-10-28T19:50:38Z",
+    "validUntil": "2026-11-11",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -1821,7 +1821,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-10-19T03:02:38Z",
+      "at": "2026-10-29T02:35:33Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -1836,17 +1836,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-10-18T20:17:43Z",
+    "sentAt": "2026-10-28T19:50:38Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-10-18T20:17:43Z",
-    "updatedAt": "2026-10-18T20:17:43Z"
+    "createdAt": "2026-10-28T19:50:38Z",
+    "updatedAt": "2026-10-28T19:50:38Z"
   },
   {
     "id": "QT-26-02200",
     "caseId": "SUB-2026-004109",
-    "generatedAt": "2026-10-25T02:54:02Z",
-    "validUntil": "2026-11-08",
+    "generatedAt": "2026-11-04T02:26:57Z",
+    "validUntil": "2026-11-18",
     "options": [
       {
         "id": "OPT-TPO-A",
@@ -2016,7 +2016,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-TPO-A",
-      "at": "2026-10-25T14:49:01Z",
+      "at": "2026-11-04T14:21:56Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -2031,17 +2031,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-10-25T02:54:02Z",
+    "sentAt": "2026-11-04T02:26:57Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-10-25T02:54:02Z",
-    "updatedAt": "2026-10-25T02:54:02Z"
+    "createdAt": "2026-11-04T02:26:57Z",
+    "updatedAt": "2026-11-04T02:26:57Z"
   },
   {
     "id": "QT-26-02201",
     "caseId": "SUB-2026-004110",
-    "generatedAt": "2026-11-12T15:25:54Z",
-    "validUntil": "2026-11-26",
+    "generatedAt": "2026-11-22T14:58:49Z",
+    "validUntil": "2026-12-06",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -2358,7 +2358,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-11-12T23:18:09Z",
+      "at": "2026-11-22T22:51:04Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -2373,17 +2373,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-12T15:25:54Z",
+    "sentAt": "2026-11-22T14:58:49Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-12T15:25:54Z",
-    "updatedAt": "2026-11-12T15:25:54Z"
+    "createdAt": "2026-11-22T14:58:49Z",
+    "updatedAt": "2026-11-22T14:58:49Z"
   },
   {
     "id": "QT-26-02202",
     "caseId": "SUB-2026-004111",
-    "generatedAt": "2026-11-15T18:21:34Z",
-    "validUntil": "2026-11-29",
+    "generatedAt": "2026-11-25T17:54:29Z",
+    "validUntil": "2026-12-09",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -2708,7 +2708,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-11-16T02:14:49Z",
+      "at": "2026-11-26T01:47:44Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -2723,17 +2723,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-15T18:21:34Z",
+    "sentAt": "2026-11-25T17:54:29Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-15T18:21:34Z",
-    "updatedAt": "2026-11-15T18:21:34Z"
+    "createdAt": "2026-11-25T17:54:29Z",
+    "updatedAt": "2026-11-25T17:54:29Z"
   },
   {
     "id": "QT-26-02203",
     "caseId": "SUB-2026-004112",
-    "generatedAt": "2026-11-18T01:39:17Z",
-    "validUntil": "2026-12-02",
+    "generatedAt": "2026-11-28T01:12:12Z",
+    "validUntil": "2026-12-12",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -3034,7 +3034,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-11-18T13:51:32Z",
+      "at": "2026-11-28T13:24:27Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -3049,17 +3049,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-18T01:39:17Z",
+    "sentAt": "2026-11-28T01:12:12Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-18T01:39:17Z",
-    "updatedAt": "2026-11-18T01:39:17Z"
+    "createdAt": "2026-11-28T01:12:12Z",
+    "updatedAt": "2026-11-28T01:12:12Z"
   },
   {
     "id": "QT-26-02204",
     "caseId": "SUB-2026-004113",
-    "generatedAt": "2026-11-21T04:22:58Z",
-    "validUntil": "2026-12-05",
+    "generatedAt": "2026-12-01T03:55:53Z",
+    "validUntil": "2026-12-15",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -3392,7 +3392,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-11-21T15:15:54Z",
+      "at": "2026-12-01T14:48:49Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -3407,17 +3407,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-21T04:22:58Z",
+    "sentAt": "2026-12-01T03:55:53Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-21T04:22:58Z",
-    "updatedAt": "2026-11-21T04:22:58Z"
+    "createdAt": "2026-12-01T03:55:53Z",
+    "updatedAt": "2026-12-01T03:55:53Z"
   },
   {
     "id": "QT-26-02205",
     "caseId": "SUB-2026-004114",
-    "generatedAt": "2026-11-22T23:28:36Z",
-    "validUntil": "2026-12-06",
+    "generatedAt": "2026-12-02T23:01:31Z",
+    "validUntil": "2026-12-16",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -3742,7 +3742,7 @@
     "status": "customer_approved",
     "customerDecision": {
       "optionId": "OPT-COMP-A",
-      "at": "2026-11-23T11:15:37Z",
+      "at": "2026-12-03T10:48:32Z",
       "comment": null
     },
     "product": "MOTOR_PRIVATE",
@@ -3757,17 +3757,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-22T23:28:36Z",
+    "sentAt": "2026-12-02T23:01:31Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-22T23:28:36Z",
-    "updatedAt": "2026-11-22T23:28:36Z"
+    "createdAt": "2026-12-02T23:01:31Z",
+    "updatedAt": "2026-12-02T23:01:31Z"
   },
   {
     "id": "QT-26-02206",
     "caseId": "SUB-2026-004121",
-    "generatedAt": "2026-11-23T17:30:41Z",
-    "validUntil": "2026-12-07",
+    "generatedAt": "2026-12-03T17:03:36Z",
+    "validUntil": "2026-12-17",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -3998,14 +3998,14 @@
     "sentAt": null,
     "sentBy": null,
     "seeded": true,
-    "createdAt": "2026-11-23T17:30:41Z",
-    "updatedAt": "2026-11-23T17:30:41Z"
+    "createdAt": "2026-12-03T17:03:36Z",
+    "updatedAt": "2026-12-03T17:03:36Z"
   },
   {
     "id": "QT-26-02207",
     "caseId": "SUB-2026-004122",
-    "generatedAt": "2026-11-25T14:39:41Z",
-    "validUntil": "2026-12-09",
+    "generatedAt": "2026-12-05T14:12:36Z",
+    "validUntil": "2026-12-19",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -4321,17 +4321,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-25T14:39:41Z",
+    "sentAt": "2026-12-05T14:12:36Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-25T14:39:41Z",
-    "updatedAt": "2026-11-25T14:39:41Z"
+    "createdAt": "2026-12-05T14:12:36Z",
+    "updatedAt": "2026-12-05T14:12:36Z"
   },
   {
     "id": "QT-26-02208",
     "caseId": "SUB-2026-004123",
-    "generatedAt": "2026-11-23T12:23:41Z",
-    "validUntil": "2026-12-07",
+    "generatedAt": "2026-12-03T11:56:36Z",
+    "validUntil": "2026-12-17",
     "options": [
       {
         "id": "OPT-COMP-A",
@@ -4671,17 +4671,17 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-23T12:23:41Z",
+    "sentAt": "2026-12-03T11:56:36Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-23T12:23:41Z",
-    "updatedAt": "2026-11-23T12:23:41Z"
+    "createdAt": "2026-12-03T11:56:36Z",
+    "updatedAt": "2026-12-03T11:56:36Z"
   },
   {
     "id": "QT-26-02209",
     "caseId": "SUB-2026-004126",
-    "generatedAt": "2026-11-07T20:15:41Z",
-    "validUntil": "2026-11-21",
+    "generatedAt": "2026-11-17T19:48:36Z",
+    "validUntil": "2026-12-01",
     "options": [
       {
         "id": "OPT-SAOD-A",
@@ -4878,10 +4878,1209 @@
     "explanation": null,
     "rationale": {},
     "coveringNote": null,
-    "sentAt": "2026-11-07T20:15:41Z",
+    "sentAt": "2026-11-17T19:48:36Z",
     "sentBy": "USR-001",
     "seeded": true,
-    "createdAt": "2026-11-07T20:15:41Z",
-    "updatedAt": "2026-11-07T20:15:41Z"
+    "createdAt": "2026-11-17T19:48:36Z",
+    "updatedAt": "2026-11-17T19:48:36Z"
+  },
+  {
+    "id": "QT-26-02210",
+    "caseId": "SUB-2026-004131",
+    "product": "LIFE",
+    "generatedAt": "2026-12-04T09:05:00Z",
+    "generatedBy": "USR-003",
+    "validUntil": "2026-12-18",
+    "options": [
+      {
+        "id": "OPT-LF-A",
+        "name": "Term life: Standard",
+        "coverType": "term",
+        "sumInsured": 5000000,
+        "recommended": true,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 15000,
+          "basicBasis": {
+            "rate": 0.003,
+            "ageBand": "40 to 49",
+            "age": 40,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": false
+          },
+          "loadings": [
+            {
+              "key": "mode",
+              "label": "Paid monthly (5% loading)",
+              "rate": 0.05,
+              "ruleId": "LF-MODE-01",
+              "amount": 750
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 15750,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 2835,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 18585,
+          "commission": 3938,
+          "commissionRate": 0.25,
+          "netToInsurer": 14647,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "monthly",
+            "periodsPerYear": 12,
+            "amount": 1549
+          }
+        },
+        "limits": {
+          "deathBenefit": 5000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      },
+      {
+        "id": "OPT-LF-B",
+        "name": "Term life: Plus",
+        "coverType": "term",
+        "sumInsured": 5000000,
+        "recommended": false,
+        "extrasKeys": [
+          "accidental_death",
+          "critical_illness"
+        ],
+        "breakdown": {
+          "basicPremium": 15000,
+          "basicBasis": {
+            "rate": 0.003,
+            "ageBand": "40 to 49",
+            "age": 40,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": false
+          },
+          "loadings": [
+            {
+              "key": "mode",
+              "label": "Paid monthly (5% loading)",
+              "rate": 0.05,
+              "ruleId": "LF-MODE-01",
+              "amount": 750
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [
+            {
+              "key": "accidental_death",
+              "label": "Accidental death rider",
+              "amount": 3000,
+              "ruleId": "LF-EXT-01"
+            },
+            {
+              "key": "critical_illness",
+              "label": "Critical illness rider",
+              "amount": 7500,
+              "ruleId": "LF-EXT-02"
+            }
+          ],
+          "subtotal": 26250,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 4725,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 30975,
+          "commission": 6563,
+          "commissionRate": 0.25,
+          "netToInsurer": 24412,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "monthly",
+            "periodsPerYear": 12,
+            "amount": 2581
+          }
+        },
+        "limits": {
+          "deathBenefit": 5000000,
+          "accidentalDeath": 10000000,
+          "criticalIllness": 2500000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)",
+          "criticalIllnessWaiting": "90 days"
+        }
+      },
+      {
+        "id": "OPT-LF-C",
+        "name": "Term life: Essential",
+        "coverType": "term",
+        "sumInsured": 3000000,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 9000,
+          "basicBasis": {
+            "rate": 0.003,
+            "ageBand": "40 to 49",
+            "age": 40,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": false
+          },
+          "loadings": [
+            {
+              "key": "mode",
+              "label": "Paid monthly (5% loading)",
+              "rate": 0.05,
+              "ruleId": "LF-MODE-01",
+              "amount": 450
+            }
+          ],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 9450,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1701,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 11151,
+          "commission": 2363,
+          "commissionRate": 0.25,
+          "netToInsurer": 8788,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "monthly",
+            "periodsPerYear": 12,
+            "amount": 929
+          }
+        },
+        "limits": {
+          "deathBenefit": 3000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      }
+    ],
+    "status": "sent_to_customer",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "customerDecision": {
+      "optionId": null,
+      "at": null,
+      "comment": null
+    },
+    "explanation": null,
+    "rationale": {},
+    "coveringNote": "Your life cover options from ACMA Insurance. Happy to talk you through them.",
+    "sentAt": "2026-12-04T15:48:12Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-12-04T09:05:00Z",
+    "updatedAt": "2026-12-04T09:05:00Z"
+  },
+  {
+    "id": "QT-26-02211",
+    "caseId": "SUB-2026-004132",
+    "product": "LIFE",
+    "generatedAt": "2026-11-14T11:32:36Z",
+    "generatedBy": "USR-003",
+    "validUntil": "2026-11-28",
+    "options": [
+      {
+        "id": "OPT-LF-A",
+        "name": "Whole life: Standard",
+        "coverType": "whole_life",
+        "sumInsured": 2000000,
+        "recommended": true,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 30000,
+          "basicBasis": {
+            "rate": 0.015,
+            "ageBand": "30 to 39",
+            "age": 36,
+            "minPremium": 10000,
+            "ruleId": "LF-RATE-02",
+            "minimumApplied": false
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 30000,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST on the plan premium (4.5%, first year)",
+              "amount": 1350,
+              "ruleId": "IN-GST-02",
+              "rate": 0.045
+            }
+          ],
+          "totalPayable": 31350,
+          "commission": 7500,
+          "commissionRate": 0.25,
+          "netToInsurer": 23850,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 31350
+          }
+        },
+        "limits": {
+          "deathBenefit": 2000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      },
+      {
+        "id": "OPT-LF-B",
+        "name": "Whole life: Plus",
+        "coverType": "whole_life",
+        "sumInsured": 2000000,
+        "recommended": false,
+        "extrasKeys": [
+          "accidental_death",
+          "critical_illness"
+        ],
+        "breakdown": {
+          "basicPremium": 30000,
+          "basicBasis": {
+            "rate": 0.015,
+            "ageBand": "30 to 39",
+            "age": 36,
+            "minPremium": 10000,
+            "ruleId": "LF-RATE-02",
+            "minimumApplied": false
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [
+            {
+              "key": "accidental_death",
+              "label": "Accidental death rider",
+              "amount": 1200,
+              "ruleId": "LF-EXT-01"
+            },
+            {
+              "key": "critical_illness",
+              "label": "Critical illness rider",
+              "amount": 3000,
+              "ruleId": "LF-EXT-02"
+            }
+          ],
+          "subtotal": 34200,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST on the plan premium (4.5%, first year)",
+              "amount": 1350,
+              "ruleId": "IN-GST-02",
+              "rate": 0.045
+            },
+            {
+              "key": "gst_riders",
+              "label": "GST on riders (18%)",
+              "amount": 756,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 36306,
+          "commission": 8550,
+          "commissionRate": 0.25,
+          "netToInsurer": 27756,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 36306
+          }
+        },
+        "limits": {
+          "deathBenefit": 2000000,
+          "accidentalDeath": 4000000,
+          "criticalIllness": 1000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)",
+          "criticalIllnessWaiting": "90 days"
+        }
+      },
+      {
+        "id": "OPT-LF-C",
+        "name": "Whole life: Essential",
+        "coverType": "whole_life",
+        "sumInsured": 1200000,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 18000,
+          "basicBasis": {
+            "rate": 0.015,
+            "ageBand": "30 to 39",
+            "age": 36,
+            "minPremium": 10000,
+            "ruleId": "LF-RATE-02",
+            "minimumApplied": false
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 18000,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST on the plan premium (4.5%, first year)",
+              "amount": 810,
+              "ruleId": "IN-GST-02",
+              "rate": 0.045
+            }
+          ],
+          "totalPayable": 18810,
+          "commission": 4500,
+          "commissionRate": 0.25,
+          "netToInsurer": 14310,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 18810
+          }
+        },
+        "limits": {
+          "deathBenefit": 1200000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      }
+    ],
+    "status": "customer_approved",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "customerDecision": {
+      "optionId": "OPT-LF-A",
+      "at": "2026-11-15T02:00:36Z",
+      "comment": null
+    },
+    "explanation": {
+      "source": "fallback",
+      "options": [
+        {
+          "optionId": "OPT-LF-A",
+          "headline": "Whole life: Standard: ₹20,00,000 for your family.",
+          "whatsCovered": [
+            "Your family receives ₹20,00,000 if you die."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months (First 12 months (80% of premiums paid refunded)).",
+            "Illness or conditions that were not declared on your proposal.",
+            "Death from a hazardous activity you did not declare."
+          ],
+          "excessExplained": "Life cover has no excess. Instead there are waiting periods: First 12 months (80% of premiums paid refunded); None (fully underwritten).",
+          "whyThisOption": "The broker recommends this one.",
+          "tradeOff": "It costs ₹31,350 a year.",
+          "ruleIds": []
+        },
+        {
+          "optionId": "OPT-LF-B",
+          "headline": "Whole life: Plus: ₹20,00,000 for your family.",
+          "whatsCovered": [
+            "Your family receives ₹20,00,000 if you die.",
+            "If you die in an accident, ₹40,00,000 is paid.",
+            "If you are diagnosed with a listed serious illness, ₹10,00,000 is paid."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months (First 12 months (80% of premiums paid refunded)).",
+            "Illness or conditions that were not declared on your proposal.",
+            "Death from a hazardous activity you did not declare."
+          ],
+          "excessExplained": "Life cover has no excess. Instead there are waiting periods: First 12 months (80% of premiums paid refunded); None (fully underwritten); 90 days.",
+          "whyThisOption": "An alternative to compare.",
+          "tradeOff": "It costs ₹36,306 a year.",
+          "ruleIds": []
+        },
+        {
+          "optionId": "OPT-LF-C",
+          "headline": "Whole life: Essential: ₹12,00,000 for your family.",
+          "whatsCovered": [
+            "Your family receives ₹12,00,000 if you die."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months (First 12 months (80% of premiums paid refunded)).",
+            "Illness or conditions that were not declared on your proposal.",
+            "Death from a hazardous activity you did not declare."
+          ],
+          "excessExplained": "Life cover has no excess. Instead there are waiting periods: First 12 months (80% of premiums paid refunded); None (fully underwritten).",
+          "whyThisOption": "An alternative to compare.",
+          "tradeOff": "It costs ₹18,810 a year.",
+          "ruleIds": []
+        }
+      ],
+      "comparison": "Compare what each option pays with what it costs.",
+      "statutoryNote": "GST is charged on the premium as the law requires; it is shown as its own line.",
+      "nextStep": "When you accept, your application is registered with APA and your policy is prepared. You then pay APA directly through the link your broker sends.",
+      "rationale": [],
+      "rationaleStatus": "n/a"
+    },
+    "rationale": {},
+    "coveringNote": "Your life cover options from ACMA Insurance. Happy to talk you through them.",
+    "sentAt": "2026-11-14T17:44:36Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-14T11:32:36Z",
+    "updatedAt": "2026-11-14T11:32:36Z"
+  },
+  {
+    "id": "QT-26-02212",
+    "caseId": "SUB-2026-004133",
+    "product": "LIFE",
+    "generatedAt": "2026-11-30T04:20:36Z",
+    "generatedBy": "USR-003",
+    "validUntil": "2026-12-14",
+    "options": [
+      {
+        "id": "OPT-LF-A",
+        "name": "Term life: Standard",
+        "coverType": "term",
+        "sumInsured": 4000000,
+        "recommended": true,
+        "extrasKeys": [
+          "accidental_death"
+        ],
+        "breakdown": {
+          "basicPremium": 12000,
+          "basicBasis": {
+            "rate": 0.003,
+            "ageBand": "40 to 49",
+            "age": 47,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": false
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [
+            {
+              "key": "accidental_death",
+              "label": "Accidental death rider",
+              "amount": 2400,
+              "ruleId": "LF-EXT-01"
+            }
+          ],
+          "subtotal": 14400,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 2592,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 16992,
+          "commission": 3600,
+          "commissionRate": 0.25,
+          "netToInsurer": 13392,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 16992
+          }
+        },
+        "limits": {
+          "deathBenefit": 4000000,
+          "accidentalDeath": 8000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      },
+      {
+        "id": "OPT-LF-B",
+        "name": "Term life: Plus",
+        "coverType": "term",
+        "sumInsured": 4000000,
+        "recommended": false,
+        "extrasKeys": [
+          "accidental_death",
+          "critical_illness"
+        ],
+        "breakdown": {
+          "basicPremium": 12000,
+          "basicBasis": {
+            "rate": 0.003,
+            "ageBand": "40 to 49",
+            "age": 47,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": false
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [
+            {
+              "key": "accidental_death",
+              "label": "Accidental death rider",
+              "amount": 2400,
+              "ruleId": "LF-EXT-01"
+            },
+            {
+              "key": "critical_illness",
+              "label": "Critical illness rider",
+              "amount": 6000,
+              "ruleId": "LF-EXT-02"
+            }
+          ],
+          "subtotal": 20400,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 3672,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 24072,
+          "commission": 5100,
+          "commissionRate": 0.25,
+          "netToInsurer": 18972,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 24072
+          }
+        },
+        "limits": {
+          "deathBenefit": 4000000,
+          "accidentalDeath": 8000000,
+          "criticalIllness": 2000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)",
+          "criticalIllnessWaiting": "90 days"
+        }
+      },
+      {
+        "id": "OPT-LF-C",
+        "name": "Term life: Essential",
+        "coverType": "term",
+        "sumInsured": 2400000,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 7200,
+          "basicBasis": {
+            "rate": 0.003,
+            "ageBand": "40 to 49",
+            "age": 47,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": false
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 7200,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 1296,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 8496,
+          "commission": 1800,
+          "commissionRate": 0.25,
+          "netToInsurer": 6696,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 8496
+          }
+        },
+        "limits": {
+          "deathBenefit": 2400000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      }
+    ],
+    "status": "customer_approved",
+    "amendments": {},
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "customerDecision": {
+      "optionId": "OPT-LF-A",
+      "at": "2026-11-30T15:04:36Z",
+      "comment": null
+    },
+    "explanation": {
+      "source": "fallback",
+      "options": [
+        {
+          "optionId": "OPT-LF-A",
+          "headline": "Term life: Standard: ₹40,00,000 for your family.",
+          "whatsCovered": [
+            "Your family receives ₹40,00,000 if you die.",
+            "If you die in an accident, ₹80,00,000 is paid."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months (First 12 months (80% of premiums paid refunded)).",
+            "Illness or conditions that were not declared on your proposal.",
+            "Death from a hazardous activity you did not declare."
+          ],
+          "excessExplained": "Life cover has no excess. Instead there are waiting periods: First 12 months (80% of premiums paid refunded); None (fully underwritten).",
+          "whyThisOption": "The broker recommends this one.",
+          "tradeOff": "It costs ₹16,992 a year.",
+          "ruleIds": []
+        },
+        {
+          "optionId": "OPT-LF-B",
+          "headline": "Term life: Plus: ₹40,00,000 for your family.",
+          "whatsCovered": [
+            "Your family receives ₹40,00,000 if you die.",
+            "If you die in an accident, ₹80,00,000 is paid.",
+            "If you are diagnosed with a listed serious illness, ₹20,00,000 is paid."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months (First 12 months (80% of premiums paid refunded)).",
+            "Illness or conditions that were not declared on your proposal.",
+            "Death from a hazardous activity you did not declare."
+          ],
+          "excessExplained": "Life cover has no excess. Instead there are waiting periods: First 12 months (80% of premiums paid refunded); None (fully underwritten); 90 days.",
+          "whyThisOption": "An alternative to compare.",
+          "tradeOff": "It costs ₹24,072 a year.",
+          "ruleIds": []
+        },
+        {
+          "optionId": "OPT-LF-C",
+          "headline": "Term life: Essential: ₹24,00,000 for your family.",
+          "whatsCovered": [
+            "Your family receives ₹24,00,000 if you die."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months (First 12 months (80% of premiums paid refunded)).",
+            "Illness or conditions that were not declared on your proposal.",
+            "Death from a hazardous activity you did not declare."
+          ],
+          "excessExplained": "Life cover has no excess. Instead there are waiting periods: First 12 months (80% of premiums paid refunded); None (fully underwritten).",
+          "whyThisOption": "An alternative to compare.",
+          "tradeOff": "It costs ₹8,496 a year.",
+          "ruleIds": []
+        }
+      ],
+      "comparison": "Compare what each option pays with what it costs.",
+      "statutoryNote": "GST is charged on the premium as the law requires; it is shown as its own line.",
+      "nextStep": "When you accept, your application is registered with APA and your policy is prepared. You then pay APA directly through the link your broker sends.",
+      "rationale": [],
+      "rationaleStatus": "n/a"
+    },
+    "rationale": {},
+    "coveringNote": "Your life cover options from ACMA Insurance. Happy to talk you through them.",
+    "sentAt": "2026-11-30T08:56:36Z",
+    "sentBy": "USR-001",
+    "seeded": true,
+    "createdAt": "2026-11-30T04:20:36Z",
+    "updatedAt": "2026-11-30T04:20:36Z"
+  },
+  {
+    "id": "QT-26-02213",
+    "caseId": "SUB-2026-004135",
+    "product": "LIFE",
+    "generatedAt": "2026-12-07T10:11:51Z",
+    "generatedBy": "USR-004",
+    "validUntil": "2026-12-21",
+    "options": [
+      {
+        "id": "OPT-LF-A",
+        "name": "Term life: Standard",
+        "coverType": "term",
+        "sumInsured": 1000000,
+        "recommended": true,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 3000,
+          "basicBasis": {
+            "rate": 0.0009,
+            "ageBand": "18 to 29",
+            "age": 23,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": true
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 3000,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 540,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 3540,
+          "commission": 750,
+          "commissionRate": 0.25,
+          "netToInsurer": 2790,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 3540
+          }
+        },
+        "limits": {
+          "deathBenefit": 1000000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      },
+      {
+        "id": "OPT-LF-B",
+        "name": "Term life: Plus",
+        "coverType": "term",
+        "sumInsured": 1000000,
+        "recommended": false,
+        "extrasKeys": [
+          "accidental_death",
+          "critical_illness"
+        ],
+        "breakdown": {
+          "basicPremium": 3000,
+          "basicBasis": {
+            "rate": 0.0009,
+            "ageBand": "18 to 29",
+            "age": 23,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": true
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [
+            {
+              "key": "accidental_death",
+              "label": "Accidental death rider",
+              "amount": 600,
+              "ruleId": "LF-EXT-01"
+            },
+            {
+              "key": "critical_illness",
+              "label": "Critical illness rider",
+              "amount": 1500,
+              "ruleId": "LF-EXT-02"
+            }
+          ],
+          "subtotal": 5100,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 918,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 6018,
+          "commission": 1275,
+          "commissionRate": 0.25,
+          "netToInsurer": 4743,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 6018
+          }
+        },
+        "limits": {
+          "deathBenefit": 1000000,
+          "accidentalDeath": 2000000,
+          "criticalIllness": 500000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)",
+          "criticalIllnessWaiting": "90 days"
+        }
+      },
+      {
+        "id": "OPT-LF-C",
+        "name": "Term life: Essential",
+        "coverType": "term",
+        "sumInsured": 600000,
+        "recommended": false,
+        "extrasKeys": [],
+        "breakdown": {
+          "basicPremium": 3000,
+          "basicBasis": {
+            "rate": 0.0009,
+            "ageBand": "18 to 29",
+            "age": 23,
+            "minPremium": 3000,
+            "ruleId": "LF-RATE-01",
+            "minimumApplied": true
+          },
+          "loadings": [],
+          "ncd": {
+            "claimFreeYears": 0,
+            "rate": 0.0,
+            "amount": 0
+          },
+          "extras": [],
+          "subtotal": 3000,
+          "levies": [
+            {
+              "key": "gst",
+              "label": "GST (18%)",
+              "amount": 540,
+              "ruleId": "IN-GST-01",
+              "rate": 0.18
+            }
+          ],
+          "totalPayable": 3540,
+          "commission": 750,
+          "commissionRate": 0.25,
+          "netToInsurer": 2790,
+          "commissionBasis": {
+            "rate": 0.25,
+            "ruleId": "LF-COMM-01",
+            "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+          },
+          "currency": "INR",
+          "instalment": {
+            "frequency": "annual",
+            "periodsPerYear": 1,
+            "amount": 3540
+          }
+        },
+        "limits": {
+          "deathBenefit": 600000
+        },
+        "excesses": {
+          "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+          "naturalDeathWaiting": "None (fully underwritten)"
+        }
+      }
+    ],
+    "status": "customer_approved",
+    "amendments": {
+      "loadingPct": null,
+      "loadingReason": null,
+      "excess": [],
+      "limits": [],
+      "clauses": []
+    },
+    "amended": false,
+    "makerChecker": {
+      "required": false,
+      "reasons": []
+    },
+    "ruleBookVersion": "2026.11",
+    "customerDecision": {
+      "optionId": "OPT-LF-A",
+      "at": "2026-12-07T10:12:44Z",
+      "comment": null
+    },
+    "explanation": {
+      "source": "vertex",
+      "options": [
+        {
+          "optionId": "OPT-LF-A",
+          "headline": "Standard term life cover of ₹10,00,000 for your family.",
+          "whatsCovered": [
+            "A lump-sum payout of ₹10,00,000 to your family if you pass away during the policy term.",
+            "Full cover for accidental death from the start date, paying ₹10,00,000.",
+            "Immediate cover for natural death from day one with no waiting period."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months, where only 80% of premiums paid is refunded.",
+            "Any extra payouts for critical illnesses or accidents beyond the ₹10,00,000 sum assured.",
+            "Conditions or medical history not disclosed during application."
+          ],
+          "excessExplained": "There is no cash excess to pay on a life insurance claim. Natural death and accidental death are covered immediately from the policy start date. If death occurs by suicide during the first 12 months, the cover does not pay the full sum assured but refunds 80% of the premiums paid.",
+          "whyThisOption": "This option provides the exact ₹10,00,000 cover you requested at the standard rate of ₹3,540 per year.",
+          "tradeOff": "It does not include extra cover for severe illnesses or double payouts for accidents.",
+          "ruleIds": [
+            "LF-RATE-01",
+            "LF-OPT-01",
+            "LF-BEN-01",
+            "LF-BEN-02"
+          ]
+        },
+        {
+          "optionId": "OPT-LF-B",
+          "headline": "Comprehensive term life cover with added protection for accident and illness.",
+          "whatsCovered": [
+            "A payout of ₹10,00,000 to your family upon death from natural causes.",
+            "A doubled payout of ₹20,00,000 to your family if death occurs due to an accident.",
+            "A living benefit of ₹5,00,000 paid directly to you upon diagnosis of a listed critical illness."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide in the first 12 months, which refunds only 80% of premiums paid.",
+            "Critical illness claims diagnosed within the initial 90-day waiting period.",
+            "Undisclosed pre-existing medical conditions."
+          ],
+          "excessExplained": "Life insurance has no deduction or excess when a claim is filed. Natural and accidental death are covered immediately from day one. There is a 90-day waiting period before critical illness cover begins, and suicide in the first 12 months refunds 80% of premiums paid instead of the death benefit.",
+          "whyThisOption": "This suits you if you want broader living protection against major illness and higher support for your family in case of an accident.",
+          "tradeOff": "It costs more than the standard plan, requiring an annual payment of ₹6,018.",
+          "ruleIds": [
+            "LF-RATE-01",
+            "LF-EXT-01",
+            "LF-EXT-02",
+            "LF-OPT-01",
+            "LF-BEN-01",
+            "LF-BEN-02"
+          ]
+        },
+        {
+          "optionId": "OPT-LF-C",
+          "headline": "Essential term life cover offering ₹6,00,000 basic financial protection.",
+          "whatsCovered": [
+            "A lump-sum payout of ₹6,00,000 to your family if you pass away during the policy term.",
+            "Immediate protection for accidental death from day one, paying ₹6,00,000.",
+            "Immediate protection for natural death with no waiting period under full underwriting."
+          ],
+          "whatsNotCovered": [
+            "Death by suicide during the first 12 months, where only 80% of premiums paid is refunded.",
+            "Claims beyond the ₹6,00,000 sum assured, with no extra illness or accident add-ons.",
+            "Medical conditions or circumstances not disclosed when applying."
+          ],
+          "excessExplained": "There is no excess to pay on claims under this policy. Cover for both natural and accidental death begins immediately from the policy start date. If death occurs by suicide within the first 12 months, 80% of premiums paid will be refunded instead of the sum assured.",
+          "whyThisOption": "This option offers essential baseline coverage of ₹6,00,000 if you require lower total cover.",
+          "tradeOff": "It provides ₹4,00,000 less protection than the Standard option while costing the same ₹3,540 annual minimum premium.",
+          "ruleIds": [
+            "LF-RATE-01",
+            "LF-OPT-01",
+            "LF-BEN-01",
+            "LF-BEN-02"
+          ]
+        }
+      ],
+      "comparison": "Standard provides ₹10,00,000 cover for ₹3,540 per year (one annual payment of ₹3,540). Plus provides the same ₹10,00,000 base cover but doubles the payout to ₹20,00,000 for accidental death and adds ₹5,00,000 for critical illness, costing ₹6,018 per year (one annual payment of ₹6,018). Essential offers a reduced ₹6,00,000 cover for ₹3,540 per year (one annual payment of ₹3,540) due to minimum premium rules.",
+      "statutoryNote": "Goods and Services Tax (GST) is a mandatory government levy set at 18% (amounting to ₹540 on Standard and Essential, and ₹918 on Plus) under rule IN-GST-01.",
+      "nextStep": "When you choose an option, you will complete the medical declaration and payment to activate your policy.",
+      "rationale": [
+        {
+          "step": 1,
+          "claim": "The Standard option covers ₹10,00,000 death benefit for ₹3,540 annual premium including GST.",
+          "ruleIds": [
+            "LF-RATE-01",
+            "LF-OPT-01",
+            "LF-BEN-01"
+          ],
+          "inputs": {
+            "optionId": "OPT-LF-A",
+            "sumInsured": "1000000",
+            "basicPremium": "3000",
+            "gst": "540",
+            "totalPayable": "3540"
+          },
+          "working": "Basic premium of ₹3,000 plus 18% GST of ₹540 equals ₹3,540 total annual payable for ₹10,00,000 cover.",
+          "confidence": 1.0
+        },
+        {
+          "step": 2,
+          "claim": "The Plus option includes accidental death and critical illness riders for ₹6,018 annual premium.",
+          "ruleIds": [
+            "LF-RATE-01",
+            "LF-EXT-01",
+            "LF-EXT-02",
+            "LF-OPT-01"
+          ],
+          "inputs": {
+            "optionId": "OPT-LF-B",
+            "sumInsured": "1000000",
+            "accidentalDeathLimit": "2000000",
+            "criticalIllnessLimit": "500000",
+            "totalPayable": "6018"
+          },
+          "working": "Base cover ₹10,00,000 with accidental death doubling to ₹20,00,000 and 50% critical illness paying ₹5,00,000, total premium ₹6,018 including ₹918 GST.",
+          "confidence": 1.0
+        },
+        {
+          "step": 3,
+          "claim": "The Essential option provides 60% of requested sum assured (₹6,00,000) at the minimum premium of ₹3,540.",
+          "ruleIds": [
+            "LF-RATE-01",
+            "LF-OPT-01"
+          ],
+          "inputs": {
+            "optionId": "OPT-LF-C",
+            "sumInsured": "600000",
+            "minPremium": "3000",
+            "gst": "540",
+            "totalPayable": "3540"
+          },
+          "working": "60% of ₹10,00,000 equals ₹6,00,000 sum assured; subject to minimum annual premium of ₹3,000 plus 18% GST (₹540), totaling ₹3,540.",
+          "confidence": 1.0
+        }
+      ],
+      "rationaleStatus": "verified",
+      "recordId": "AIO-00010",
+      "model": "gemini-3.8-flash",
+      "generatedAt": "2026-12-07T10:12:12Z"
+    },
+    "rationale": {},
+    "coveringNote": null,
+    "sentAt": "2026-12-07T10:12:06Z",
+    "createdAt": "2026-12-07T10:11:51Z",
+    "updatedAt": "2026-12-07T10:12:44Z",
+    "sentBy": "USR-004"
   }
 ]

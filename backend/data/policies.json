@@ -6,8 +6,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-01-07",
-    "periodTo": "2027-01-06",
+    "periodFrom": "2026-01-17",
+    "periodTo": "2027-01-16",
     "sumInsured": 156000,
     "grossPremium": 11647,
     "commission": 960,
@@ -114,26 +114,26 @@
       "Agreed value clause",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-01-06T08:05:41Z",
+    "issuedAt": "2026-01-16T07:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00400-schedule.pdf",
-        "generatedAt": "2026-01-06T08:05:41Z"
+        "generatedAt": "2026-01-16T07:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00400-policy.pdf",
-        "generatedAt": "2026-01-06T08:05:41Z"
+        "generatedAt": "2026-01-16T07:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00400-certificate.pdf",
-        "generatedAt": "2026-01-06T08:05:41Z",
+        "generatedAt": "2026-01-16T07:38:36Z",
         "dmvicRef": "IIB/2026/8792274"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00400-debit-note.pdf",
-        "generatedAt": "2026-01-06T08:05:41Z"
+        "generatedAt": "2026-01-16T07:38:36Z"
       }
     },
     "debitNoteId": null,
@@ -142,8 +142,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-01-06T08:05:41Z",
-    "updatedAt": "2026-01-06T08:05:41Z"
+    "createdAt": "2026-01-16T07:38:36Z",
+    "updatedAt": "2026-01-16T07:38:36Z"
   },
   {
     "id": "P/MP/25/00401",
@@ -152,8 +152,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2025-12-19",
-    "periodTo": "2026-12-18",
+    "periodFrom": "2025-12-29",
+    "periodTo": "2026-12-28",
     "sumInsured": 495000,
     "grossPremium": 33110,
     "commission": 3128,
@@ -268,26 +268,26 @@
       "Agreed value clause",
       "Zero depreciation"
     ],
-    "issuedAt": "2025-12-18T08:05:41Z",
+    "issuedAt": "2025-12-28T07:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-25-00401-schedule.pdf",
-        "generatedAt": "2025-12-18T08:05:41Z"
+        "generatedAt": "2025-12-28T07:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-25-00401-policy.pdf",
-        "generatedAt": "2025-12-18T08:05:41Z"
+        "generatedAt": "2025-12-28T07:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-25-00401-certificate.pdf",
-        "generatedAt": "2025-12-18T08:05:41Z",
+        "generatedAt": "2025-12-28T07:38:36Z",
         "dmvicRef": "IIB/2025/8528319"
       },
       "debitNote": {
         "path": "generated/P-MP-25-00401-debit-note.pdf",
-        "generatedAt": "2025-12-18T08:05:41Z"
+        "generatedAt": "2025-12-28T07:38:36Z"
       }
     },
     "debitNoteId": null,
@@ -296,8 +296,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2025-12-18T08:05:41Z",
-    "updatedAt": "2025-12-18T08:05:41Z"
+    "createdAt": "2025-12-28T07:38:36Z",
+    "updatedAt": "2025-12-28T07:38:36Z"
   },
   {
     "id": "P/MP/26/00402",
@@ -306,8 +306,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-05-12",
-    "periodTo": "2027-05-11",
+    "periodFrom": "2026-05-22",
+    "periodTo": "2027-05-21",
     "sumInsured": 290000,
     "grossPremium": 23119,
     "commission": 1858,
@@ -430,26 +430,26 @@
       "Roadside assistance",
       "Engine protection"
     ],
-    "issuedAt": "2026-05-11T08:05:41Z",
+    "issuedAt": "2026-05-21T07:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00402-schedule.pdf",
-        "generatedAt": "2026-05-11T08:05:41Z"
+        "generatedAt": "2026-05-21T07:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00402-policy.pdf",
-        "generatedAt": "2026-05-11T08:05:41Z"
+        "generatedAt": "2026-05-21T07:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00402-certificate.pdf",
-        "generatedAt": "2026-05-11T08:05:41Z",
+        "generatedAt": "2026-05-21T07:38:36Z",
         "dmvicRef": "IIB/2026/8486469"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00402-debit-note.pdf",
-        "generatedAt": "2026-05-11T08:05:41Z"
+        "generatedAt": "2026-05-21T07:38:36Z"
       }
     },
     "debitNoteId": null,
@@ -458,8 +458,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-05-11T08:05:41Z",
-    "updatedAt": "2026-05-11T08:05:41Z"
+    "createdAt": "2026-05-21T07:38:36Z",
+    "updatedAt": "2026-05-21T07:38:36Z"
   },
   {
     "id": "P/MP/26/00403",
@@ -468,8 +468,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "own_damage",
-    "periodFrom": "2026-07-01",
-    "periodTo": "2027-06-30",
+    "periodFrom": "2026-07-11",
+    "periodTo": "2027-07-10",
     "sumInsured": 96000,
     "grossPremium": 3998,
     "commission": 508,
@@ -548,26 +548,26 @@
       "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
     },
     "clauses": [],
-    "issuedAt": "2026-06-30T08:05:41Z",
+    "issuedAt": "2026-07-10T07:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00403-schedule.pdf",
-        "generatedAt": "2026-06-30T08:05:41Z"
+        "generatedAt": "2026-07-10T07:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00403-policy.pdf",
-        "generatedAt": "2026-06-30T08:05:41Z"
+        "generatedAt": "2026-07-10T07:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00403-certificate.pdf",
-        "generatedAt": "2026-06-30T08:05:41Z",
+        "generatedAt": "2026-07-10T07:38:36Z",
         "dmvicRef": "IIB/2026/8374474"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00403-debit-note.pdf",
-        "generatedAt": "2026-06-30T08:05:41Z"
+        "generatedAt": "2026-07-10T07:38:36Z"
       }
     },
     "debitNoteId": null,
@@ -576,8 +576,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-06-30T08:05:41Z",
-    "updatedAt": "2026-06-30T08:05:41Z"
+    "createdAt": "2026-07-10T07:38:36Z",
+    "updatedAt": "2026-07-10T07:38:36Z"
   },
   {
     "id": "P/MP/25/00404",
@@ -586,8 +586,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "lapsed",
     "coverType": "comprehensive",
-    "periodFrom": "2025-10-24",
-    "periodTo": "2026-10-23",
+    "periodFrom": "2025-11-03",
+    "periodTo": "2026-11-02",
     "sumInsured": 138000,
     "grossPremium": 16225,
     "commission": 981,
@@ -686,26 +686,26 @@
     "clauses": [
       "Agreed value clause"
     ],
-    "issuedAt": "2025-10-23T08:05:41Z",
+    "issuedAt": "2025-11-02T07:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-25-00404-schedule.pdf",
-        "generatedAt": "2025-10-23T08:05:41Z"
+        "generatedAt": "2025-11-02T07:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-25-00404-policy.pdf",
-        "generatedAt": "2025-10-23T08:05:41Z"
+        "generatedAt": "2025-11-02T07:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-25-00404-certificate.pdf",
-        "generatedAt": "2025-10-23T08:05:41Z",
+        "generatedAt": "2025-11-02T07:38:36Z",
         "dmvicRef": "IIB/2025/8392220"
       },
       "debitNote": {
         "path": "generated/P-MP-25-00404-debit-note.pdf",
-        "generatedAt": "2025-10-23T08:05:41Z"
+        "generatedAt": "2025-11-02T07:38:36Z"
       }
     },
     "debitNoteId": null,
@@ -714,8 +714,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2025-10-23T08:05:41Z",
-    "updatedAt": "2025-10-23T08:05:41Z"
+    "createdAt": "2025-11-02T07:38:36Z",
+    "updatedAt": "2025-11-02T07:38:36Z"
   },
   {
     "id": "P/MP/26/00405",
@@ -724,8 +724,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "cancelled",
     "coverType": "comprehensive",
-    "periodFrom": "2026-04-02",
-    "periodTo": "2027-04-01",
+    "periodFrom": "2026-04-12",
+    "periodTo": "2027-04-11",
     "sumInsured": 150000,
     "grossPremium": 16984,
     "commission": 1078,
@@ -832,26 +832,26 @@
       "Agreed value clause",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-04-01T08:05:41Z",
+    "issuedAt": "2026-04-11T07:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00405-schedule.pdf",
-        "generatedAt": "2026-04-01T08:05:41Z"
+        "generatedAt": "2026-04-11T07:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00405-policy.pdf",
-        "generatedAt": "2026-04-01T08:05:41Z"
+        "generatedAt": "2026-04-11T07:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00405-certificate.pdf",
-        "generatedAt": "2026-04-01T08:05:41Z",
+        "generatedAt": "2026-04-11T07:38:36Z",
         "dmvicRef": "IIB/2026/8950516"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00405-debit-note.pdf",
-        "generatedAt": "2026-04-01T08:05:41Z"
+        "generatedAt": "2026-04-11T07:38:36Z"
       }
     },
     "debitNoteId": null,
@@ -860,24 +860,24 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-04-01T08:05:41Z",
-    "updatedAt": "2026-04-01T08:05:41Z",
+    "createdAt": "2026-04-11T07:38:36Z",
+    "updatedAt": "2026-04-11T07:38:36Z",
     "cancellation": {
       "reason": "Vehicle sold",
-      "effectiveDate": "2026-08-29",
+      "effectiveDate": "2026-09-08",
       "by": "USR-001"
     }
   },
   {
-    "id": "P/LF/25/00001",
+    "id": "P/LF/26/00001",
     "caseId": null,
     "customerId": "CUS-1001",
     "organisationId": "ORG-SAVANNA",
     "product": "LIFE",
     "status": "active",
     "coverType": "education",
-    "periodFrom": "2025-12-23",
-    "periodTo": "2026-12-22",
+    "periodFrom": "2026-01-02",
+    "periodTo": "2027-01-01",
     "sumInsured": 1500000,
     "grossPremium": 65835,
     "commission": 15750,
@@ -922,24 +922,24 @@
     "limits": {},
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2025-12-22T00:00:00Z",
+    "issuedAt": "2026-01-01T00:00:00Z",
     "issuedBy": "USR-003",
     "documents": {
       "schedule": {
-        "path": "generated/P-LF-25-00001-schedule.pdf",
-        "generatedAt": "2025-12-22T00:00:00Z"
+        "path": "generated/P-LF-26-00001-schedule.pdf",
+        "generatedAt": "2026-01-01T00:00:00Z"
       },
       "policy": {
-        "path": "generated/P-LF-25-00001-policy.pdf",
-        "generatedAt": "2025-12-22T00:00:00Z"
+        "path": "generated/P-LF-26-00001-policy.pdf",
+        "generatedAt": "2026-01-01T00:00:00Z"
       },
       "certificate": {
-        "path": "generated/P-LF-25-00001-certificate.pdf",
-        "generatedAt": "2025-12-22T00:00:00Z"
+        "path": "generated/P-LF-26-00001-certificate.pdf",
+        "generatedAt": "2026-01-01T00:00:00Z"
       },
       "debitNote": {
-        "path": "generated/P-LF-25-00001-debit-note.pdf",
-        "generatedAt": "2025-12-22T00:00:00Z"
+        "path": "generated/P-LF-26-00001-debit-note.pdf",
+        "generatedAt": "2026-01-01T00:00:00Z"
       }
     },
     "debitNoteId": null,
@@ -948,8 +948,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2025-12-22T00:00:00Z",
-    "updatedAt": "2025-12-22T00:00:00Z"
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
   },
   {
     "id": "P/LF/26/00002",
@@ -959,8 +959,8 @@
     "product": "LIFE",
     "status": "active",
     "coverType": "whole_life",
-    "periodFrom": "2026-02-06",
-    "periodTo": "2027-02-05",
+    "periodFrom": "2026-02-16",
+    "periodTo": "2027-02-15",
     "sumInsured": 3000000,
     "grossPremium": 47025,
     "commission": 11250,
@@ -1005,24 +1005,24 @@
     "limits": {},
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2026-02-05T00:00:00Z",
+    "issuedAt": "2026-02-15T00:00:00Z",
     "issuedBy": "USR-003",
     "documents": {
       "schedule": {
         "path": "generated/P-LF-26-00002-schedule.pdf",
-        "generatedAt": "2026-02-05T00:00:00Z"
+        "generatedAt": "2026-02-15T00:00:00Z"
       },
       "policy": {
         "path": "generated/P-LF-26-00002-policy.pdf",
-        "generatedAt": "2026-02-05T00:00:00Z"
+        "generatedAt": "2026-02-15T00:00:00Z"
       },
       "certificate": {
         "path": "generated/P-LF-26-00002-certificate.pdf",
-        "generatedAt": "2026-02-05T00:00:00Z"
+        "generatedAt": "2026-02-15T00:00:00Z"
       },
       "debitNote": {
         "path": "generated/P-LF-26-00002-debit-note.pdf",
-        "generatedAt": "2026-02-05T00:00:00Z"
+        "generatedAt": "2026-02-15T00:00:00Z"
       }
     },
     "debitNoteId": null,
@@ -1031,8 +1031,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-02-05T00:00:00Z",
-    "updatedAt": "2026-02-05T00:00:00Z"
+    "createdAt": "2026-02-15T00:00:00Z",
+    "updatedAt": "2026-02-15T00:00:00Z"
   },
   {
     "id": "P/LF/25/00003",
@@ -1042,8 +1042,8 @@
     "product": "LIFE",
     "status": "active",
     "coverType": "endowment",
-    "periodFrom": "2025-12-10",
-    "periodTo": "2026-12-09",
+    "periodFrom": "2025-12-20",
+    "periodTo": "2026-12-19",
     "sumInsured": 2500000,
     "grossPremium": 122788,
     "commission": 29375,
@@ -1088,24 +1088,24 @@
     "limits": {},
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2025-12-09T00:00:00Z",
+    "issuedAt": "2025-12-19T00:00:00Z",
     "issuedBy": "USR-003",
     "documents": {
       "schedule": {
         "path": "generated/P-LF-25-00003-schedule.pdf",
-        "generatedAt": "2025-12-09T00:00:00Z"
+        "generatedAt": "2025-12-19T00:00:00Z"
       },
       "policy": {
         "path": "generated/P-LF-25-00003-policy.pdf",
-        "generatedAt": "2025-12-09T00:00:00Z"
+        "generatedAt": "2025-12-19T00:00:00Z"
       },
       "certificate": {
         "path": "generated/P-LF-25-00003-certificate.pdf",
-        "generatedAt": "2025-12-09T00:00:00Z"
+        "generatedAt": "2025-12-19T00:00:00Z"
       },
       "debitNote": {
         "path": "generated/P-LF-25-00003-debit-note.pdf",
-        "generatedAt": "2025-12-09T00:00:00Z"
+        "generatedAt": "2025-12-19T00:00:00Z"
       }
     },
     "debitNoteId": null,
@@ -1114,8 +1114,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2025-12-09T00:00:00Z",
-    "updatedAt": "2025-12-09T00:00:00Z"
+    "createdAt": "2025-12-19T00:00:00Z",
+    "updatedAt": "2025-12-19T00:00:00Z"
   },
   {
     "id": "P/LF/26/00004",
@@ -1125,8 +1125,8 @@
     "product": "LIFE",
     "status": "active",
     "coverType": "term",
-    "periodFrom": "2026-06-16",
-    "periodTo": "2027-06-15",
+    "periodFrom": "2026-06-26",
+    "periodTo": "2027-06-25",
     "sumInsured": 4000000,
     "grossPremium": 6608,
     "commission": 1400,
@@ -1171,24 +1171,24 @@
     "limits": {},
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2026-06-15T00:00:00Z",
+    "issuedAt": "2026-06-25T00:00:00Z",
     "issuedBy": "USR-003",
     "documents": {
       "schedule": {
         "path": "generated/P-LF-26-00004-schedule.pdf",
-        "generatedAt": "2026-06-15T00:00:00Z"
+        "generatedAt": "2026-06-25T00:00:00Z"
       },
       "policy": {
         "path": "generated/P-LF-26-00004-policy.pdf",
-        "generatedAt": "2026-06-15T00:00:00Z"
+        "generatedAt": "2026-06-25T00:00:00Z"
       },
       "certificate": {
         "path": "generated/P-LF-26-00004-certificate.pdf",
-        "generatedAt": "2026-06-15T00:00:00Z"
+        "generatedAt": "2026-06-25T00:00:00Z"
       },
       "debitNote": {
         "path": "generated/P-LF-26-00004-debit-note.pdf",
-        "generatedAt": "2026-06-15T00:00:00Z"
+        "generatedAt": "2026-06-25T00:00:00Z"
       }
     },
     "debitNoteId": null,
@@ -1197,8 +1197,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-06-15T00:00:00Z",
-    "updatedAt": "2026-06-15T00:00:00Z"
+    "createdAt": "2026-06-25T00:00:00Z",
+    "updatedAt": "2026-06-25T00:00:00Z"
   },
   {
     "id": "P/LF/25/00005",
@@ -1208,8 +1208,8 @@
     "product": "LIFE",
     "status": "lapsed",
     "coverType": "term",
-    "periodFrom": "2025-11-08",
-    "periodTo": "2026-11-07",
+    "periodFrom": "2025-11-18",
+    "periodTo": "2026-11-17",
     "sumInsured": 8000000,
     "grossPremium": 13216,
     "commission": 2800,
@@ -1259,24 +1259,24 @@
     "limits": {},
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2025-11-07T00:00:00Z",
+    "issuedAt": "2025-11-17T00:00:00Z",
     "issuedBy": "USR-003",
     "documents": {
       "schedule": {
         "path": "generated/P-LF-25-00005-schedule.pdf",
-        "generatedAt": "2025-11-07T00:00:00Z"
+        "generatedAt": "2025-11-17T00:00:00Z"
       },
       "policy": {
         "path": "generated/P-LF-25-00005-policy.pdf",
-        "generatedAt": "2025-11-07T00:00:00Z"
+        "generatedAt": "2025-11-17T00:00:00Z"
       },
       "certificate": {
         "path": "generated/P-LF-25-00005-certificate.pdf",
-        "generatedAt": "2025-11-07T00:00:00Z"
+        "generatedAt": "2025-11-17T00:00:00Z"
       },
       "debitNote": {
         "path": "generated/P-LF-25-00005-debit-note.pdf",
-        "generatedAt": "2025-11-07T00:00:00Z"
+        "generatedAt": "2025-11-17T00:00:00Z"
       }
     },
     "debitNoteId": null,
@@ -1285,8 +1285,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2025-11-07T00:00:00Z",
-    "updatedAt": "2025-11-07T00:00:00Z"
+    "createdAt": "2025-11-17T00:00:00Z",
+    "updatedAt": "2025-11-17T00:00:00Z"
   },
   {
     "id": "P/LF/26/00006",
@@ -1296,8 +1296,8 @@
     "product": "LIFE",
     "status": "active",
     "coverType": "funeral",
-    "periodFrom": "2026-03-28",
-    "periodTo": "2027-03-27",
+    "periodFrom": "2026-04-07",
+    "periodTo": "2027-04-06",
     "sumInsured": 500000,
     "grossPremium": 3540,
     "commission": 750,
@@ -1342,24 +1342,24 @@
     "limits": {},
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2026-03-27T00:00:00Z",
+    "issuedAt": "2026-04-06T00:00:00Z",
     "issuedBy": "USR-003",
     "documents": {
       "schedule": {
         "path": "generated/P-LF-26-00006-schedule.pdf",
-        "generatedAt": "2026-03-27T00:00:00Z"
+        "generatedAt": "2026-04-06T00:00:00Z"
       },
       "policy": {
         "path": "generated/P-LF-26-00006-policy.pdf",
-        "generatedAt": "2026-03-27T00:00:00Z"
+        "generatedAt": "2026-04-06T00:00:00Z"
       },
       "certificate": {
         "path": "generated/P-LF-26-00006-certificate.pdf",
-        "generatedAt": "2026-03-27T00:00:00Z"
+        "generatedAt": "2026-04-06T00:00:00Z"
       },
       "debitNote": {
         "path": "generated/P-LF-26-00006-debit-note.pdf",
-        "generatedAt": "2026-03-27T00:00:00Z"
+        "generatedAt": "2026-04-06T00:00:00Z"
       }
     },
     "debitNoteId": null,
@@ -1368,8 +1368,8 @@
     "wordingSource": "seeded",
     "source": "core_migration",
     "seeded": true,
-    "createdAt": "2026-03-27T00:00:00Z",
-    "updatedAt": "2026-03-27T00:00:00Z"
+    "createdAt": "2026-04-06T00:00:00Z",
+    "updatedAt": "2026-04-06T00:00:00Z"
   },
   {
     "id": "P/MP/26/00406",
@@ -1378,8 +1378,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-09-24",
-    "periodTo": "2027-09-23",
+    "periodFrom": "2026-10-04",
+    "periodTo": "2027-10-03",
     "sumInsured": 287500,
     "grossPremium": 16552,
     "commission": 1583,
@@ -1501,26 +1501,26 @@
       "Agreed value clause",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-09-21T04:05:41Z",
+    "issuedAt": "2026-10-01T03:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00406-schedule.pdf",
-        "generatedAt": "2026-09-21T04:05:41Z"
+        "generatedAt": "2026-10-01T03:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00406-policy.pdf",
-        "generatedAt": "2026-09-21T04:05:41Z"
+        "generatedAt": "2026-10-01T03:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00406-certificate.pdf",
-        "generatedAt": "2026-09-21T04:05:41Z",
+        "generatedAt": "2026-10-01T03:38:36Z",
         "dmvicRef": "IIB/2026/8847753"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00406-debit-note.pdf",
-        "generatedAt": "2026-09-21T04:05:41Z"
+        "generatedAt": "2026-10-01T03:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10920",
@@ -1529,8 +1529,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-09-21T04:05:41Z",
-    "updatedAt": "2026-09-21T04:05:41Z"
+    "createdAt": "2026-10-01T03:38:36Z",
+    "updatedAt": "2026-10-01T03:38:36Z"
   },
   {
     "id": "P/MP/26/00407",
@@ -1539,8 +1539,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-09-30",
-    "periodTo": "2027-09-29",
+    "periodFrom": "2026-10-10",
+    "periodTo": "2027-10-09",
     "sumInsured": 822500,
     "grossPremium": 48787,
     "commission": 5121,
@@ -1670,26 +1670,26 @@
       "Zero depreciation",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-09-27T04:05:41Z",
+    "issuedAt": "2026-10-07T03:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00407-schedule.pdf",
-        "generatedAt": "2026-09-27T04:05:41Z"
+        "generatedAt": "2026-10-07T03:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00407-policy.pdf",
-        "generatedAt": "2026-09-27T04:05:41Z"
+        "generatedAt": "2026-10-07T03:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00407-certificate.pdf",
-        "generatedAt": "2026-09-27T04:05:41Z",
+        "generatedAt": "2026-10-07T03:38:36Z",
         "dmvicRef": "IIB/2026/8905026"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00407-debit-note.pdf",
-        "generatedAt": "2026-09-27T04:05:41Z"
+        "generatedAt": "2026-10-07T03:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10921",
@@ -1698,8 +1698,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-09-27T04:05:41Z",
-    "updatedAt": "2026-09-27T04:05:41Z"
+    "createdAt": "2026-10-07T03:38:36Z",
+    "updatedAt": "2026-10-07T03:38:36Z"
   },
   {
     "id": "P/MP/26/00408",
@@ -1708,8 +1708,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-10-06",
-    "periodTo": "2027-10-05",
+    "periodFrom": "2026-10-16",
+    "periodTo": "2027-10-15",
     "sumInsured": 1060000,
     "grossPremium": 61281,
     "commission": 6709,
@@ -1847,26 +1847,26 @@
       "Engine protection",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-10-03T07:05:41Z",
+    "issuedAt": "2026-10-13T06:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00408-schedule.pdf",
-        "generatedAt": "2026-10-03T07:05:41Z"
+        "generatedAt": "2026-10-13T06:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00408-policy.pdf",
-        "generatedAt": "2026-10-03T07:05:41Z"
+        "generatedAt": "2026-10-13T06:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00408-certificate.pdf",
-        "generatedAt": "2026-10-03T07:05:41Z",
+        "generatedAt": "2026-10-13T06:38:36Z",
         "dmvicRef": "IIB/2026/8868213"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00408-debit-note.pdf",
-        "generatedAt": "2026-10-03T07:05:41Z"
+        "generatedAt": "2026-10-13T06:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10922",
@@ -1875,8 +1875,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-10-03T07:05:41Z",
-    "updatedAt": "2026-10-03T07:05:41Z"
+    "createdAt": "2026-10-13T06:38:36Z",
+    "updatedAt": "2026-10-13T06:38:36Z"
   },
   {
     "id": "P/MP/26/00409",
@@ -1885,8 +1885,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "own_damage",
-    "periodFrom": "2026-10-12",
-    "periodTo": "2027-10-11",
+    "periodFrom": "2026-10-22",
+    "periodTo": "2027-10-21",
     "sumInsured": 130000,
     "grossPremium": 5414,
     "commission": 688,
@@ -1972,26 +1972,26 @@
       "partsDepreciation": "On parts, by the IRDAI schedule (labour is not depreciated)"
     },
     "clauses": [],
-    "issuedAt": "2026-10-09T05:05:41Z",
+    "issuedAt": "2026-10-19T04:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00409-schedule.pdf",
-        "generatedAt": "2026-10-09T05:05:41Z"
+        "generatedAt": "2026-10-19T04:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00409-policy.pdf",
-        "generatedAt": "2026-10-09T05:05:41Z"
+        "generatedAt": "2026-10-19T04:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00409-certificate.pdf",
-        "generatedAt": "2026-10-09T05:05:41Z",
+        "generatedAt": "2026-10-19T04:38:36Z",
         "dmvicRef": "IIB/2026/8783951"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00409-debit-note.pdf",
-        "generatedAt": "2026-10-09T05:05:41Z"
+        "generatedAt": "2026-10-19T04:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10923",
@@ -2000,8 +2000,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-10-09T05:05:41Z",
-    "updatedAt": "2026-10-09T05:05:41Z"
+    "createdAt": "2026-10-19T04:38:36Z",
+    "updatedAt": "2026-10-19T04:38:36Z"
   },
   {
     "id": "P/MP/26/00410",
@@ -2010,8 +2010,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-10-17",
-    "periodTo": "2027-10-16",
+    "periodFrom": "2026-10-27",
+    "periodTo": "2027-10-26",
     "sumInsured": 1440000,
     "grossPremium": 81419,
     "commission": 9269,
@@ -2157,26 +2157,26 @@
       "Roadside assistance",
       "Consumables"
     ],
-    "issuedAt": "2026-10-14T07:05:41Z",
+    "issuedAt": "2026-10-24T06:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00410-schedule.pdf",
-        "generatedAt": "2026-10-14T07:05:41Z"
+        "generatedAt": "2026-10-24T06:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00410-policy.pdf",
-        "generatedAt": "2026-10-14T07:05:41Z"
+        "generatedAt": "2026-10-24T06:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00410-certificate.pdf",
-        "generatedAt": "2026-10-14T07:05:41Z",
+        "generatedAt": "2026-10-24T06:38:36Z",
         "dmvicRef": "IIB/2026/8602951"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00410-debit-note.pdf",
-        "generatedAt": "2026-10-14T07:05:41Z"
+        "generatedAt": "2026-10-24T06:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10924",
@@ -2185,8 +2185,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-10-14T07:05:41Z",
-    "updatedAt": "2026-10-14T07:05:41Z"
+    "createdAt": "2026-10-24T06:38:36Z",
+    "updatedAt": "2026-10-24T06:38:36Z"
   },
   {
     "id": "P/MP/26/00411",
@@ -2195,8 +2195,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-10-23",
-    "periodTo": "2027-10-22",
+    "periodFrom": "2026-11-02",
+    "periodTo": "2027-11-01",
     "sumInsured": 665000,
     "grossPremium": 29456,
     "commission": 3224,
@@ -2326,26 +2326,26 @@
       "Roadside assistance",
       "Zero depreciation"
     ],
-    "issuedAt": "2026-10-20T02:05:41Z",
+    "issuedAt": "2026-10-30T01:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00411-schedule.pdf",
-        "generatedAt": "2026-10-20T02:05:41Z"
+        "generatedAt": "2026-10-30T01:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00411-policy.pdf",
-        "generatedAt": "2026-10-20T02:05:41Z"
+        "generatedAt": "2026-10-30T01:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00411-certificate.pdf",
-        "generatedAt": "2026-10-20T02:05:41Z",
+        "generatedAt": "2026-10-30T01:38:36Z",
         "dmvicRef": "IIB/2026/8718527"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00411-debit-note.pdf",
-        "generatedAt": "2026-10-20T02:05:41Z"
+        "generatedAt": "2026-10-30T01:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10925",
@@ -2354,8 +2354,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-10-20T02:05:41Z",
-    "updatedAt": "2026-10-20T02:05:41Z"
+    "createdAt": "2026-10-30T01:38:36Z",
+    "updatedAt": "2026-10-30T01:38:36Z"
   },
   {
     "id": "P/MP/26/00412",
@@ -2364,8 +2364,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "third_party",
-    "periodFrom": "2026-10-30",
-    "periodTo": "2027-10-29",
+    "periodFrom": "2026-11-09",
+    "periodTo": "2027-11-08",
     "sumInsured": 0,
     "grossPremium": 4916,
     "commission": 104,
@@ -2455,26 +2455,26 @@
     },
     "excesses": {},
     "clauses": [],
-    "issuedAt": "2026-10-27T07:05:41Z",
+    "issuedAt": "2026-11-06T06:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00412-schedule.pdf",
-        "generatedAt": "2026-10-27T07:05:41Z"
+        "generatedAt": "2026-11-06T06:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00412-policy.pdf",
-        "generatedAt": "2026-10-27T07:05:41Z"
+        "generatedAt": "2026-11-06T06:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00412-certificate.pdf",
-        "generatedAt": "2026-10-27T07:05:41Z",
+        "generatedAt": "2026-11-06T06:38:36Z",
         "dmvicRef": "IIB/2026/8437994"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00412-debit-note.pdf",
-        "generatedAt": "2026-10-27T07:05:41Z"
+        "generatedAt": "2026-11-06T06:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10926",
@@ -2483,8 +2483,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-10-27T07:05:41Z",
-    "updatedAt": "2026-10-27T07:05:41Z"
+    "createdAt": "2026-11-06T06:38:36Z",
+    "updatedAt": "2026-11-06T06:38:36Z"
   },
   {
     "id": "P/MP/26/00413",
@@ -2493,8 +2493,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-11-17",
-    "periodTo": "2027-11-16",
+    "periodFrom": "2026-11-27",
+    "periodTo": "2027-11-26",
     "sumInsured": 540000,
     "grossPremium": 26969,
     "commission": 2907,
@@ -2616,26 +2616,26 @@
       "Agreed value clause",
       "Engine protection"
     ],
-    "issuedAt": "2026-11-14T02:05:41Z",
+    "issuedAt": "2026-11-24T01:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00413-schedule.pdf",
-        "generatedAt": "2026-11-14T02:05:41Z"
+        "generatedAt": "2026-11-24T01:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00413-policy.pdf",
-        "generatedAt": "2026-11-14T02:05:41Z"
+        "generatedAt": "2026-11-24T01:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00413-certificate.pdf",
-        "generatedAt": "2026-11-14T02:05:41Z",
+        "generatedAt": "2026-11-24T01:38:36Z",
         "dmvicRef": "IIB/2026/8054540"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00413-debit-note.pdf",
-        "generatedAt": "2026-11-14T02:05:41Z"
+        "generatedAt": "2026-11-24T01:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10927",
@@ -2644,8 +2644,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-11-14T02:05:41Z",
-    "updatedAt": "2026-11-14T02:05:41Z"
+    "createdAt": "2026-11-24T01:38:36Z",
+    "updatedAt": "2026-11-24T01:38:36Z"
   },
   {
     "id": "P/MP/26/00414",
@@ -2654,8 +2654,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-11-20",
-    "periodTo": "2027-11-19",
+    "periodFrom": "2026-11-30",
+    "periodTo": "2027-11-29",
     "sumInsured": 1950000,
     "grossPremium": 98207,
     "commission": 11403,
@@ -2785,26 +2785,26 @@
       "Zero depreciation",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-11-17T05:05:41Z",
+    "issuedAt": "2026-11-27T04:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00414-schedule.pdf",
-        "generatedAt": "2026-11-17T05:05:41Z"
+        "generatedAt": "2026-11-27T04:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00414-policy.pdf",
-        "generatedAt": "2026-11-17T05:05:41Z"
+        "generatedAt": "2026-11-27T04:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00414-certificate.pdf",
-        "generatedAt": "2026-11-17T05:05:41Z",
+        "generatedAt": "2026-11-27T04:38:36Z",
         "dmvicRef": "IIB/2026/8780377"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00414-debit-note.pdf",
-        "generatedAt": "2026-11-17T05:05:41Z"
+        "generatedAt": "2026-11-27T04:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10928",
@@ -2813,8 +2813,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-11-17T05:05:41Z",
-    "updatedAt": "2026-11-17T05:05:41Z"
+    "createdAt": "2026-11-27T04:38:36Z",
+    "updatedAt": "2026-11-27T04:38:36Z"
   },
   {
     "id": "P/MP/26/00415",
@@ -2823,8 +2823,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-11-23",
-    "periodTo": "2027-11-22",
+    "periodFrom": "2026-12-03",
+    "periodTo": "2027-12-02",
     "sumInsured": 441000,
     "grossPremium": 23088,
     "commission": 2414,
@@ -2938,26 +2938,26 @@
       "Agreed value clause",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-11-20T07:05:41Z",
+    "issuedAt": "2026-11-30T06:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00415-schedule.pdf",
-        "generatedAt": "2026-11-20T07:05:41Z"
+        "generatedAt": "2026-11-30T06:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00415-policy.pdf",
-        "generatedAt": "2026-11-20T07:05:41Z"
+        "generatedAt": "2026-11-30T06:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00415-certificate.pdf",
-        "generatedAt": "2026-11-20T07:05:41Z",
+        "generatedAt": "2026-11-30T06:38:36Z",
         "dmvicRef": "IIB/2026/8131781"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00415-debit-note.pdf",
-        "generatedAt": "2026-11-20T07:05:41Z"
+        "generatedAt": "2026-11-30T06:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10929",
@@ -2966,8 +2966,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-11-20T07:05:41Z",
-    "updatedAt": "2026-11-20T07:05:41Z"
+    "createdAt": "2026-11-30T06:38:36Z",
+    "updatedAt": "2026-11-30T06:38:36Z"
   },
   {
     "id": "P/MP/26/00416",
@@ -2976,8 +2976,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-11-26",
-    "periodTo": "2027-11-25",
+    "periodFrom": "2026-12-06",
+    "periodTo": "2027-12-05",
     "sumInsured": 960000,
     "grossPremium": 56429,
     "commission": 6092,
@@ -3115,26 +3115,26 @@
       "Engine protection",
       "Roadside assistance"
     ],
-    "issuedAt": "2026-11-23T04:05:41Z",
+    "issuedAt": "2026-12-03T03:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00416-schedule.pdf",
-        "generatedAt": "2026-11-23T04:05:41Z"
+        "generatedAt": "2026-12-03T03:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00416-policy.pdf",
-        "generatedAt": "2026-11-23T04:05:41Z"
+        "generatedAt": "2026-12-03T03:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00416-certificate.pdf",
-        "generatedAt": "2026-11-23T04:05:41Z",
+        "generatedAt": "2026-12-03T03:38:36Z",
         "dmvicRef": "IIB/2026/8308588"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00416-debit-note.pdf",
-        "generatedAt": "2026-11-23T04:05:41Z"
+        "generatedAt": "2026-12-03T03:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10930",
@@ -3143,8 +3143,8 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-11-23T04:05:41Z",
-    "updatedAt": "2026-11-23T04:05:41Z"
+    "createdAt": "2026-12-03T03:38:36Z",
+    "updatedAt": "2026-12-03T03:38:36Z"
   },
   {
     "id": "P/MP/26/00417",
@@ -3153,8 +3153,8 @@
     "organisationId": "ORG-SAVANNA",
     "status": "active",
     "coverType": "comprehensive",
-    "periodFrom": "2026-11-28",
-    "periodTo": "2027-11-27",
+    "periodFrom": "2026-12-08",
+    "periodTo": "2027-12-07",
     "sumInsured": 735000,
     "grossPremium": 44644,
     "commission": 4594,
@@ -3284,26 +3284,26 @@
       "Roadside assistance",
       "Zero depreciation"
     ],
-    "issuedAt": "2026-11-25T03:05:41Z",
+    "issuedAt": "2026-12-05T02:38:36Z",
     "issuedBy": "USR-003",
     "product": "MOTOR_PRIVATE",
     "documents": {
       "schedule": {
         "path": "generated/P-MP-26-00417-schedule.pdf",
-        "generatedAt": "2026-11-25T03:05:41Z"
+        "generatedAt": "2026-12-05T02:38:36Z"
       },
       "policy": {
         "path": "generated/P-MP-26-00417-policy.pdf",
-        "generatedAt": "2026-11-25T03:05:41Z"
+        "generatedAt": "2026-12-05T02:38:36Z"
       },
       "certificate": {
         "path": "generated/P-MP-26-00417-certificate.pdf",
-        "generatedAt": "2026-11-25T03:05:41Z",
+        "generatedAt": "2026-12-05T02:38:36Z",
         "dmvicRef": "IIB/2026/8358551"
       },
       "debitNote": {
         "path": "generated/P-MP-26-00417-debit-note.pdf",
-        "generatedAt": "2026-11-25T03:05:41Z"
+        "generatedAt": "2026-12-05T02:38:36Z"
       }
     },
     "debitNoteId": "DN-26-10931",
@@ -3312,7 +3312,643 @@
     "wordingSource": "seeded",
     "source": "portal",
     "seeded": true,
-    "createdAt": "2026-11-25T03:05:41Z",
-    "updatedAt": "2026-11-25T03:05:41Z"
+    "createdAt": "2026-12-05T02:38:36Z",
+    "updatedAt": "2026-12-05T02:38:36Z"
+  },
+  {
+    "id": "P/LF/26/00007",
+    "caseId": "SUB-2026-004132",
+    "customerId": "CUS-1004",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "whole_life",
+    "optionId": "OPT-LF-A",
+    "optionName": "Whole life: Standard",
+    "quoteId": "QT-26-02211",
+    "sumInsured": 2000000,
+    "grossPremium": 31350,
+    "commission": 7500,
+    "netToInsurer": 23850,
+    "breakdown": {
+      "basicPremium": 30000,
+      "basicBasis": {
+        "rate": 0.015,
+        "ageBand": "30 to 39",
+        "age": 36,
+        "minPremium": 10000,
+        "ruleId": "LF-RATE-02",
+        "minimumApplied": false
+      },
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0
+      },
+      "extras": [],
+      "subtotal": 30000,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST on the plan premium (4.5%, first year)",
+          "amount": 1350,
+          "ruleId": "IN-GST-02",
+          "rate": 0.045
+        }
+      ],
+      "totalPayable": 31350,
+      "commission": 7500,
+      "commissionRate": 0.25,
+      "netToInsurer": 23850,
+      "commissionBasis": {
+        "rate": 0.25,
+        "ruleId": "LF-COMM-01",
+        "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+      },
+      "currency": "INR",
+      "instalment": {
+        "frequency": "annual",
+        "periodsPerYear": 1,
+        "amount": 31350
+      }
+    },
+    "limits": {
+      "deathBenefit": 2000000
+    },
+    "excesses": {
+      "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+      "naturalDeathWaiting": "None (fully underwritten)"
+    },
+    "extrasKeys": [],
+    "extrasLabels": [],
+    "draftedAt": "2026-11-17T04:13:36Z",
+    "issuedAt": "2026-11-17T04:38:36Z",
+    "issuedBy": "USR-003",
+    "debitNoteId": "DN-26-10932",
+    "coreRef": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "version": 1,
+    "periodFrom": "2026-11-20",
+    "periodTo": "2027-11-19",
+    "vehicle": null,
+    "life": {
+      "planType": "whole_life",
+      "sumAssured": 2000000,
+      "termYears": null,
+      "beneficiaries": [
+        {
+          "fullName": "Ali Hassan",
+          "relationship": "Spouse",
+          "share": 50
+        },
+        {
+          "fullName": "Amina Hassan",
+          "relationship": "Child",
+          "share": 50
+        }
+      ],
+      "premiumFrequency": "annual"
+    },
+    "clauses": [],
+    "antiTheft": false,
+    "youngDriver": false,
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-26-00007-schedule.pdf",
+        "generatedAt": "2026-11-17T04:38:36Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-26-00007-policy.pdf",
+        "generatedAt": "2026-11-17T04:38:36Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-26-00007-certificate.pdf",
+        "generatedAt": "2026-11-17T04:38:36Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-26-00007-debit-note.pdf",
+        "generatedAt": "2026-11-17T04:38:36Z"
+      }
+    },
+    "wordingSource": "fallback",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-11-17T04:38:36Z",
+    "updatedAt": "2026-11-17T04:38:36Z",
+    "wording": {
+      "preamble": "ACMA Insurance (the Company), having received the premium from {{INSURED_NAME}} (the Insured), agrees to pay the benefits described in this policy on the life of the Insured, under policy {{POLICY_NUMBER}}, from {{PERIOD_FROM}}, subject to its terms, exceptions and conditions.",
+      "coverDescription": "This is a {{PLAN}} plan. The death benefit is the sum assured of {{SUM_ASSURED}}, payable to the Beneficiaries named in the schedule on the death of the Insured while the policy is in force, subject to the clauses below.\n\nThe premium is {{TOTAL_PAYABLE}}, payable {{FREQUENCY}}.",
+      "clauses": [
+        {
+          "key": "suicide_exclusion",
+          "title": "Suicide Exclusion",
+          "ruleIds": [
+            "LF-BEN-01"
+          ],
+          "triggeredBy": "applies to every policy",
+          "body": "If the Insured dies by suicide within {{SUICIDE_MONTHS}} months of the commencement of cover, no benefit is payable and the Company shall refund the premiums paid."
+        },
+        {
+          "key": "waiting_period",
+          "title": "Waiting Period for Natural Death",
+          "ruleIds": [
+            "LF-BEN-02"
+          ],
+          "triggeredBy": "applies to every new policy",
+          "body": "Death from natural causes within {{NATURAL_DEATH_WAIT_MONTHS}} months of the commencement of a new policy is not covered. Death by accident is covered from the commencement date."
+        },
+        {
+          "key": "premium_grace",
+          "title": "Premium Payment, Lapse and Reinstatement",
+          "ruleIds": [],
+          "triggeredBy": "applies to every policy",
+          "body": "Premium is payable {{FREQUENCY}} through the intermediary. A policy on which premium is unpaid after the grace period lapses, and may be reinstated on terms the Company decides."
+        },
+        {
+          "key": "nomination",
+          "title": "Nomination of Beneficiaries",
+          "ruleIds": [
+            "LF-UW-03"
+          ],
+          "triggeredBy": "applies to every policy",
+          "body": "The benefit is paid to the Beneficiaries named in the schedule in the shares stated. Shares must total one hundred percent."
+        }
+      ],
+      "conditionsPrecedent": [
+        "The Insured has disclosed fully and truthfully all matters relating to health, occupation and lifestyle.",
+        "The Insured notifies the Company of any material change in those matters.",
+        "Premium is paid when due.",
+        "A claim is notified promptly with the documents the Company requires."
+      ],
+      "generalExceptions": [
+        "Death by suicide within the period stated in the Suicide Exclusion.",
+        "Death resulting from the criminal act of the Insured.",
+        "Death arising from war, invasion or nuclear risks.",
+        "Death arising from a hazardous pursuit that was not disclosed.",
+        "Any claim where the age of the Insured was misstated."
+      ],
+      "claimsProcedure": "A Beneficiary notifies the Company through {{BROKER_NAME}}, and provides the death certificate, the identity document of the Insured and this policy.",
+      "statutoryNotice": "The premium of {{PREMIUM}} attracts GST of {{GST}}, collected by the Company on behalf of the Government of India. Under the Insurance Act, no risk is assumed until the premium has been received by the Company.",
+      "intermediaryNotice": "This policy was placed through {{BROKER_NAME}}, an IRDAI-licensed insurance broker. The premium is paid to the Company directly; the Company pays the broker's remuneration."
+    },
+    "certificate": {
+      "personsEntitledToDrive": "Any person who is driving on the Insured's order or with the Insured's permission, provided that the person driving holds a licence to drive the vehicle or has held and is not disqualified from holding or obtaining such a licence.",
+      "limitationsAsToUse": "Social, domestic and pleasure purposes, and the Insured's own business. Not for hire or reward, racing, pace-making, speed testing or use in the motor trade.",
+      "certificationStatement": "I/We hereby certify that the policy to which this certificate relates, as well as this certificate, is issued in accordance with the provisions of the Motor Vehicles Act on compulsory insurance.",
+      "validityNote": "This certificate is valid only for the period stated and ceases to be effective if the policy is cancelled.",
+      "dmvicNote": "The policy details are reported to the Insurance Information Bureau and the VAHAN register, and may be verified against the reference shown.",
+      "fraudWarning": "Altering or forging a certificate of insurance is an offence."
+    },
+    "wordingNote": "Standard ACMA life wording; every figure is inserted from the accepted quote.",
+    "rationaleStatus": "n/a"
+  },
+  {
+    "id": "P/LF/26/00008",
+    "caseId": "SUB-2026-004133",
+    "customerId": "CUS-1003",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "active",
+    "coverType": "term",
+    "optionId": "OPT-LF-A",
+    "optionName": "Term life: Standard",
+    "quoteId": "QT-26-02212",
+    "sumInsured": 4000000,
+    "grossPremium": 16992,
+    "commission": 3600,
+    "netToInsurer": 13392,
+    "breakdown": {
+      "basicPremium": 12000,
+      "basicBasis": {
+        "rate": 0.003,
+        "ageBand": "40 to 49",
+        "age": 47,
+        "minPremium": 3000,
+        "ruleId": "LF-RATE-01",
+        "minimumApplied": false
+      },
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0
+      },
+      "extras": [
+        {
+          "key": "accidental_death",
+          "label": "Accidental death rider",
+          "amount": 2400,
+          "ruleId": "LF-EXT-01"
+        }
+      ],
+      "subtotal": 14400,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 2592,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 16992,
+      "commission": 3600,
+      "commissionRate": 0.25,
+      "netToInsurer": 13392,
+      "commissionBasis": {
+        "rate": 0.25,
+        "ruleId": "LF-COMM-01",
+        "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+      },
+      "currency": "INR",
+      "instalment": {
+        "frequency": "annual",
+        "periodsPerYear": 1,
+        "amount": 16992
+      }
+    },
+    "limits": {
+      "deathBenefit": 4000000,
+      "accidentalDeath": 8000000
+    },
+    "excesses": {
+      "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+      "naturalDeathWaiting": "None (fully underwritten)"
+    },
+    "extrasKeys": [
+      "accidental_death"
+    ],
+    "extrasLabels": [
+      "Accidental death rider"
+    ],
+    "draftedAt": "2026-12-02T04:13:36Z",
+    "issuedAt": "2026-12-02T04:38:36Z",
+    "issuedBy": "USR-003",
+    "debitNoteId": "DN-26-10933",
+    "coreRef": null,
+    "renewalOf": null,
+    "endorsements": [],
+    "version": 1,
+    "periodFrom": "2026-12-05",
+    "periodTo": "2027-12-04",
+    "vehicle": null,
+    "life": {
+      "planType": "term",
+      "sumAssured": 4000000,
+      "termYears": 15,
+      "beneficiaries": [
+        {
+          "fullName": "Grace Odhiambo",
+          "relationship": "Spouse",
+          "share": 100
+        }
+      ],
+      "premiumFrequency": "annual"
+    },
+    "clauses": [],
+    "antiTheft": false,
+    "youngDriver": false,
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-26-00008-schedule.pdf",
+        "generatedAt": "2026-12-02T04:38:36Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-26-00008-policy.pdf",
+        "generatedAt": "2026-12-02T04:38:36Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-26-00008-certificate.pdf",
+        "generatedAt": "2026-12-02T04:38:36Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-26-00008-debit-note.pdf",
+        "generatedAt": "2026-12-02T04:38:36Z"
+      }
+    },
+    "wordingSource": "fallback",
+    "source": "portal",
+    "seeded": true,
+    "createdAt": "2026-12-02T04:38:36Z",
+    "updatedAt": "2026-12-02T04:38:36Z",
+    "wording": {
+      "preamble": "ACMA Insurance (the Company), having received the premium from {{INSURED_NAME}} (the Insured), agrees to pay the benefits described in this policy on the life of the Insured, under policy {{POLICY_NUMBER}}, from {{PERIOD_FROM}}, subject to its terms, exceptions and conditions.",
+      "coverDescription": "This is a {{PLAN}} plan. The death benefit is the sum assured of {{SUM_ASSURED}}, payable to the Beneficiaries named in the schedule on the death of the Insured while the policy is in force, subject to the clauses below.\n\nThe premium is {{TOTAL_PAYABLE}}, payable {{FREQUENCY}}.",
+      "clauses": [
+        {
+          "key": "suicide_exclusion",
+          "title": "Suicide Exclusion",
+          "ruleIds": [
+            "LF-BEN-01"
+          ],
+          "triggeredBy": "applies to every policy",
+          "body": "If the Insured dies by suicide within {{SUICIDE_MONTHS}} months of the commencement of cover, no benefit is payable and the Company shall refund the premiums paid."
+        },
+        {
+          "key": "waiting_period",
+          "title": "Waiting Period for Natural Death",
+          "ruleIds": [
+            "LF-BEN-02"
+          ],
+          "triggeredBy": "applies to every new policy",
+          "body": "Death from natural causes within {{NATURAL_DEATH_WAIT_MONTHS}} months of the commencement of a new policy is not covered. Death by accident is covered from the commencement date."
+        },
+        {
+          "key": "premium_grace",
+          "title": "Premium Payment, Lapse and Reinstatement",
+          "ruleIds": [],
+          "triggeredBy": "applies to every policy",
+          "body": "Premium is payable {{FREQUENCY}} through the intermediary. A policy on which premium is unpaid after the grace period lapses, and may be reinstated on terms the Company decides."
+        },
+        {
+          "key": "nomination",
+          "title": "Nomination of Beneficiaries",
+          "ruleIds": [
+            "LF-UW-03"
+          ],
+          "triggeredBy": "applies to every policy",
+          "body": "The benefit is paid to the Beneficiaries named in the schedule in the shares stated. Shares must total one hundred percent."
+        },
+        {
+          "key": "accidental_death",
+          "title": "Accidental Death Benefit",
+          "ruleIds": [
+            "LF-EXT-01"
+          ],
+          "triggeredBy": "accidental death rider in force",
+          "body": "Where the Insured dies by accident, the death benefit is doubled."
+        }
+      ],
+      "conditionsPrecedent": [
+        "The Insured has disclosed fully and truthfully all matters relating to health, occupation and lifestyle.",
+        "The Insured notifies the Company of any material change in those matters.",
+        "Premium is paid when due.",
+        "A claim is notified promptly with the documents the Company requires."
+      ],
+      "generalExceptions": [
+        "Death by suicide within the period stated in the Suicide Exclusion.",
+        "Death resulting from the criminal act of the Insured.",
+        "Death arising from war, invasion or nuclear risks.",
+        "Death arising from a hazardous pursuit that was not disclosed.",
+        "Any claim where the age of the Insured was misstated."
+      ],
+      "claimsProcedure": "A Beneficiary notifies the Company through {{BROKER_NAME}}, and provides the death certificate, the identity document of the Insured and this policy.",
+      "statutoryNotice": "The premium of {{PREMIUM}} attracts GST of {{GST}}, collected by the Company on behalf of the Government of India. Under the Insurance Act, no risk is assumed until the premium has been received by the Company.",
+      "intermediaryNotice": "This policy was placed through {{BROKER_NAME}}, an IRDAI-licensed insurance broker. The premium is paid to the Company directly; the Company pays the broker's remuneration."
+    },
+    "certificate": {
+      "personsEntitledToDrive": "Any person who is driving on the Insured's order or with the Insured's permission, provided that the person driving holds a licence to drive the vehicle or has held and is not disqualified from holding or obtaining such a licence.",
+      "limitationsAsToUse": "Social, domestic and pleasure purposes, and the Insured's own business. Not for hire or reward, racing, pace-making, speed testing or use in the motor trade.",
+      "certificationStatement": "I/We hereby certify that the policy to which this certificate relates, as well as this certificate, is issued in accordance with the provisions of the Motor Vehicles Act on compulsory insurance.",
+      "validityNote": "This certificate is valid only for the period stated and ceases to be effective if the policy is cancelled.",
+      "dmvicNote": "The policy details are reported to the Insurance Information Bureau and the VAHAN register, and may be verified against the reference shown.",
+      "fraudWarning": "Altering or forging a certificate of insurance is an offence."
+    },
+    "wordingNote": "Standard ACMA life wording; every figure is inserted from the accepted quote.",
+    "rationaleStatus": "n/a"
+  },
+  {
+    "id": "P/LF/26/00041",
+    "caseId": "SUB-2026-004135",
+    "customerId": "CUS-1001",
+    "organisationId": "ORG-SAVANNA",
+    "product": "LIFE",
+    "status": "pending_issue",
+    "coverType": "term",
+    "optionId": "OPT-LF-A",
+    "optionName": "Term life: Standard",
+    "quoteId": "QT-26-02213",
+    "sumInsured": 1000000,
+    "grossPremium": 3540,
+    "commission": 750,
+    "netToInsurer": 2790,
+    "breakdown": {
+      "basicPremium": 3000,
+      "basicBasis": {
+        "rate": 0.0009,
+        "ageBand": "18 to 29",
+        "age": 23,
+        "minPremium": 3000,
+        "ruleId": "LF-RATE-01",
+        "minimumApplied": true
+      },
+      "loadings": [],
+      "ncd": {
+        "claimFreeYears": 0,
+        "rate": 0.0,
+        "amount": 0
+      },
+      "extras": [],
+      "subtotal": 3000,
+      "levies": [
+        {
+          "key": "gst",
+          "label": "GST (18%)",
+          "amount": 540,
+          "ruleId": "IN-GST-01",
+          "rate": 0.18
+        }
+      ],
+      "totalPayable": 3540,
+      "commission": 750,
+      "commissionRate": 0.25,
+      "netToInsurer": 2790,
+      "commissionBasis": {
+        "rate": 0.25,
+        "ruleId": "LF-COMM-01",
+        "text": "Suggested payout: 25% of the premium excluding GST. APA decides the final payout."
+      },
+      "currency": "INR",
+      "instalment": {
+        "frequency": "annual",
+        "periodsPerYear": 1,
+        "amount": 3540
+      }
+    },
+    "limits": {
+      "deathBenefit": 1000000
+    },
+    "excesses": {
+      "suicideExclusion": "First 12 months (80% of premiums paid refunded)",
+      "naturalDeathWaiting": "None (fully underwritten)"
+    },
+    "extrasKeys": [],
+    "extrasLabels": [],
+    "draftedAt": "2026-12-07T10:12:50Z",
+    "issuedAt": null,
+    "issuedBy": null,
+    "debitNoteId": "DN-26-10934",
+    "coreRef": "COR-601B0BA9",
+    "renewalOf": null,
+    "endorsements": [],
+    "version": 1,
+    "periodFrom": "2026-12-07",
+    "periodTo": "2027-12-06",
+    "vehicle": null,
+    "life": {
+      "planType": "term",
+      "sumAssured": 1000000,
+      "termYears": 15,
+      "beneficiaries": [],
+      "premiumFrequency": "annual"
+    },
+    "clauses": [],
+    "antiTheft": false,
+    "youngDriver": false,
+    "wording": {
+      "preamble": "ACMA Insurance, in consideration of the premium paid by {{INSURED_NAME}}, agrees to pay the benefits described in this policy on the life of the Insured, under policy {{POLICY_NUMBER}}, from {{PERIOD_FROM}}, subject to its terms, exceptions and conditions.",
+      "coverDescription": "This policy provides life assurance protection under the {{PLAN}} plan. In the event of the death of the Insured during the term of {{TERM}}, the Company shall pay the death benefit to the nominated Beneficiary, subject to the conditions and exceptions of this policy.\n\nThe death benefit payable under this plan is the sum assured of {{SUM_ASSURED}}, payable upon admission of a valid claim under the terms of this contract.",
+      "clauses": [
+        {
+          "key": "suicide_exclusion",
+          "title": "Suicide Exclusion",
+          "body": "If the Insured dies by suicide within {{SUICIDE_MONTHS}} months of the commencement of cover, the death benefit is not payable and the Company shall refund the specified proportion of premiums paid.",
+          "ruleIds": [
+            "LF-BEN-01"
+          ],
+          "triggeredBy": "applies to every policy"
+        },
+        {
+          "key": "natural_death_waiting",
+          "title": "Waiting Period for Natural Death",
+          "body": "For a fully underwritten policy, there is a waiting period of {{NATURAL_DEATH_WAIT_MONTHS}} months for natural death. Cover for death resulting from an accident commences from the date of commencement of the policy.",
+          "ruleIds": [
+            "LF-BEN-02"
+          ],
+          "triggeredBy": "applies to every policy"
+        }
+      ],
+      "conditionsPrecedent": [
+        "Full and truthful disclosure of all material facts relating to health, lifestyle and medical history prior to inception.",
+        "Immediate written notification to the Company of any material change in occupation, health or lifestyle during the policy term.",
+        "Payment of the premium in advance of risk assumption.",
+        "Prompt notification of any claim together with the submission of all required evidentiary documents.",
+        "Full cooperation of the claimant or Beneficiary in the investigation and assessment of any claim."
+      ],
+      "generalExceptions": [
+        "Death resulting from suicide within the period specified in the policy terms.",
+        "Death resulting directly or indirectly from the Insured's participation in a criminal or unlawful act.",
+        "Death arising from war, invasion, act of foreign enemy, hostilities, civil war, rebellion, revolution or nuclear contamination.",
+        "Death resulting from participation in hazardous sports or pursuits not declared to and accepted by the Company.",
+        "Misstatement or non-disclosure of age or material health facts."
+      ],
+      "claimsProcedure": "In the event of a claim, the Beneficiary must notify the Company promptly through the intermediary, submitting a completed claim form together with the official death certificate, proof of title, the Insured's identity documentation and the original policy document.",
+      "statutoryNotice": "The basic premium of {{PREMIUM}} attracts goods and services tax of {{GST}} as prescribed by applicable tax regulations, collected by the Company on behalf of the Government of India. In accordance with statutory provisions, no risk is assumed by the Company until the full premium is received in advance.",
+      "intermediaryNotice": "This policy was placed through {{BROKER_NAME}}, an insurance broker licensed by the regulatory authority. The premium is payable to the Company directly, and the Company discharges the remuneration due to the broker.",
+      "omittedForLackOfRule": [
+        "Detailed terms for grace period, lapse and reinstatement",
+        "Specific statutory nomination rules under section thirty-nine",
+        "Specific list of critical illnesses"
+      ]
+    },
+    "certificate": {
+      "personsEntitledToDrive": "Any person who is driving on the Insured's order or with the Insured's permission, provided that the person driving holds a licence to drive the vehicle or has held and is not disqualified from holding or obtaining such a licence.",
+      "limitationsAsToUse": "Social, domestic and pleasure purposes, and the Insured's own business. Not for hire or reward, racing, pace-making, speed testing or use in the motor trade.",
+      "certificationStatement": "I/We hereby certify that the policy to which this certificate relates, as well as this certificate, is issued in accordance with the provisions of the Motor Vehicles Act on compulsory insurance.",
+      "validityNote": "This certificate is valid only for the period stated and ceases to be effective if the policy is cancelled.",
+      "dmvicNote": "The policy details are reported to the Insurance Information Bureau and the VAHAN register, and may be verified against the reference shown.",
+      "fraudWarning": "Altering or forging a certificate of insurance is an offence."
+    },
+    "wordingSource": "vertex",
+    "wordingNote": null,
+    "wordingRationale": [
+      {
+        "step": 1,
+        "claim": "Include suicide exclusion clause",
+        "ruleIds": [
+          "LF-BEN-01"
+        ],
+        "inputs": {
+          "plan": "term"
+        },
+        "working": "Rule LF-BEN-01 establishes the death benefit and defines the suicide exclusion parameter.",
+        "confidence": 1.0
+      },
+      {
+        "step": 2,
+        "claim": "Include natural death waiting period clause",
+        "ruleIds": [
+          "LF-BEN-02"
+        ],
+        "inputs": {
+          "underwritten": "fully underwritten"
+        },
+        "working": "Rule LF-BEN-02 provides that fully underwritten policies have zero waiting period for natural death and cover accident from commencement.",
+        "confidence": 1.0
+      },
+      {
+        "step": 3,
+        "claim": "Exclude accidental death benefit rider clause",
+        "ruleIds": [
+          "LF-EXT-01"
+        ],
+        "inputs": {
+          "riders": "none"
+        },
+        "working": "No accidental death benefit rider was selected in policy data, so LF-EXT-01 clause is omitted.",
+        "confidence": 1.0
+      },
+      {
+        "step": 4,
+        "claim": "Exclude critical illness rider clause",
+        "ruleIds": [
+          "LF-EXT-02"
+        ],
+        "inputs": {
+          "riders": "none"
+        },
+        "working": "No critical illness rider was selected, so LF-EXT-02 clause is omitted.",
+        "confidence": 1.0
+      },
+      {
+        "step": 5,
+        "claim": "Exclude waiver of premium rider clause",
+        "ruleIds": [
+          "LF-EXT-03"
+        ],
+        "inputs": {
+          "riders": "none"
+        },
+        "working": "No waiver of premium rider was selected, so LF-EXT-03 clause is omitted.",
+        "confidence": 1.0
+      },
+      {
+        "step": 6,
+        "claim": "Exclude medical loading clause",
+        "ruleIds": [
+          "LF-UW-04"
+        ],
+        "inputs": {
+          "loaded": "false"
+        },
+        "working": "Policy is not loaded, so medical loading clause under LF-UW-04 is omitted.",
+        "confidence": 1.0
+      }
+    ],
+    "rationaleStatus": "verified",
+    "wordingRecordId": "AIO-00011",
+    "wordingModel": "gemini-3.8-flash",
+    "documents": {
+      "schedule": {
+        "path": "generated/P-LF-26-00041-schedule.pdf",
+        "generatedAt": "2026-12-07T10:13:15Z"
+      },
+      "policy": {
+        "path": "generated/P-LF-26-00041-policy.pdf",
+        "generatedAt": "2026-12-07T10:13:15Z"
+      },
+      "certificate": {
+        "path": "generated/P-LF-26-00041-certificate.pdf",
+        "generatedAt": "2026-12-07T10:13:15Z"
+      },
+      "debitNote": {
+        "path": "generated/P-LF-26-00041-debit-note.pdf",
+        "generatedAt": "2026-12-07T10:13:15Z"
+      }
+    },
+    "createdAt": "2026-12-07T10:13:16Z",
+    "updatedAt": "2026-12-07T10:13:16Z"
   }
 ]

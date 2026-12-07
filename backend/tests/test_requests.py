@@ -12,6 +12,10 @@ PROPOSAL = "SUB-2026-004117"
 
 
 def _decide(client: TestClient, h: Headers, case: str, stage: int, decision: str, **body):
+    if decision == "approve" and stage == 3:
+        client.post(f"/api/cases/{case}/proposal/review", headers=h)     # the broker reviews the completed form first
+    if decision == "approve" and stage == 4:
+        client.post(f"/api/cases/{case}/quotes/generate", headers=h)     # the underwriter generates the quotes first
     return client.post(f"/api/cases/{case}/gates/{stage}/decision", json={"decision": decision, **body}, headers=h)
 
 

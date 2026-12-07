@@ -26,7 +26,6 @@ from app.money import inr, rupees
 Rec = dict[str, Any]
 
 # Historical name kept so existing imports keep working: rounds to the whole rupee.
-kes = rupees
 
 COVER_TYPES = ("comprehensive", "own_damage", "third_party")
 _COVER_NAMES = {"comprehensive": "Comprehensive (package)", "own_damage": "Standalone own damage", "third_party": "Third-party only"}

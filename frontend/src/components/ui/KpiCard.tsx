@@ -27,7 +27,7 @@ interface KpiCardProps {
 /** Stat tile (dataviz skill): label · value (proportional figures, counts up once, then from the previous value) · a signed
  *  delta against a named period, coloured by direction × whether up is good · a 12-point sparkline in a quiet hue with the current
  *  period as an accent dot · an optional target. The tile animates what changes and nothing else. */
-export function KpiCard({ label, value, format = (n) => n.toLocaleString('en-KE'), delta, deltaLabel = 'vs last week', invertDelta, secondary, spark, target, emphasis, icon: Icon, to }: KpiCardProps) {
+export function KpiCard({ label, value, format = (n) => n.toLocaleString('en-IN'), delta, deltaLabel = 'vs last week', invertDelta, secondary, spark, target, emphasis, icon: Icon, to }: KpiCardProps) {
   const [shown, setShown] = useState(0);
   const prev = useRef(0);
   useEffect(() => {

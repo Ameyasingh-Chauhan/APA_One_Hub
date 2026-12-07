@@ -16,8 +16,8 @@
     "replies": [],
     "resolutionNote": null,
     "satisfaction": null,
-    "createdAt": "2026-11-26T02:05:41Z",
-    "updatedAt": "2026-11-26T04:05:41Z",
+    "createdAt": "2026-12-06T01:38:36Z",
+    "updatedAt": "2026-12-06T03:38:36Z",
     "closedAt": null,
     "seeded": true
   },
@@ -37,7 +37,7 @@
     "slaBreached": false,
     "replies": [
       {
-        "at": "2026-11-27T04:05:41Z",
+        "at": "2026-12-07T03:38:36Z",
         "byUserId": null,
         "body": "Thanks — we're looking into this and will update you shortly.",
         "internal": false
@@ -45,8 +45,8 @@
     ],
     "resolutionNote": null,
     "satisfaction": null,
-    "createdAt": "2026-11-27T02:05:41Z",
-    "updatedAt": "2026-11-27T04:05:41Z",
+    "createdAt": "2026-12-07T01:38:36Z",
+    "updatedAt": "2026-12-07T03:38:36Z",
     "closedAt": null,
     "seeded": true
   },
@@ -66,7 +66,7 @@
     "slaBreached": false,
     "replies": [
       {
-        "at": "2026-11-26T14:05:41Z",
+        "at": "2026-12-06T13:38:36Z",
         "byUserId": null,
         "body": "Thanks — we're looking into this and will update you shortly.",
         "internal": false
@@ -74,8 +74,8 @@
     ],
     "resolutionNote": null,
     "satisfaction": null,
-    "createdAt": "2026-11-26T12:05:41Z",
-    "updatedAt": "2026-11-26T14:05:41Z",
+    "createdAt": "2026-12-06T11:38:36Z",
+    "updatedAt": "2026-12-06T13:38:36Z",
     "closedAt": null,
     "seeded": true
   },
@@ -95,7 +95,7 @@
     "slaBreached": false,
     "replies": [
       {
-        "at": "2026-11-25T08:05:41Z",
+        "at": "2026-12-05T07:38:36Z",
         "byUserId": null,
         "body": "Thanks — we're looking into this and will update you shortly.",
         "internal": false
@@ -103,8 +103,8 @@
     ],
     "resolutionNote": "Resolved.",
     "satisfaction": null,
-    "createdAt": "2026-11-25T06:05:41Z",
-    "updatedAt": "2026-11-25T08:05:41Z",
+    "createdAt": "2026-12-05T05:38:36Z",
+    "updatedAt": "2026-12-05T07:38:36Z",
     "closedAt": null,
     "seeded": true
   },
@@ -124,7 +124,7 @@
     "slaBreached": false,
     "replies": [
       {
-        "at": "2026-11-20T18:05:41Z",
+        "at": "2026-11-30T17:38:36Z",
         "byUserId": null,
         "body": "Thanks — we're looking into this and will update you shortly.",
         "internal": false
@@ -132,9 +132,9 @@
     ],
     "resolutionNote": "Resolved.",
     "satisfaction": 4,
-    "createdAt": "2026-11-20T16:05:41Z",
-    "updatedAt": "2026-11-20T18:05:41Z",
-    "closedAt": "2026-11-22T08:05:41Z",
+    "createdAt": "2026-11-30T15:38:36Z",
+    "updatedAt": "2026-11-30T17:38:36Z",
+    "closedAt": "2026-12-02T07:38:36Z",
     "seeded": true
   },
   {
@@ -154,8 +154,8 @@
     "replies": [],
     "resolutionNote": null,
     "satisfaction": null,
-    "createdAt": "2026-11-27T05:05:41Z",
-    "updatedAt": "2026-11-27T07:05:41Z",
+    "createdAt": "2026-12-07T04:38:36Z",
+    "updatedAt": "2026-12-07T06:38:36Z",
     "closedAt": null,
     "seeded": true
   }

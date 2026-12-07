@@ -5,8 +5,8 @@
     "customerId": "CUS-1008",
     "organisationId": "ORG-SAVANNA",
     "intimatedBy": "USR-001",
-    "intimatedAt": "2026-11-23T04:05:41Z",
-    "incidentDate": "2026-11-22",
+    "intimatedAt": "2026-12-03T03:38:36Z",
+    "incidentDate": "2026-12-02",
     "incidentTime": "13:40",
     "incidentLocation": "Waiyaki Way, Westlands",
     "description": "Side-swiped by a matatu while changing lanes; nearside doors scratched and dented.",
@@ -55,13 +55,13 @@
     "duplicateFlag": false,
     "fraudReferral": false,
     "sla": {
-      "startedAt": "2026-11-23T04:05:41Z",
+      "startedAt": "2026-12-03T03:38:36Z",
       "targetHours": 72,
       "breached": false
     },
     "timeline": [
       {
-        "at": "2026-11-23T04:05:41Z",
+        "at": "2026-12-03T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "claim_intimated",
@@ -69,7 +69,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-23T04:17:41Z",
+        "at": "2026-12-03T03:50:36Z",
         "actor": null,
         "actorRole": "system",
         "event": "claim_registered",
@@ -77,7 +77,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-23T06:05:41Z",
+        "at": "2026-12-03T05:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "documents_requested",
@@ -90,8 +90,8 @@
       }
     ],
     "seeded": true,
-    "createdAt": "2026-11-23T04:05:41Z",
-    "updatedAt": "2026-11-23T06:05:41Z"
+    "createdAt": "2026-12-03T03:38:36Z",
+    "updatedAt": "2026-12-03T05:38:36Z"
   },
   {
     "id": "CLM-26-00868",
@@ -99,8 +99,8 @@
     "customerId": "CUS-1003",
     "organisationId": "ORG-SAVANNA",
     "intimatedBy": "USR-001",
-    "intimatedAt": "2026-11-16T04:05:41Z",
-    "incidentDate": "2026-11-15",
+    "intimatedAt": "2026-11-26T03:38:36Z",
+    "incidentDate": "2026-11-25",
     "incidentTime": "20:40",
     "incidentLocation": "Ngong Road, Nairobi",
     "description": "Rear-ended at a junction; rear bumper and tailgate damaged.",
@@ -150,13 +150,13 @@
     "duplicateFlag": false,
     "fraudReferral": false,
     "sla": {
-      "startedAt": "2026-11-16T04:05:41Z",
+      "startedAt": "2026-11-26T03:38:36Z",
       "targetHours": 72,
       "breached": false
     },
     "timeline": [
       {
-        "at": "2026-11-16T04:05:41Z",
+        "at": "2026-11-26T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "claim_intimated",
@@ -164,7 +164,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-16T04:17:41Z",
+        "at": "2026-11-26T03:50:36Z",
         "actor": null,
         "actorRole": "system",
         "event": "claim_registered",
@@ -172,7 +172,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-17T04:05:41Z",
+        "at": "2026-11-27T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "assessment_started",
@@ -181,8 +181,8 @@
       }
     ],
     "seeded": true,
-    "createdAt": "2026-11-16T04:05:41Z",
-    "updatedAt": "2026-11-17T04:05:41Z"
+    "createdAt": "2026-11-26T03:38:36Z",
+    "updatedAt": "2026-11-27T03:38:36Z"
   },
   {
     "id": "CLM-26-00869",
@@ -190,8 +190,8 @@
     "customerId": "CUS-1005",
     "organisationId": "ORG-SAVANNA",
     "intimatedBy": "USR-001",
-    "intimatedAt": "2026-11-03T04:05:41Z",
-    "incidentDate": "2026-11-02",
+    "intimatedAt": "2026-11-13T03:38:36Z",
+    "incidentDate": "2026-11-12",
     "incidentTime": "10:20",
     "incidentLocation": "Nakuru–Eldoret highway",
     "description": "Windscreen cracked by a stone thrown up by a lorry.",
@@ -288,10 +288,10 @@
         "MP-EXC-01",
         "MP-EXC-02"
       ],
-      "computedAt": "2026-11-27T08:05:52Z",
+      "computedAt": "2026-12-07T07:38:41Z",
       "currency": "INR",
       "approvedBy": "USR-003",
-      "approvedAt": "2026-11-07T04:05:41Z",
+      "approvedAt": "2026-11-17T03:38:36Z",
       "paymentId": null,
       "paidAt": null,
       "paymentRef": null
@@ -299,13 +299,13 @@
     "duplicateFlag": false,
     "fraudReferral": false,
     "sla": {
-      "startedAt": "2026-11-03T04:05:41Z",
+      "startedAt": "2026-11-13T03:38:36Z",
       "targetHours": 72,
       "breached": false
     },
     "timeline": [
       {
-        "at": "2026-11-03T04:05:41Z",
+        "at": "2026-11-13T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "claim_intimated",
@@ -313,7 +313,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-03T04:17:41Z",
+        "at": "2026-11-13T03:50:36Z",
         "actor": null,
         "actorRole": "system",
         "event": "claim_registered",
@@ -321,7 +321,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-04T04:05:41Z",
+        "at": "2026-11-14T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "assessment_started",
@@ -329,7 +329,7 @@
         "meta": {}
       },
       {
-        "at": "2026-11-07T04:05:41Z",
+        "at": "2026-11-17T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "claim_approved",
@@ -340,8 +340,8 @@
       }
     ],
     "seeded": true,
-    "createdAt": "2026-11-03T04:05:41Z",
-    "updatedAt": "2026-11-07T04:05:41Z"
+    "createdAt": "2026-11-13T03:38:36Z",
+    "updatedAt": "2026-11-17T03:38:36Z"
   },
   {
     "id": "CLM-26-00870",
@@ -349,8 +349,8 @@
     "customerId": "CUS-1004",
     "organisationId": "ORG-SAVANNA",
     "intimatedBy": "USR-001",
-    "intimatedAt": "2026-09-29T04:05:41Z",
-    "incidentDate": "2026-09-28",
+    "intimatedAt": "2026-10-09T03:38:36Z",
+    "incidentDate": "2026-10-08",
     "incidentTime": "07:20",
     "incidentLocation": "Links Road, Nyali",
     "description": "Hit a kerb avoiding a cyclist; front suspension and wheel damaged.",
@@ -458,24 +458,24 @@
         "MP-EXC-01",
         "MP-EXC-02"
       ],
-      "computedAt": "2026-11-27T08:05:52Z",
+      "computedAt": "2026-12-07T07:38:41Z",
       "currency": "INR",
       "approvedBy": "USR-003",
-      "approvedAt": "2026-10-03T04:05:41Z",
+      "approvedAt": "2026-10-13T03:38:36Z",
       "paymentId": null,
-      "paidAt": "2026-10-08T04:05:41Z",
+      "paidAt": "2026-10-18T03:38:36Z",
       "paymentRef": "EFT-APA-780204"
     },
     "duplicateFlag": false,
     "fraudReferral": false,
     "sla": {
-      "startedAt": "2026-09-29T04:05:41Z",
+      "startedAt": "2026-10-09T03:38:36Z",
       "targetHours": 72,
       "breached": false
     },
     "timeline": [
       {
-        "at": "2026-09-29T04:05:41Z",
+        "at": "2026-10-09T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "claim_intimated",
@@ -483,7 +483,7 @@
         "meta": {}
       },
       {
-        "at": "2026-09-29T04:17:41Z",
+        "at": "2026-10-09T03:50:36Z",
         "actor": null,
         "actorRole": "system",
         "event": "claim_registered",
@@ -491,7 +491,7 @@
         "meta": {}
       },
       {
-        "at": "2026-09-30T04:05:41Z",
+        "at": "2026-10-10T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "assessment_started",
@@ -499,7 +499,7 @@
         "meta": {}
       },
       {
-        "at": "2026-10-03T04:05:41Z",
+        "at": "2026-10-13T03:38:36Z",
         "actor": "USR-001",
         "actorRole": "broker",
         "event": "claim_approved",
@@ -509,7 +509,7 @@
         }
       },
       {
-        "at": "2026-10-08T04:05:41Z",
+        "at": "2026-10-18T03:38:36Z",
         "actor": null,
         "actorRole": "system",
         "event": "claim_settled",
@@ -518,7 +518,7 @@
       }
     ],
     "seeded": true,
-    "createdAt": "2026-09-29T04:05:41Z",
-    "updatedAt": "2026-10-08T04:05:41Z"
+    "createdAt": "2026-10-09T03:38:36Z",
+    "updatedAt": "2026-10-18T03:38:36Z"
   }
 ]

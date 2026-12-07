@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "id": "761139b76f766e1527b3931365f9576661d50f62322bb5a5",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:07Z",
+    "expiresAt": "2026-12-07T21:16:07Z",
+    "updatedAt": "2026-12-07T09:16:07Z"
+  },
+  {
+    "id": "bad86182a050a35ef7e1e2569326dd64b41e2097b30b5e2e",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:10Z",
+    "expiresAt": "2026-12-07T21:16:10Z",
+    "updatedAt": "2026-12-07T09:16:10Z"
+  },
+  {
+    "id": "a3ecafa45ef4c444cd75999fce4c6788ad7cc857222e6fba",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:25Z",
+    "expiresAt": "2026-12-07T21:16:25Z",
+    "updatedAt": "2026-12-07T09:16:25Z"
+  },
+  {
+    "id": "c0d34730168bccdd211d9cfc4e353c3a5e9a395b63a1dfbd",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:26Z",
+    "expiresAt": "2026-12-07T21:16:26Z",
+    "updatedAt": "2026-12-07T09:16:26Z"
+  },
+  {
+    "id": "d63b2eedf9ed50964ee57fe612d7a4b3191a283b4d5d0d41",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:42Z",
+    "expiresAt": "2026-12-07T21:16:42Z",
+    "updatedAt": "2026-12-07T09:16:42Z"
+  },
+  {
+    "id": "d3cfa6f073a4ac62c611357d4e61483a9e49f8dc13887807",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:43Z",
+    "expiresAt": "2026-12-07T21:16:43Z",
+    "updatedAt": "2026-12-07T09:16:43Z"
+  },
+  {
+    "id": "fa3b27c23c740a7a5268c13c6c0a3de4fb097a9f970134fc",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:44Z",
+    "expiresAt": "2026-12-07T21:16:44Z",
+    "updatedAt": "2026-12-07T09:16:44Z"
+  },
+  {
+    "id": "3b5aa0851595cde69755e767f8e5938fe275067367d0d9a4",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:45Z",
+    "expiresAt": "2026-12-07T21:16:45Z",
+    "updatedAt": "2026-12-07T09:16:45Z"
+  },
+  {
+    "id": "f94974a0d4922235398049a5fb469b429365982887f8ba57",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:48Z",
+    "expiresAt": "2026-12-07T21:16:48Z",
+    "updatedAt": "2026-12-07T09:16:48Z"
+  },
+  {
+    "id": "8d15fc62f90c55a3caff2c2e51f6821795e66b59075de484",
+    "userId": "USR-001",
+    "createdAt": "2026-12-07T09:16:49Z",
+    "expiresAt": "2026-12-07T21:16:49Z",
+    "updatedAt": "2026-12-07T09:16:49Z"
+  },
+  {
+    "id": "d88e5baa268383e0cd4774dd3af0ee6661ccb3460fb36137",
+    "userId": "USR-004",
+    "createdAt": "2026-12-07T10:05:43Z",
+    "expiresAt": "2026-12-07T22:05:43Z",
+    "updatedAt": "2026-12-07T10:05:43Z"
+  }
+]

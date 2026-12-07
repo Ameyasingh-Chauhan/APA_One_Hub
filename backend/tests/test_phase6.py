@@ -46,6 +46,10 @@ def _post(c: TestClient, h: Headers, url: str, body: dict | None = None):
 
 
 def _decide(c: TestClient, h: Headers, case: str, stage: int, decision: str, **kw):
+    if decision == "approve" and stage == 3:
+        c.post(f"/api/cases/{case}/proposal/review", headers=h)     # the broker reviews the completed form first
+    if decision == "approve" and stage == 4:
+        c.post(f"/api/cases/{case}/quotes/generate", headers=h)     # the underwriter generates the quotes first
     return c.post(f"/api/cases/{case}/gates/{stage}/decision", json={"decision": decision, **kw}, headers=h)
 
 
@@ -128,7 +132,7 @@ def test_the_model_may_not_write_a_figure_but_may_write_a_token() -> None:
          "claimsProcedure": "x", "statutoryNotice": "x", "intermediaryNotice": "x"}
     wd.check_no_figures(w, wd.MOTOR_TOKENS)
     with pytest.raises(RationaleError, match="literal number"):
-        wd.check_no_figures({**w, "preamble": "The sum insured is KES 1,850,000."}, wd.MOTOR_TOKENS)
+        wd.check_no_figures({**w, "preamble": "The sum insured is Rs. 18,50,000."}, wd.MOTOR_TOKENS)
     with pytest.raises(RationaleError, match="literal number"):
         wd.check_no_figures({**w, "clauses": [{"title": "Cover", "body": "Within 30 days of the loss"}]}, wd.MOTOR_TOKENS)
     with pytest.raises(RationaleError, match="not on the permitted list"):
@@ -187,7 +191,7 @@ def test_gate_six_edit_regenerate_and_issue(client: TestClient, broker: Headers,
     pol = client.get(f"/api/cases/{cid}/policy", headers=underwriter).json()["data"]
     mod = f"/api/cases/{cid}/gates/6/modify"
     # the wording editor: a figure is refused, a token is welcome, and a reason is mandatory
-    r = client.post(mod, json={"changes": [{"path": "preamble", "after": "The sum is KES 5,000,000.", "reason": "Clarify"}]}, headers=underwriter)
+    r = client.post(mod, json={"changes": [{"path": "preamble", "after": "The sum is Rs. 50,00,000.", "reason": "Clarify"}]}, headers=underwriter)
     assert r.status_code == 422 and r.json()["error"]["code"] == "WORDING_REFUSED"
     r = client.post(mod, json={"changes": [{"path": "preamble", "after": "In consideration of {{INSURED_NAME}}'s premium, the Company agrees to indemnify.", "reason": ""}]}, headers=underwriter)
     assert r.status_code == 422 and r.json()["error"]["code"] == "REASON_REQUIRED"

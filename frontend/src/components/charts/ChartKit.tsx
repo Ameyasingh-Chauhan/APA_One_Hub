@@ -7,19 +7,19 @@ import { Bar, BarChart, CartesianGrid, Cell, LabelList, Line, LineChart, Pie, Pi
   type TooltipProps } from 'recharts';
 import { AlertTriangle, CheckCircle2, Table2, BarChart3, X, XOctagon } from 'lucide-react';
 import { cn } from '@/lib/cn';
-import { formatKES, formatKESCompact, formatTime } from '@/lib/format';
+import { formatINR, formatINRCompact, formatTime } from '@/lib/format';
 import { anime, prefersReducedMotion } from '@/lib/motion';
 import { useChartTheme } from '@/theme/ThemeProvider';
 
-export type Fmt = 'count' | 'hours' | 'pct' | 'kes' | 'kesCompact';
+export type Fmt = 'count' | 'hours' | 'pct' | 'inr' | 'inrCompact';
 
 export function fmt(v: number | null | undefined, f: Fmt = 'count'): string {
   if (v === null || v === undefined || Number.isNaN(v)) return '—';
   if (f === 'pct') return `${Math.round(v * 100)}%`;
   if (f === 'hours') return v >= 48 ? `${(v / 24).toFixed(1)} d` : `${Math.round(v)} h`;
-  if (f === 'kes') return formatKES(v);
-  if (f === 'kesCompact') return formatKESCompact(v);
-  return Math.round(v).toLocaleString('en-KE');
+  if (f === 'inr') return formatINR(v);
+  if (f === 'inrCompact') return formatINRCompact(v);
+  return Math.round(v).toLocaleString('en-IN');
 }
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -114,13 +114,13 @@ export function WeeklyColumns({ data, dataKey, name, format = 'count', color = 1
         <BarChart data={data} margin={{ top: 18, right: 4, bottom: 0, left: -18 }} barCategoryGap="22%">
           <CartesianGrid vertical={false} stroke={c.chartGrid} />
           <XAxis dataKey="week" tickFormatter={weekLabel} interval="preserveStartEnd" minTickGap={18} {...axisProps(c)} />
-          <YAxis allowDecimals={false} tickFormatter={(v: number) => (format.startsWith('kes') ? fmt(v, 'kesCompact') : fmt(v, format))} width={format.startsWith('kes') ? 58 : 46} {...axisProps(c)} axisLine={false} />
+          <YAxis allowDecimals={false} tickFormatter={(v: number) => (format.startsWith('inr') ? fmt(v, 'inrCompact') : fmt(v, format))} width={format.startsWith('inr') ? 58 : 46} {...axisProps(c)} axisLine={false} />
           <Tooltip cursor={{ fill: c.chartGrid, opacity: 0.5 }} content={<ChartTip format={format} labelFormat={(l) => `Week of ${weekLabel(l)}`} />} />
           <Bar dataKey={dataKey} name={name} maxBarSize={24} radius={[4, 4, 0, 0]} isAnimationActive={!prefersReducedMotion()} animationDuration={600}
             onClick={(d: { payload?: { week?: string } }) => onSelect?.(d.payload?.week === selected ? null : d.payload?.week ?? null)} cursor={onSelect ? 'pointer' : undefined}>
             {data.map((row, i) => <Cell key={i} fill={fill} fillOpacity={selected && row.week !== selected ? 0.3 : 1} />)}
             <LabelList dataKey={dataKey} position="top" content={(p: { index?: number; x?: number | string; y?: number | string; width?: number | string; value?: number | string }) =>
-              p.index === last ? <text x={Number(p.x) + Number(p.width) / 2} y={Number(p.y) - 6} textAnchor="middle" fontSize={11} fontWeight={600} fill={c.fg}>{fmt(Number(p.value), format === 'kes' ? 'kesCompact' : format)}</text> : null} />
+              p.index === last ? <text x={Number(p.x) + Number(p.width) / 2} y={Number(p.y) - 6} textAnchor="middle" fontSize={11} fontWeight={600} fill={c.fg}>{fmt(Number(p.value), format === 'inr' ? 'inrCompact' : format)}</text> : null} />
           </Bar>
         </BarChart>
       </ResponsiveContainer>
@@ -177,7 +177,7 @@ export function StackedWeekly({ data, series, format = 'count', selected, onSele
           <BarChart data={data} margin={{ top: 8, right: 4, bottom: 0, left: -18 }} barCategoryGap="22%">
             <CartesianGrid vertical={false} stroke={c.chartGrid} />
             <XAxis dataKey="week" tickFormatter={weekLabel} interval="preserveStartEnd" minTickGap={18} {...axisProps(c)} />
-            <YAxis allowDecimals={false} tickFormatter={(v: number) => (format.startsWith('kes') ? fmt(v, 'kesCompact') : fmt(v, format))} width={format.startsWith('kes') ? 58 : 46} {...axisProps(c)} axisLine={false} />
+            <YAxis allowDecimals={false} tickFormatter={(v: number) => (format.startsWith('inr') ? fmt(v, 'inrCompact') : fmt(v, format))} width={format.startsWith('inr') ? 58 : 46} {...axisProps(c)} axisLine={false} />
             <Tooltip cursor={{ fill: c.chartGrid, opacity: 0.5 }} content={<ChartTip format={format} labelFormat={tipHead} />} />
             {series.map((s, i) => (
               <Bar key={s.key} dataKey={s.key} name={s.label} stackId="s" maxBarSize={24} fill={fillOf(s)} stroke={c.surface} strokeWidth={1}
@@ -233,7 +233,7 @@ export function Funnel({ stages, selected, onSelect }: {
               <span className="truncate text-small text-fg">{s.label}</span>
               <span className="flex items-center gap-2">
                 <span data-bar className="block h-6 origin-left rounded-[4px]" style={{ width: `${w}%`, background: c.seq[Math.min(i, c.seq.length - 1)] }} />
-                <span className="shrink-0 text-small font-semibold text-fg">{s.count.toLocaleString('en-KE')}</span>
+                <span className="shrink-0 text-small font-semibold text-fg">{s.count.toLocaleString('en-IN')}</span>
               </span>
             </button>
             {next && next.conversion !== null && (
@@ -274,7 +274,7 @@ export function Donut({ items, valueKey = 'count', format = 'count', selected, o
           </PieChart>
         </ResponsiveContainer>
         <div className="pointer-events-none absolute inset-0 grid place-items-center text-center">
-          <div><p className="text-h2 font-semibold text-fg">{fmt(total, format === 'kes' ? 'kesCompact' : format)}</p><p className="text-[11px] text-fg-subtle">{centerLabel}</p></div>
+          <div><p className="text-h2 font-semibold text-fg">{fmt(total, format === 'inr' ? 'inrCompact' : format)}</p><p className="text-[11px] text-fg-subtle">{centerLabel}</p></div>
         </div>
       </div>
       <ul className="w-full min-w-0 space-y-1">
@@ -284,7 +284,7 @@ export function Donut({ items, valueKey = 'count', format = 'count', selected, o
               className={cn('flex w-full items-center gap-2 rounded-input px-2 py-1.5 text-left text-small hover:bg-surface-2 disabled:cursor-default disabled:hover:bg-transparent', selected && selected !== d.key && 'opacity-50')}>
               <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-[3px]" style={{ background: color(i) }} />
               <span className="min-w-0 flex-1 truncate text-fg">{d.label}</span>
-              <span className="font-semibold text-fg">{fmt(d[valueKey] ?? 0, format === 'kes' ? 'kesCompact' : format)}</span>
+              <span className="font-semibold text-fg">{fmt(d[valueKey] ?? 0, format === 'inr' ? 'inrCompact' : format)}</span>
               <span className="w-10 text-right text-caption text-fg-subtle">{total ? Math.round(((d[valueKey] ?? 0) / total) * 100) : 0}%</span>
             </button>
           </li>
@@ -336,7 +336,7 @@ export function HBars({ items, format = 'pct', secondary, color = 1, height }: {
   return (
     <div style={{ height: height ?? Math.max(120, data.length * 36 + 16) }} role="img" aria-label={data.map((d) => `${d.label} ${fmt(d.value, format)}`).join(', ')}>
       <ResponsiveContainer width="100%" height="100%">
-        <BarChart data={data} layout="vertical" margin={{ top: 0, right: format.startsWith('kes') ? 84 : 48, bottom: 0, left: 0 }} barCategoryGap="28%">
+        <BarChart data={data} layout="vertical" margin={{ top: 0, right: format.startsWith('inr') ? 84 : 48, bottom: 0, left: 0 }} barCategoryGap="28%">
           <XAxis type="number" hide domain={[0, format === 'pct' ? 1 : 'dataMax']} />
           <YAxis type="category" dataKey="label" width={150} tick={{ fill: c.fg, fontSize: 12 }} tickLine={false} axisLine={false} />
           <Tooltip cursor={{ fill: c.chartGrid, opacity: 0.5 }} content={({ active, payload }) => active && payload?.length ? (
@@ -345,7 +345,7 @@ export function HBars({ items, format = 'pct', secondary, color = 1, height }: {
               {payload[0]?.payload?.extra && <p className="text-fg-subtle">{secondary}: {String(payload[0].payload.extra)}</p>}
             </div>) : null} />
           <Bar dataKey="value" fill={c.series[color - 1]} maxBarSize={18} radius={[0, 4, 4, 0]} isAnimationActive={!prefersReducedMotion()} animationDuration={600}>
-            <LabelList dataKey="value" position="right" formatter={(v: number) => fmt(v, format === 'kes' ? 'kesCompact' : format)} style={{ fill: c.fg, fontSize: 11, fontWeight: 600 }} />
+            <LabelList dataKey="value" position="right" formatter={(v: number) => fmt(v, format === 'inr' ? 'inrCompact' : format)} style={{ fill: c.fg, fontSize: 11, fontWeight: 600 }} />
           </Bar>
         </BarChart>
       </ResponsiveContainer>

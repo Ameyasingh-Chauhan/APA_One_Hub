@@ -5,7 +5,7 @@ import { Download, FileSpreadsheet, FileText, Play } from 'lucide-react';
 import { Button, Card, EmptyState, Skeleton, Table } from '@/components/ui';
 import { ApiError } from '@/lib/api';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { downloadPdf } from '@/lib/receipt';
 import type { ReportResult } from '@/lib/reportTypes';
 import { useApi } from '@/lib/useApi';
@@ -23,11 +23,11 @@ const STATUS_OPTIONS: Record<string, { id: string; label: string }[]> = {
 
 function cell(key: string, v: unknown): string {
   if (v === null || v === undefined || v === '') return '—';
-  if (MONEY.has(key) && typeof v === 'number') return formatKES(v);
+  if (MONEY.has(key) && typeof v === 'number') return formatINR(v);
   if (DATES.has(key) && typeof v === 'string') return formatDate(v);
   if (HOURS.has(key) && typeof v === 'number') return v >= 48 ? `${(v / 24).toFixed(1)} d` : `${Math.round(v)} h`;
   if (key === 'product') return v === 'LIFE' ? 'Life' : v === 'MOTOR_PRIVATE' ? 'Motor' : String(v);
-  if (typeof v === 'number') return v.toLocaleString('en-KE');
+  if (typeof v === 'number') return v.toLocaleString('en-IN');
   return String(v).replace(/_/g, ' ');
 }
 
@@ -90,7 +90,7 @@ export function ReportsTab() {
         )}
 
         <Card padded={false} title={r?.title ?? cat.data?.find((c) => c.key === kind)?.title ?? 'Report'}
-          subtitle={r ? `${r.count.toLocaleString('en-KE')} row${r.count === 1 ? '' : 's'}` : 'Running…'}
+          subtitle={r ? `${r.count.toLocaleString('en-IN')} row${r.count === 1 ? '' : 's'}` : 'Running…'}
           actions={
             <div className="flex flex-wrap gap-2">
               <Button size="sm" variant="ghost" leftIcon={<Play size={14} />} onClick={() => void rep.refetch()} loading={rep.loading && !!r}>Run again</Button>

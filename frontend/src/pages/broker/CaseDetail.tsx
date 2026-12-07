@@ -17,18 +17,21 @@ import { HitlGate, type ModifySpec } from '@/components/hitl/HitlGate';
 import { ProcessRunner } from '@/components/process/ProcessRunner';
 import { FieldPanel } from '@/components/review/FieldPanel';
 import { OcrReview } from '@/components/review/OcrReview';
+import { ProposalPanel } from '@/components/proposal/ProposalPanel';
 import { Badge, Button, Card, ConfidenceChip, CopyRef, EmptyState, Skeleton, StatusPill, TabPanel, Tabs, Timeline, type TimelineItem } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { CaseDetailData, DocRecord, Primitive, StartedRun } from '@/lib/caseTypes';
 import type { GateResult, GatesView } from '@/lib/gateTypes';
 import { CATEGORY_LABEL, docLabel } from '@/lib/docs';
-import { formatDate, formatKES, formatRelative, humanize } from '@/lib/format';
+import { formatDate, formatINR, formatRelative, humanize } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import { useApi } from '@/lib/useApi';
 import { toast } from '@/store/toast';
 
-const BASE_TABS = [{ id: 'overview', label: 'Overview' }, { id: 'review', label: 'Review' }, { id: 'quote', label: 'Quote' }, { id: 'documents', label: 'Documents' },
-  { id: 'messages', label: 'Messages' }, { id: 'activity', label: 'Activity' }];
+const BASE_TABS = [{ id: 'overview', label: 'Overview' }, { id: 'review', label: 'Review' }, { id: 'proposal', label: 'Proposal form' }, { id: 'quote', label: 'Quote' },
+  { id: 'documents', label: 'Documents' }, { id: 'messages', label: 'Messages' }, { id: 'activity', label: 'Activity' }];
+// Before the proposal stage there is no proposal form to show.
+const PRE_PROPOSAL = ['draft', 'submitted_to_broker', 'extracting', 'ocr_review', 'awaiting_customer_docs'];
 const QUOTING = ['quote_review', 'awaiting_customer_quote', 'pushing_to_core', 'core_error', 'generating_policy'];
 // Statuses in which the extracted data is being checked (and may be changed).
 const REVIEWING = ['ocr_review', 'proposal_review'];
@@ -42,8 +45,10 @@ export default function CaseDetail() {
   const gatesApi = useApi<GatesView>(id ? `/cases/${encodeURIComponent(id)}/gates` : null);
   const asked = params.get('tab') === 'data' ? 'review' : params.get('tab');
   // While the data is being checked, that is the tab to be on.
-  const TABS = BASE_TABS.filter((t) => t.id !== 'quote' || (detail.data?.quotes.length ?? 0) > 0);
+  const TABS = BASE_TABS.filter((t) => (t.id !== 'quote' || (detail.data?.quotes.length ?? 0) > 0)
+    && (t.id !== 'proposal' || (!!detail.data?.extraction && !PRE_PROPOSAL.includes(detail.data.case.status))));
   const tab = TABS.some((t) => t.id === asked) ? (asked as string)
+    : detail.data?.case.status === 'proposal_review' && detail.data.extraction ? 'proposal'
     : detail.data && REVIEWING.includes(detail.data.case.status) && detail.data.extraction ? 'review'
       : detail.data && QUOTING.includes(detail.data.case.status) && detail.data.quotes.length > 0 ? 'quote' : 'overview';
   const [thread, setThread] = useState<'customer' | 'insurer'>('customer');
@@ -162,7 +167,7 @@ export default function CaseDetail() {
               <dl className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
                 {((c.product === 'LIFE'
                   ? [['Life assured', d.customer.fullName], ['KRA PIN', d.customer.kraPin], ['Phone', d.customer.phone], ['National ID', d.customer.nationalId],
-                    ['Plan', c.life?.planType ? humanize(String(c.life.planType)) : null], ['Sum assured', c.life?.sumAssured ? formatKES(Number(c.life.sumAssured)) : null],
+                    ['Plan', c.life?.planType ? humanize(String(c.life.planType)) : null], ['Sum assured', c.life?.sumAssured ? formatINR(Number(c.life.sumAssured)) : null],
                     ['Term (years)', c.life?.termYears ?? null], ['Premium frequency', c.life?.premiumFrequency ? humanize(String(c.life.premiumFrequency)) : null]]
                   : [['Insured', d.customer.fullName], ['KRA PIN', d.customer.kraPin], ['Phone', d.customer.phone], ['Registration', c.vehicle.registrationNo],
                     ['Vehicle', [c.vehicle.make, c.vehicle.model].filter(Boolean).join(' ') || null], ['Year', c.vehicle.yearOfManufacture], ['Chassis', c.vehicle.chassisNo], ['Engine', c.vehicle.engineNo]]
@@ -174,7 +179,7 @@ export default function CaseDetail() {
             <Card title="Cover requested">
               <dl className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
                 <div><dt className="text-caption text-fg-subtle">Cover</dt><dd>{c.requestedCover.type ? humanize(c.requestedCover.type) : '—'}</dd></div>
-                <div><dt className="text-caption text-fg-subtle">Sum insured</dt><dd className="tabular">{c.requestedCover.sumInsured ? formatKES(c.requestedCover.sumInsured) : '—'}</dd></div>
+                <div><dt className="text-caption text-fg-subtle">Sum insured</dt><dd className="tabular">{c.requestedCover.sumInsured ? formatINR(c.requestedCover.sumInsured) : '—'}</dd></div>
                 <div><dt className="text-caption text-fg-subtle">Period</dt><dd>{c.requestedCover.periodFrom ? `${formatDate(c.requestedCover.periodFrom)} to ${formatDate(c.requestedCover.periodTo)}` : '—'}</dd></div>
                 <div><dt className="text-caption text-fg-subtle">Extras</dt><dd>{c.requestedCover.extras.length ? c.requestedCover.extras.map(humanize).join(', ') : 'None'}</dd></div>
               </dl>
@@ -272,6 +277,11 @@ export default function CaseDetail() {
         )}
       </TabPanel>
 
+      <TabPanel id="proposal" value={tab}>
+        {tab === 'proposal' && <ProposalPanel caseId={c.id} mode="broker" onChanged={() => void refetch()}
+          onViewDoc={(docId) => { const doc = d.documents.find((x) => x.id === docId); if (doc) setViewing(doc); }} />}
+      </TabPanel>
+
       <TabPanel id="quote" value={tab}><QuoteTab data={d} onChanged={() => void refetch()} /></TabPanel>
 
       <TabPanel id="messages" value={tab}>
@@ -342,7 +352,15 @@ function GateSection({ d, view, onDecided, onChanged }: { d: CaseDetailData; vie
       return { title: 'Ask for a different cover', label: 'Change the cover', render: (close) => <RequoteChanges d={d} onChanged={onChanged} onDone={close} /> };
     }
     if (!ex) return undefined;
-    return { title: stage === 2 ? 'Correct the extracted data' : 'Edit the proposal', label: 'Modify', render: (close) => (
+    if (stage === 3) {
+      return { title: 'Edit the proposal form', label: 'Edit the proposal', render: (close) => (
+        <div className="space-y-4">
+          <ProposalPanel caseId={d.case.id} mode="broker" compact onChanged={onChanged} />
+          <Button onClick={close}>Done</Button>
+        </div>
+      ) };
+    }
+    return { title: 'Correct the extracted data', label: 'Modify', render: (close) => (
       <div className="flex h-[74vh] flex-col gap-3">
         <div className="min-h-0 flex-1">
           <FieldPanel caseId={d.case.id} extraction={ex} validation={d.case.validation} missing={d.missingFields} docs={d.documents.filter((x) => !x.superseded)}
@@ -359,9 +377,15 @@ function GateSection({ d, view, onDecided, onChanged }: { d: CaseDetailData; vie
     <section aria-label="Decision" className="mt-6 space-y-3">
       {current && (
         <HitlGate caseId={d.case.id} gate={current} requestable={requestable} onDecided={onDecided} onChanged={onChanged}
-          summary={current.stage <= 3 ? <GateSummary data={d} stage={current.stage as 1 | 2 | 3} /> : current.stage === 5 ? <QuoteGateSummary d={d} /> : undefined}
+          summary={current.stage === 3 ? (
+            <div className="space-y-3">
+              <GateSummary data={d} stage={3} />
+              <p className="text-small text-fg-muted">Complete the <button type="button" className="font-semibold text-primary-text underline" onClick={() => setParams({ tab: 'proposal' }, { replace: true })}>proposal form</button>, review it, then submit it. The underwriter gets the reviewed form with the documents and the verified data.</p>
+            </div>
+          ) : current.stage <= 2 ? <GateSummary data={d} stage={current.stage as 1 | 2} /> : current.stage === 5 ? <QuoteGateSummary d={d} /> : undefined}
           modify={modify(current.stage)} readOnlyNote={current.stage === 4 ? `The underwriter ${view.assignedUnderwriterName ? `(${view.assignedUnderwriterName}) ` : ''}is deciding on this proposal.` : current.stage === 5 && current.phase === 'customer' ? 'The quote has been sent. It is the customer\'s decision now.' : undefined}
           {...(current.stage === 3 ? {
+            approveLabel: 'Submit to the underwriter',
             rejectOptions: [
               { id: 'return', label: 'Back to OCR review', hint: 'Fix the extracted data yourself, then come back to the proposal.', confirm: 'Send back to OCR review' },
               { id: 'ask_customer', label: 'Ask the customer', hint: 'For a document or a detail (e.g. the year of manufacture). They can upload or simply answer.', confirm: 'Send the request to the customer' },
@@ -391,8 +415,8 @@ function QuoteGateSummary({ d }: { d: CaseDetailData }) {
   if (!q) return <p className="text-small text-fg-muted">The quote is not ready yet.</p>;
   const rec = q.options.find((o) => o.recommended) ?? q.options[0];
   return (
-    <p className="text-small text-fg-muted">The insurer has priced {q.options.length} options{q.amended ? ', with amended terms' : ''}. The recommended one is <strong className="text-fg">{rec ? formatKES(rec.breakdown.totalPayable) : '—'}</strong>
-      {rec?.breakdown.instalment && rec.breakdown.instalment.periodsPerYear > 1 ? `, or ${formatKES(rec.breakdown.instalment.amount)} ${rec.breakdown.instalment.frequency.replace('_', '-')}` : ''}. It is valid until {formatDate(q.validUntil)}.</p>
+    <p className="text-small text-fg-muted">The insurer has priced {q.options.length} options{q.amended ? ', with amended terms' : ''}. The recommended one is <strong className="text-fg">{rec ? formatINR(rec.breakdown.totalPayable) : '—'}</strong>
+      {rec?.breakdown.instalment && rec.breakdown.instalment.periodsPerYear > 1 ? `, or ${formatINR(rec.breakdown.instalment.amount)} ${rec.breakdown.instalment.frequency.replace('_', '-')}` : ''}. It is valid until {formatDate(q.validUntil)}.</p>
   );
 }
 
@@ -440,7 +464,7 @@ function RequoteChanges({ d, onChanged, onDone }: { d: CaseDetailData; onChanged
     <div className="space-y-4">
       <p className="text-small text-fg-muted">You cannot change the price. If the customer wants a different {life ? 'sum assured' : 'sum insured'}, record it here, then ask for a re-quote: the underwriter prices it again.</p>
       {error && <p role="alert" className="text-small text-danger">{error}</p>}
-      <label className="block"><span className="mb-1 block text-small font-medium text-fg">New {life ? 'sum assured' : 'sum insured'} (now {formatKES(current)})</span>
+      <label className="block"><span className="mb-1 block text-small font-medium text-fg">New {life ? 'sum assured' : 'sum insured'} (now {formatINR(current)})</span>
         <input value={value} onChange={(e) => setValue(e.target.value)} inputMode="numeric" className={field} /></label>
       <label className="block"><span className="mb-1 block text-small font-medium text-fg">Why</span><input value={reason} onChange={(e) => setReason(e.target.value)} className={field} /></label>
       <div className="flex gap-2"><Button loading={busy} disabled={!value.trim() || !reason.trim()} onClick={() => void save()}>Record the change</Button><Button variant="outline" onClick={onDone}>Cancel</Button></div>

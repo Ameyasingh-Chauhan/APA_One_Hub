@@ -19,10 +19,6 @@ export function formatINRCompact(amount: number): string {
   return formatINR(amount);
 }
 
-/** Historical names, kept so older imports still compile: they format rupees. */
-export const formatKES = formatINR;
-export const formatKESCompact = formatINRCompact;
-
 export function formatNumber(n: number): string {
   return inrFmt.format(Math.round(n));
 }

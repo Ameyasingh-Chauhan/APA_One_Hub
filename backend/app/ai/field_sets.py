@@ -467,7 +467,7 @@ def coerce(value: str | None, kind: str) -> Any:
     if kind == "bool":
         return True if v.lower() in _TRUE else False if v.lower() in _FALSE else v
     if kind in ("int", "money"):
-        digits = re.sub(r"[,\s]|kes|kshs?\.?", "", v, flags=re.I)
+        digits = re.sub(r"[,\s₹]|rs\.?|inr", "", v, flags=re.I)
         if re.fullmatch(r"-?\d+(\.\d+)?", digits):
             f = float(digits)
             return int(f) if f == int(f) else f

@@ -31,7 +31,8 @@ def test_classify_difference(cross, a, b, expected):
 
 def test_coercion_never_invents():
     assert fs.coerce("1,250,000", "money") == 1250000
-    assert fs.coerce("Kshs 138,400", "money") == 138400
+    assert fs.coerce("Rs. 1,38,400", "money") == 138400
+    assert fs.coerce("₹1,38,400", "money") == 138400
     assert fs.coerce("04/12/2026", "date") == "2026-12-04"            # DD/MM, not MM/DD
     assert fs.coerce("true", "bool") is True and fs.coerce("maybe", "bool") == "maybe"
     assert fs.coerce("not a number", "int") == "not a number" and fs.coerce("  ", "str") is None
@@ -53,7 +54,7 @@ def test_every_cross_field_has_authority_and_target():
 
 # --- rationale contract -------------------------------------------------------------------------
 def _step(**kw):
-    return {"step": 1, "claim": "c", "ruleIds": ["MP-DOC-01"], "inputs": {"si": "1250000"}, "working": "KES 1,250,000", **kw}
+    return {"step": 1, "claim": "c", "ruleIds": ["MP-DOC-01"], "inputs": {"si": "1250000"}, "working": "Rs. 12,50,000", **kw}
 
 
 def test_rationale_accepts_a_traceable_step():
@@ -71,7 +72,7 @@ def test_rationale_rejects(bad, why):
 
 
 def test_rationale_allows_small_counts_and_pack_numbers():
-    validate_rationale([_step(working="3 of the 4 documents; KES 2,000,000 threshold")],
+    validate_rationale([_step(working="3 of the 4 documents; Rs. 20,00,000 threshold")],
                        valid_rule_ids={"MP-DOC-01"}, allowed_numbers={"2000000"})
 
 

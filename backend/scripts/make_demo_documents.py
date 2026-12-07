@@ -212,7 +212,7 @@ def proposal_form(path: Path, discrepancy: bool) -> None:
     field("Chassis No:", chassis, 640, 725, 540)
     field("Engine CC:", CAR["cc"], 60, 775, 380)
     field("Seating Capacity:", CAR["seats"], 460, 775, 340)
-    field("Est. Value incl. accessories (KES):", CAR["value"], 60, 825, 760)
+    field("Est. Value incl. accessories (Rs.):", CAR["value"], 60, 825, 760)
     field("Anti-theft / tracking device:", "Tracker - Cartrack", 60, 875, 760)
     d.text((60, 935), "Overnight parking:", font=printed, fill=(70, 70, 70))
     for i, (lab, on) in enumerate((("Locked garage", True), ("Open compound", False), ("Street", False))):

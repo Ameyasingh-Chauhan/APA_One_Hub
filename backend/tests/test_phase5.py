@@ -29,6 +29,10 @@ def _post(c: TestClient, h: Headers, url: str, body: dict | None = None):
 
 
 def _decide(c: TestClient, h: Headers, case: str, stage: int, decision: str, **kw):
+    if decision == "approve" and stage == 3:
+        c.post(f"/api/cases/{case}/proposal/review", headers=h)     # the broker reviews the completed form first
+    if decision == "approve" and stage == 4:
+        c.post(f"/api/cases/{case}/quotes/generate", headers=h)     # the underwriter generates the quotes first
     return _post(c, h, f"/api/cases/{case}/gates/{stage}/decision", {"decision": decision, **kw})
 
 
@@ -169,12 +173,19 @@ def test_the_underwriter_sees_the_tariff_price_and_the_signals(client: TestClien
 
 
 def test_a_clean_acceptance_issues_the_quote_without_a_checker(client: TestClient, broker: Headers, underwriter: Headers) -> None:
+    # The quotes are generated on request first; until then gate 4 cannot be approved.
+    blocked = _post(client, underwriter, f"/api/cases/{POOL_CLEAN}/gates/4/decision", {"decision": "approve"}).json()
+    assert blocked["error"]["code"] == "GATE_BLOCKED" and "Generate the quotes first" in blocked["error"]["message"]
+    assert _post(client, broker, f"/api/cases/{POOL_CLEAN}/quotes/generate").status_code == 403
+    g = _post(client, underwriter, f"/api/cases/{POOL_CLEAN}/quotes/generate").json()["data"]["draft"]
+    assert len(g["options"]) >= 2 and g["generated"] and not g["stale"] and g["generatedByName"]
     r = _decide(client, underwriter, POOL_CLEAN, 4, "approve", comment="Standard terms")
     assert r.status_code == 200, r.text
     d = _case(client, underwriter, POOL_CLEAN)
     assert d["case"]["status"] == "quote_review" and d["case"]["gates"]["4"]["status"] == "approved"
     q = d["quotes"][-1]
     assert q["status"] == "issued" and len(q["options"]) >= 2 and q["makerChecker"]["required"] is False and q["ruleBookVersion"]
+    assert [o["breakdown"]["totalPayable"] for o in q["options"]] == [o["breakdown"]["totalPayable"] for o in g["options"]]   # exactly what was generated
     assert all(o["breakdown"]["commission"] + o["breakdown"]["netToInsurer"] == o["breakdown"]["totalPayable"] for o in q["options"])
     notes = client.get("/api/notifications", headers=broker).json()["data"]["items"]
     assert any(n["relatedId"] == POOL_CLEAN and "issued a quote" in n["body"] for n in notes)
@@ -227,6 +238,7 @@ def test_high_value_goes_to_a_checker_and_the_checker_can_return_it(client: Test
 
 def test_amended_terms_are_priced_recorded_and_force_a_checker(client: TestClient, underwriter: Headers) -> None:
     url = f"/api/cases/{REVIEW}/gates/4/modify"
+    assert _post(client, underwriter, f"/api/cases/{REVIEW}/quotes/generate").status_code == 200       # generated at standard terms
     assert _post(client, underwriter, url, {"changes": [{"path": "loading", "after": 15, "reason": ""}]}).status_code == 422       # a reason is mandatory
     assert _post(client, underwriter, url, {"changes": [{"path": "loading", "after": 150, "reason": "x"}]}).status_code == 422      # over 100%
     ok = _post(client, underwriter, url, {"changes": [
@@ -235,6 +247,10 @@ def test_amended_terms_are_priced_recorded_and_force_a_checker(client: TestClien
         {"path": "clause:1", "after": "The tracker must stay active", "reason": "Condition of the theft excess"}]})
     assert ok.status_code == 200, ok.text
     assert _case(client, underwriter, REVIEW)["case"]["uwAmendments"]["loadingPct"] == 15
+    # The quotes generated before the amendment no longer stand: approve is blocked until they are generated again.
+    assert client.get(f"/api/cases/{REVIEW}/underwriting", headers=underwriter).json()["data"]["draft"]["stale"] is True
+    stale = _post(client, underwriter, f"/api/cases/{REVIEW}/gates/4/decision", {"decision": "approve"}).json()
+    assert stale["error"]["code"] == "GATE_BLOCKED" and "generate them again" in stale["error"]["message"]
     assert _decide(client, underwriter, REVIEW, 4, "approve").status_code == 200
     d = _case(client, underwriter, REVIEW)
     q = d["quotes"][-1]

@@ -100,7 +100,9 @@ def test_precheck_shows_the_strips_and_refuses_a_life_policy(client: TestClient,
     out = client.post("/api/claims/precheck", json={"policyId": POLICY, "incidentDate": "2026-01-10", "claimType": "own_damage", "estimatedLoss": 1},
                       headers=customer).json()["data"]
     assert out["incidentInPeriod"] is False
-    life = client.post("/api/claims/precheck", json={"policyId": "P/LF/25/00001", "incidentDate": "2026-11-10", "claimType": "own_damage"}, headers=customer)
+    # Ameya's seeded Life policy (its number carries the year it was issued, so look it up rather than name it)
+    life_id = next(p["id"] for p in client.get("/api/policies", headers=customer).json()["data"] if p.get("product") == "LIFE")
+    life = client.post("/api/claims/precheck", json={"policyId": life_id, "incidentDate": "2026-11-10", "claimType": "own_damage"}, headers=customer)
     assert life.json()["error"]["code"] == "LIFE_CLAIM"
 
 

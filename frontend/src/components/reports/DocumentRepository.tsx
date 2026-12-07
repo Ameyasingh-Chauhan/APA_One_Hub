@@ -81,7 +81,7 @@ export function DocumentRepository({ base = '/broker' }: { base?: string }) {
 
       {res.data && rows.length > 0 && (
         <>
-          <p className="mb-3 text-caption text-fg-subtle">{res.data.total.toLocaleString('en-KE')} document{res.data.total === 1 ? '' : 's'}{res.data.total > rows.length ? `, showing the newest ${rows.length}` : ''}</p>
+          <p className="mb-3 text-caption text-fg-subtle">{res.data.total.toLocaleString('en-IN')} document{res.data.total === 1 ? '' : 's'}{res.data.total > rows.length ? `, showing the newest ${rows.length}` : ''}</p>
           <div className={cn('transition-opacity duration-200', res.loading && 'opacity-60')}>
             {view === 'grid' ? (
               <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-5">

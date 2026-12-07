@@ -4,7 +4,7 @@ import { HitlGate, type ModifySpec } from '@/components/hitl/HitlGate';
 import { Badge, Button, Card, Skeleton } from '@/components/ui';
 import { api, ApiError } from '@/lib/api';
 import type { GateResult, GatesView } from '@/lib/gateTypes';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { POLICY_STATUS, type PolicyDocLink, type PolicyView } from '@/lib/policyTypes';
 import { useApi } from '@/lib/useApi';
 import { toast } from '@/store/toast';
@@ -26,10 +26,10 @@ export function PolicyCard({ caseId, internal = true, refreshKey = '' }: { caseI
   return (
     <Card title={`Policy ${p.id}`} subtitle={`${p.subject ?? ''} · issued ${p.issuedAt ? formatDate(p.issuedAt) : ''}`} actions={<PolicyStatusBadge status={p.status} />}>
       <dl className="grid gap-3 sm:grid-cols-4">
-        <div><dt className="text-caption text-fg-subtle">Premium (paid to APA)</dt><dd className="tabular text-h3 font-semibold">{formatKES(p.grossPremium)}</dd></div>
+        <div><dt className="text-caption text-fg-subtle">Premium (paid to APA)</dt><dd className="tabular text-h3 font-semibold">{formatINR(p.grossPremium)}</dd></div>
         {internal && <div><dt className="text-caption text-fg-subtle">{p.debitNote?.brokerPayout?.status === 'pending' || !p.debitNote?.brokerPayout ? 'Suggested broker payout' : 'Broker payout (set by APA)'}</dt>
-          <dd className="tabular text-h3 font-semibold">{formatKES(p.debitNote?.brokerPayout?.amount ?? p.commission ?? 0)}</dd></div>}
-        {internal && <div><dt className="text-caption text-fg-subtle">APA's share</dt><dd className="tabular text-h3 font-semibold">{formatKES(p.debitNote?.netAmount ?? p.netToInsurer ?? 0)}</dd></div>}
+          <dd className="tabular text-h3 font-semibold">{formatINR(p.debitNote?.brokerPayout?.amount ?? p.commission ?? 0)}</dd></div>}
+        {internal && <div><dt className="text-caption text-fg-subtle">APA's share</dt><dd className="tabular text-h3 font-semibold">{formatINR(p.debitNote?.netAmount ?? p.netToInsurer ?? 0)}</dd></div>}
         <div><dt className="text-caption text-fg-subtle">Period</dt><dd className="text-small font-medium">{formatDate(p.periodFrom)} to {formatDate(p.periodTo)}</dd></div>
       </dl>
       {p.debitNote && <p className="mt-3 text-small text-fg-muted">Debit note <span className="font-mono text-fg">{p.debitNote.id}</span>: {p.debitNote.narration}. The customer pays by {formatDate(p.debitNote.dueDate)}.</p>}
@@ -92,18 +92,18 @@ export function PaymentLinkSection({ caseId, gates, onChanged, onDecided }: { ca
       <PolicyCard caseId={caseId} refreshKey={g7?.status ?? ''} />
       {sent ? (
         <Card><p className="flex items-start gap-2 text-small text-fg"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-ok" aria-hidden="true" />
-          APA's payment link for {formatKES(sent.amount)} was forwarded on {formatDate(sent.sentAt)}. The customer pays APA directly by {formatDate(sent.dueDate)}, and the policy becomes active when they do. APA then sets and pays your payout.</p></Card>
+          APA's payment link for {formatINR(sent.amount)} was forwarded on {formatDate(sent.sentAt)}. The customer pays APA directly by {formatDate(sent.dueDate)}, and the policy becomes active when they do. APA then sets and pays your payout.</p></Card>
       ) : g7 && g7.open ? (
         <HitlGate caseId={caseId} gate={g7} modify={modify} onDecided={onDecided} onChanged={onChanged}
           summary={<div className="space-y-2 text-small text-fg-muted">
             <p className="flex items-start gap-2"><Clock size={15} className="mt-0.5 shrink-0" aria-hidden="true" />
-              APA issued the policy with its own payment link. The customer will pay APA <strong className="text-fg">{formatKES(p.grossPremium)}</strong> (with GST) by <strong className="text-fg">{formatDate(p.debitNote?.dueDate)}</strong>, as on debit note {p.debitNoteId}.</p>
-            <p>The money goes straight to APA, not to you (Insurance Act, section 64VB). Once APA receives it, APA sets your payout (suggested {formatKES(p.commission ?? 0)}) and pays it to you.</p></div>}
+              APA issued the policy with its own payment link. The customer will pay APA <strong className="text-fg">{formatINR(p.grossPremium)}</strong> (with GST) by <strong className="text-fg">{formatDate(p.debitNote?.dueDate)}</strong>, as on debit note {p.debitNoteId}.</p>
+            <p>The money goes straight to APA, not to you (Insurance Act, section 64VB). Once APA receives it, APA sets your payout (suggested {formatINR(p.commission ?? 0)}) and pays it to you.</p></div>}
           approveLabel="Forward APA's payment link" rejectLabel="Hold it back" rejectPrompt="Why is the payment link being held back?"
           approveConfirm={{ title: "Forward APA's payment link", noteLabel: 'A message for the customer (optional)', confirm: 'Send it',
-            body: <div className="space-y-3"><p>This sends the customer ACMA Insurance's payment link for {formatKES(p.grossPremium)}, due by {formatDate(p.debitNote?.dueDate)}.</p>
+            body: <div className="space-y-3"><p>This sends the customer ACMA Insurance's payment link for {formatINR(p.grossPremium)}, due by {formatDate(p.debitNote?.dueDate)}.</p>
               <div className="rounded-input border border-border bg-surface-2 p-3"><p className="text-caption font-semibold uppercase tracking-wide text-fg-subtle">SMS</p>
-                <p className="mt-1">ACMA Insurance: your policy {p.id} is ready. Pay {formatKES(p.grossPremium)} to APA by {formatDate(p.debitNote?.dueDate)} to activate it.</p></div></div> }} />
+                <p className="mt-1">ACMA Insurance: your policy {p.id} is ready. Pay {formatINR(p.grossPremium)} to APA by {formatDate(p.debitNote?.dueDate)} to activate it.</p></div></div> }} />
       ) : (
         <Card><p className="flex items-center gap-2 text-small text-fg-muted"><Send size={15} aria-hidden="true" />The payment link is not open yet.</p></Card>
       )}

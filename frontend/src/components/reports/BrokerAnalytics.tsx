@@ -67,7 +67,7 @@ export function BrokerAnalytics({ base = '/broker/submissions' }: { base?: strin
           <div className="mt-5 grid gap-5 lg:grid-cols-3">
             <ChartCard title="Cover mix" subtitle="Policies issued · click a cover to list them" asOf={d.asOf} loading={res.loading} filter={cover ? d.coverMix.find((m) => m.key === cover)?.label : null}
               onClearFilter={() => setCover(null)} table={<Table caption="Cover mix" rowKey={(r) => r.key} rows={d.coverMix} columns={[{ key: 'l', header: 'Cover', render: (r) => r.label },
-                { key: 'c', header: 'Policies', numeric: true, render: (r) => r.count }, { key: 'p', header: 'Premium', numeric: true, render: (r) => fmt(r.premium, 'kes') }]} />}>
+                { key: 'c', header: 'Policies', numeric: true, render: (r) => r.count }, { key: 'p', header: 'Premium', numeric: true, render: (r) => fmt(r.premium, 'inr') }]} />}>
               <Donut items={d.coverMix} centerLabel="policies" selected={cover} onSelect={setCover} />
             </ChartCard>
             <ChartCard title="SLA compliance" subtitle="Open applications within their target" asOf={d.asOf} loading={res.loading} filter={sel?.kind === 'sla' ? sel.label : null} onClearFilter={() => setSel(null)}>
@@ -89,7 +89,7 @@ export function BrokerAnalytics({ base = '/broker/submissions' }: { base?: strin
 
           <div className="mt-5">
             <ChartCard title="Premium written" subtitle="Gross premium on policies issued, per week" asOf={d.asOf} loading={res.loading}>
-              <WeeklyColumns data={d.trend} dataKey="premium" name="Premium written" format="kes" color={3} height={170} />
+              <WeeklyColumns data={d.trend} dataKey="premium" name="Premium written" format="inr" color={3} height={170} />
             </ChartCard>
           </div>
 
@@ -99,7 +99,7 @@ export function BrokerAnalytics({ base = '/broker/submissions' }: { base?: strin
               <Table caption="Policies" rowKey={(p) => p.id} rows={pols} mobileTitle={(p) => p.id} columns={[
                 { key: 'id', header: 'Policy', render: (p) => <span className="whitespace-nowrap font-mono text-small">{p.id}</span> },
                 { key: 'c', header: 'Insured', render: (p) => p.customerName }, { key: 's', header: 'Cover', render: (p) => p.subject, hideOnMobile: true },
-                { key: 'p', header: 'Premium', numeric: true, render: (p) => fmt(p.premium, 'kes') }, { key: 'st', header: 'Status', render: (p) => <StatusPill status={p.status} /> },
+                { key: 'p', header: 'Premium', numeric: true, render: (p) => fmt(p.premium, 'inr') }, { key: 'st', header: 'Status', render: (p) => <StatusPill status={p.status} /> },
                 { key: 'i', header: 'Issued', render: (p) => formatDate(p.issuedAt), hideOnMobile: true }]} />
             ) : (
               <Table caption="Applications" rowKey={(r) => r.id} rows={rows} columns={cols} mobileTitle={(r) => r.id} onRowClick={(r) => navigate(`${base}/${r.id}`)}

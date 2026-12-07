@@ -4,7 +4,7 @@ import { Check, Search } from 'lucide-react';
 import { Avatar, Badge, Card, EmptyState, Field, Skeleton } from '@/components/ui';
 import type { ProductId, RenewalRow } from '@/lib/caseTypes';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { anime, animate, D, E } from '@/lib/motion';
 import { PRODUCT_META } from '@/lib/products';
 import { useApi } from '@/lib/useApi';
@@ -95,9 +95,9 @@ export function RenewalPicker({ product, selected, onSelect, own = false, presel
                     <span className="block truncate font-medium text-fg">{own ? (r.subject ?? r.policyId) : (r.customerName ?? 'Unknown customer')}</span>
                     <span className="block truncate text-caption text-fg-subtle">
                       {own ? '' : `${r.subject ?? ''} · `}<span className="font-mono">{r.policyId}</span>
-                      {r.vehicle ? ` · ${r.vehicle}` : ''}{product === 'MOTOR_PRIVATE' && r.sumInsured ? ` · ${formatKES(r.sumInsured)}` : ''}
+                      {r.vehicle ? ` · ${r.vehicle}` : ''}{product === 'MOTOR_PRIVATE' && r.sumInsured ? ` · ${formatINR(r.sumInsured)}` : ''}
                     </span>
-                    <span className="block truncate text-caption text-fg-subtle">Ends {formatDate(r.periodTo)}{r.grossPremium ? ` · premium ${formatKES(r.grossPremium)} a year` : ''}</span>
+                    <span className="block truncate text-caption text-fg-subtle">Ends {formatDate(r.periodTo)}{r.grossPremium ? ` · premium ${formatINR(r.grossPremium)} a year` : ''}</span>
                   </span>
                   <span className="flex shrink-0 flex-col items-end gap-1">
                     <Badge tone={ex.tone} dot>{ex.text}</Badge>

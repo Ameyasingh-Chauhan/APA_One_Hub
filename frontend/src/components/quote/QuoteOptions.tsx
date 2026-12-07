@@ -5,7 +5,7 @@ import { useChartTheme } from '@/theme/ThemeProvider';
 import { Check, ChevronDown, ShieldCheck, Sparkles } from 'lucide-react';
 import { Badge, Button } from '@/components/ui';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import { countUp, D, prefersReducedMotion } from '@/lib/motion';
 import type { OptionWords, Quote, QuoteOption, QuoteWords } from '@/lib/quoteTypes';
 import type { ProductId } from '@/lib/caseTypes';
@@ -19,7 +19,7 @@ const LABEL: Record<string, string> = {
 const COVER: Record<string, string> = { comprehensive: 'Comprehensive (package)', own_damage: 'Standalone own damage', third_party: 'Third-party only',
   term: 'Term life', whole_life: 'Whole life', endowment: 'Endowment', education: 'Education plan', funeral: 'Funeral cover' };
 export const label = (k: string) => LABEL[k] ?? k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
-const val = (v: number | string) => (typeof v === 'number' ? formatKES(v) : v);
+const val = (v: number | string) => (typeof v === 'number' ? formatINR(v) : v);
 
 /** A number that counts to its new value (so a re-rate is seen happening, not just replaced). */
 export function Money({ value, className }: { value: number; className?: string }) {
@@ -30,7 +30,7 @@ export function Money({ value, className }: { value: number; className?: string 
     last.current = value;
     return stop;
   }, [value]);
-  return <span className={cn('tabular', className)}>{formatKES(v)}</span>;
+  return <span className={cn('tabular', className)}>{formatINR(v)}</span>;
 }
 
 /** Where the premium goes: a small donut (2px surface gaps, categorical slots in fixed order) with the amounts in the legend. */
@@ -48,12 +48,12 @@ function Donut({ b }: { b: QuoteOption['breakdown'] }) {
   const total = data.reduce((n, d) => n + d.value, 0);
   return (
     <div className="flex items-center gap-3">
-      <PieChart width={76} height={76} role="img" aria-label={`How the premium is made up: ${data.map((d) => `${d.name} ${formatKES(d.value)}`).join(', ')}`}>
+      <PieChart width={76} height={76} role="img" aria-label={`How the premium is made up: ${data.map((d) => `${d.name} ${formatINR(d.value)}`).join(', ')}`}>
         <Pie data={data} dataKey="value" nameKey="name" innerRadius={22} outerRadius={36} paddingAngle={data.length > 1 ? 3 : 0} cornerRadius={3} stroke={c.surface} strokeWidth={2}
           isAnimationActive={!prefersReducedMotion()} animationDuration={500}>
           {data.map((d) => <Cell key={d.name} fill={d.fill} />)}
         </Pie>
-        <Tooltip content={<ChartTip format="kes" />} wrapperStyle={{ zIndex: 20 }} />
+        <Tooltip content={<ChartTip format="inr" />} wrapperStyle={{ zIndex: 20 }} />
       </PieChart>
       <ul className="min-w-0 space-y-0.5 text-caption text-fg-muted">
         {data.map((d) => (
@@ -89,22 +89,22 @@ export function Breakdown({ b }: { b: QuoteOption['breakdown'] }) {
   return (
     <div>
       {motor && idvBasis && (
-        <Row k="Insured Declared Value (IDV)" v={formatKES(b.idv)} rule="MP-IDV-01"
-          sub={`${formatKES(idvBasis.declaredValue)} less ${Math.round((idvBasis.depreciationRate ?? 0) * 100)}% depreciation (vehicle ${idvBasis.ageYears ?? 0} year${idvBasis.ageYears === 1 ? '' : 's'} old)`} />
+        <Row k="Insured Declared Value (IDV)" v={formatINR(b.idv)} rule="MP-IDV-01"
+          sub={`${formatINR(idvBasis.declaredValue)} less ${Math.round((idvBasis.depreciationRate ?? 0) * 100)}% depreciation (vehicle ${idvBasis.ageYears ?? 0} year${idvBasis.ageYears === 1 ? '' : 's'} old)`} />
       )}
       {(!motor || b.basicPremium > 0) && (
-        <Row k={motor ? 'Own damage premium' : 'Basic premium'} v={formatKES(b.basicPremium)}
+        <Row k={motor ? 'Own damage premium' : 'Basic premium'} v={formatINR(b.basicPremium)}
           sub={motor && typeof b.basicBasis.working === 'string' ? b.basicBasis.working : null} rule={motor ? 'MP-RATE-01' : undefined} />
       )}
-      {b.loadings.map((l) => <Row key={l.key} k={l.label} v={formatKES(l.amount)} rule={l.ruleId} sub={l.reason} />)}
-      {b.ncd.amount > 0 && <Row k={`${motor ? 'No Claim Bonus' : 'No-claim discount'} (${Math.round(b.ncd.rate * 100)}%, ${b.ncd.claimFreeYears} year${b.ncd.claimFreeYears === 1 ? '' : 's'})`} v={`− ${formatKES(b.ncd.amount)}`} rule="MP-NCD-01" />}
-      {addons.map((e) => <Row key={e.key} k={e.label} v={formatKES(e.amount)} rule={e.ruleId} />)}
+      {b.loadings.map((l) => <Row key={l.key} k={l.label} v={formatINR(l.amount)} rule={l.ruleId} sub={l.reason} />)}
+      {b.ncd.amount > 0 && <Row k={`${motor ? 'No Claim Bonus' : 'No-claim discount'} (${Math.round(b.ncd.rate * 100)}%, ${b.ncd.claimFreeYears} year${b.ncd.claimFreeYears === 1 ? '' : 's'})`} v={`− ${formatINR(b.ncd.amount)}`} rule="MP-NCD-01" />}
+      {addons.map((e) => <Row key={e.key} k={e.label} v={formatINR(e.amount)} rule={e.ruleId} />)}
       {liability.length > 0 && <p className="mb-0.5 mt-2 text-caption font-medium uppercase tracking-wide text-fg-subtle">Fixed by IRDAI and the Motor Vehicles Act</p>}
-      {liability.map((e) => <Row key={e.key} k={e.label} v={formatKES(e.amount)} rule={e.ruleId} />)}
-      <Row k="Net premium" v={formatKES(b.subtotal)} strong />
+      {liability.map((e) => <Row key={e.key} k={e.label} v={formatINR(e.amount)} rule={e.ruleId} />)}
+      <Row k="Net premium" v={formatINR(b.subtotal)} strong />
       <p className="mb-0.5 mt-2 text-caption font-medium uppercase tracking-wide text-fg-subtle">Tax, collected for the Government of India</p>
-      {b.levies.map((l) => <Row key={l.key} k={l.label} v={formatKES(l.amount)} rule={l.ruleId} />)}
-      <Row k="Total payable to APA" v={formatKES(b.totalPayable)} strong />
+      {b.levies.map((l) => <Row key={l.key} k={l.label} v={formatINR(l.amount)} rule={l.ruleId} />)}
+      <Row k="Total payable to APA" v={formatINR(b.totalPayable)} strong />
       {(b.notes ?? []).map((n) => <p key={n} className="mt-1 text-caption text-warn">{n}</p>)}
     </div>
   );
@@ -141,13 +141,13 @@ export function QuoteOptions({ quote, product, words, onWhy, selectable = false,
             <header className="mt-1 flex items-start justify-between gap-2">
               <div className="min-w-0">
                 <h3 className="text-h3 font-semibold text-fg">{o.name}</h3>
-                <p className="text-small text-fg-subtle">{COVER[o.coverType] ?? o.coverType}{life ? ` · sum assured ${formatKES(o.sumInsured)}` : o.sumInsured ? ` · IDV ${formatKES(o.sumInsured)}` : ''}</p>
+                <p className="text-small text-fg-subtle">{COVER[o.coverType] ?? o.coverType}{life ? ` · sum assured ${formatINR(o.sumInsured)}` : o.sumInsured ? ` · IDV ${formatINR(o.sumInsured)}` : ''}</p>
               </div>
             </header>
 
             <p className="mt-3 text-h1 font-semibold leading-none text-fg"><Money value={o.breakdown.totalPayable} /></p>
             <p className="mt-1 text-small text-fg-subtle">
-              {life ? 'a year, with GST' : 'for the year, with GST'}{inst && inst.periodsPerYear > 1 && <> · <strong className="text-fg">{formatKES(inst.amount)}</strong> {inst.frequency.replace('_', '-')}</>}
+              {life ? 'a year, with GST' : 'for the year, with GST'}{inst && inst.periodsPerYear > 1 && <> · <strong className="text-fg">{formatINR(inst.amount)}</strong> {inst.frequency.replace('_', '-')}</>}
             </p>
 
             {words_ && (
@@ -173,9 +173,9 @@ export function QuoteOptions({ quote, product, words, onWhy, selectable = false,
               </summary>
               <div className="border-t border-border px-3 py-2"><Breakdown b={o.breakdown} />{internal && (
                 <div className="mt-2 border-t border-dashed border-border pt-2">
-                  <Row k="Suggested broker payout" v={formatKES(o.breakdown.commission)}
+                  <Row k="Suggested broker payout" v={formatINR(o.breakdown.commission)}
                     sub={o.breakdown.commissionBasis?.text ?? 'APA decides the final payout after it receives the premium.'} rule={o.breakdown.commissionBasis?.ruleId} />
-                  <Row k="APA's share" v={formatKES(o.breakdown.netToInsurer)} />
+                  <Row k="APA's share" v={formatINR(o.breakdown.netToInsurer)} />
                 </div>)}
               </div>
             </details>

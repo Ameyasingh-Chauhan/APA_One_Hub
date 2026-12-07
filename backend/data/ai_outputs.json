@@ -1,1 +1,727 @@
-[]
+[
+  {
+    "id": "AIO-00001",
+    "promptId": "classify_document_life",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-245f3713",
+    "correlationId": "6f4e-ea42-f984",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-245f3713",
+      "mimeType": "image/jpeg",
+      "pages": 1,
+      "sizeBytes": 84281
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "category": "national_id",
+      "confidence": 0.99,
+      "legibility": "good",
+      "isMultiDocument": false
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 4278,
+    "tokens": {
+      "input": 3507,
+      "output": 144,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:06Z",
+    "rawResponsePath": "_raw/AIO-00001.json",
+    "updatedAt": "2026-12-07T10:07:06Z"
+  },
+  {
+    "id": "AIO-00002",
+    "promptId": "classify_document_life",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-723d5a44",
+    "correlationId": "6f4e-ea42-f984",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-723d5a44",
+      "mimeType": "image/jpeg",
+      "pages": 1,
+      "sizeBytes": 165095
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "category": "address_proof",
+      "confidence": 0.98,
+      "legibility": "good",
+      "isMultiDocument": false
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 4465,
+    "tokens": {
+      "input": 3504,
+      "output": 139,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:06Z",
+    "rawResponsePath": "_raw/AIO-00002.json",
+    "updatedAt": "2026-12-07T10:07:06Z"
+  },
+  {
+    "id": "AIO-00003",
+    "promptId": "classify_document_life",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-2545d194",
+    "correlationId": "6f4e-ea42-f984",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-2545d194",
+      "mimeType": "image/png",
+      "pages": 1,
+      "sizeBytes": 1882682
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "category": "birth_certificate",
+      "confidence": 0.99,
+      "legibility": "good",
+      "isMultiDocument": false
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 4955,
+    "tokens": {
+      "input": 3494,
+      "output": 114,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:07Z",
+    "rawResponsePath": "_raw/AIO-00003.json",
+    "updatedAt": "2026-12-07T10:07:07Z"
+  },
+  {
+    "id": "AIO-00004",
+    "promptId": "classify_document_life",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-c83219a0",
+    "correlationId": "6f4e-ea42-f984",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-c83219a0",
+      "mimeType": "image/png",
+      "pages": 1,
+      "sizeBytes": 1951625
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "category": "income_proof",
+      "confidence": 0.99,
+      "legibility": "good",
+      "isMultiDocument": false
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 7707,
+    "tokens": {
+      "input": 3494,
+      "output": 183,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:10Z",
+    "rawResponsePath": "_raw/AIO-00004.json",
+    "updatedAt": "2026-12-07T10:07:10Z"
+  },
+  {
+    "id": "AIO-00005",
+    "promptId": "extract_supporting_document",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-723d5a44",
+    "correlationId": "3511-9572-9eac",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-723d5a44",
+      "category": "address_proof",
+      "mimeType": "image/jpeg",
+      "pages": 1,
+      "sizeBytes": 165095
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "fieldCount": 5,
+      "legibility": "good",
+      "documentIssue": null
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 5102,
+    "tokens": {
+      "input": 3807,
+      "output": 671,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:37Z",
+    "rawResponsePath": "_raw/AIO-00005.json",
+    "updatedAt": "2026-12-07T10:07:37Z"
+  },
+  {
+    "id": "AIO-00006",
+    "promptId": "extract_identity",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-245f3713",
+    "correlationId": "3511-9572-9eac",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-245f3713",
+      "category": "national_id",
+      "mimeType": "image/jpeg",
+      "pages": 1,
+      "sizeBytes": 84281
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "fieldCount": 8,
+      "legibility": "good",
+      "documentIssue": null
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 5580,
+    "tokens": {
+      "input": 3903,
+      "output": 724,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:38Z",
+    "rawResponsePath": "_raw/AIO-00006.json",
+    "updatedAt": "2026-12-07T10:07:38Z"
+  },
+  {
+    "id": "AIO-00007",
+    "promptId": "extract_supporting_document",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-2545d194",
+    "correlationId": "3511-9572-9eac",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-2545d194",
+      "category": "birth_certificate",
+      "mimeType": "image/png",
+      "pages": 1,
+      "sizeBytes": 1882682
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "fieldCount": 7,
+      "legibility": "good",
+      "documentIssue": null
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 6168,
+    "tokens": {
+      "input": 3795,
+      "output": 741,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:38Z",
+    "rawResponsePath": "_raw/AIO-00007.json",
+    "updatedAt": "2026-12-07T10:07:38Z"
+  },
+  {
+    "id": "AIO-00008",
+    "promptId": "extract_supporting_document",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": null,
+    "entityType": "document",
+    "entityId": "DOC-c83219a0",
+    "correlationId": "3511-9572-9eac",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "documentId": "DOC-c83219a0",
+      "category": "income_proof",
+      "mimeType": "image/png",
+      "pages": 1,
+      "sizeBytes": 1951625
+    },
+    "referencePackRuleIds": [],
+    "status": "ok",
+    "result": {
+      "fieldCount": 8,
+      "legibility": "good",
+      "documentIssue": null
+    },
+    "rationale": null,
+    "rationaleStatus": "n/a",
+    "latencyMs": 12446,
+    "tokens": {
+      "input": 3795,
+      "output": 768,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:45Z",
+    "rawResponsePath": "_raw/AIO-00008.json",
+    "updatedAt": "2026-12-07T10:07:45Z"
+  },
+  {
+    "id": "AIO-00009",
+    "promptId": "cross_check_fields",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": "2026.11",
+    "entityType": "case",
+    "entityId": "SUB-2026-004135",
+    "correlationId": "3511-9572-9eac",
+    "temperature": 0.0,
+    "thinking": "low",
+    "inputSummary": {
+      "fields": [
+        "insuredName"
+      ],
+      "documents": [
+        "national_id",
+        "address_proof",
+        "birth_certificate",
+        "income_proof"
+      ]
+    },
+    "referencePackRuleIds": [
+      "LF-DOC-01",
+      "LF-DOC-02",
+      "LF-DOC-03",
+      "LF-ID-01",
+      "LF-DOC-04"
+    ],
+    "status": "ok",
+    "result": {
+      "summary": {
+        "fieldsChecked": 13,
+        "identical": 0,
+        "autoResolved": 0,
+        "needingConfirmation": 1,
+        "substantiveConflicts": 1
+      },
+      "blockers": [
+        "Address proof document DOC-723d5a44 names ANNES GEORGE THOMAS instead of the applicant Ameyasingh Rajkumarsingh Chauhan, violating documentation requirements under LF-DOC-01 until verified or replaced."
+      ]
+    },
+    "rationale": [
+      {
+        "step": 1,
+        "claim": "Required documents check for new life business under LF-DOC-01",
+        "ruleIds": [
+          "LF-DOC-01"
+        ],
+        "inputs": {
+          "businessType": "new_business",
+          "documentsPresent": "national_id, address_proof, birth_certificate, income_proof"
+        },
+        "working": "Under LF-DOC-01, new life business requires a KYC identity document, proof of address, birth certificate, and income proof (payslips). All four categories are present in documentsPresent.",
+        "confidence": 1.0
+      },
+      {
+        "step": 2,
+        "claim": "Address proof contains a substantive name discrepancy against National ID",
+        "ruleIds": [
+          "LF-DOC-01"
+        ],
+        "inputs": {
+          "nationalIdName": "Ameyasingh Rajkumarsingh Chauhan",
+          "addressProofName": "ANNES GEORGE THOMAS"
+        },
+        "working": "National ID is authoritative for the legal name 'Ameyasingh Rajkumarsingh Chauhan' (supported by birth certificate and income proof), but address proof DOC-723d5a44 states 'ANNES GEORGE THOMAS'. This is a substantive mismatch indicating an unrelated address document.",
+        "confidence": 0.98
+      }
+    ],
+    "rationaleStatus": "verified",
+    "latencyMs": 10247,
+    "tokens": {
+      "input": 4815,
+      "output": 2077,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:07:55Z",
+    "rawResponsePath": "_raw/AIO-00009.json",
+    "updatedAt": "2026-12-07T10:07:55Z"
+  },
+  {
+    "id": "AIO-00010",
+    "promptId": "quote_explainer_life",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": "2026.11",
+    "entityType": "quote",
+    "entityId": "QT-26-02213",
+    "correlationId": "d8b1-9ea6-adb7",
+    "temperature": 0.4,
+    "thinking": "low",
+    "inputSummary": {
+      "quoteId": "QT-26-02213",
+      "options": 3
+    },
+    "referencePackRuleIds": [
+      "LF-RATE-01",
+      "LF-RATE-02",
+      "LF-RATE-03",
+      "LF-RATE-04",
+      "LF-RATE-05",
+      "LF-EXT-01",
+      "LF-EXT-02",
+      "LF-EXT-03",
+      "LF-OPT-01",
+      "LF-BEN-01",
+      "LF-BEN-02"
+    ],
+    "status": "ok",
+    "result": {
+      "options": 3
+    },
+    "rationale": [
+      {
+        "step": 1,
+        "claim": "The Standard option covers ₹10,00,000 death benefit for ₹3,540 annual premium including GST.",
+        "ruleIds": [
+          "LF-RATE-01",
+          "LF-OPT-01",
+          "LF-BEN-01"
+        ],
+        "inputs": {
+          "optionId": "OPT-LF-A",
+          "sumInsured": "1000000",
+          "basicPremium": "3000",
+          "gst": "540",
+          "totalPayable": "3540"
+        },
+        "working": "Basic premium of ₹3,000 plus 18% GST of ₹540 equals ₹3,540 total annual payable for ₹10,00,000 cover.",
+        "confidence": 1.0
+      },
+      {
+        "step": 2,
+        "claim": "The Plus option includes accidental death and critical illness riders for ₹6,018 annual premium.",
+        "ruleIds": [
+          "LF-RATE-01",
+          "LF-EXT-01",
+          "LF-EXT-02",
+          "LF-OPT-01"
+        ],
+        "inputs": {
+          "optionId": "OPT-LF-B",
+          "sumInsured": "1000000",
+          "accidentalDeathLimit": "2000000",
+          "criticalIllnessLimit": "500000",
+          "totalPayable": "6018"
+        },
+        "working": "Base cover ₹10,00,000 with accidental death doubling to ₹20,00,000 and 50% critical illness paying ₹5,00,000, total premium ₹6,018 including ₹918 GST.",
+        "confidence": 1.0
+      },
+      {
+        "step": 3,
+        "claim": "The Essential option provides 60% of requested sum assured (₹6,00,000) at the minimum premium of ₹3,540.",
+        "ruleIds": [
+          "LF-RATE-01",
+          "LF-OPT-01"
+        ],
+        "inputs": {
+          "optionId": "OPT-LF-C",
+          "sumInsured": "600000",
+          "minPremium": "3000",
+          "gst": "540",
+          "totalPayable": "3540"
+        },
+        "working": "60% of ₹10,00,000 equals ₹6,00,000 sum assured; subject to minimum annual premium of ₹3,000 plus 18% GST (₹540), totaling ₹3,540.",
+        "confidence": 1.0
+      }
+    ],
+    "rationaleStatus": "verified",
+    "latencyMs": 14209,
+    "tokens": {
+      "input": 5751,
+      "output": 2164,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:12:12Z",
+    "rawResponsePath": "_raw/AIO-00010.json",
+    "updatedAt": "2026-12-07T10:12:12Z"
+  },
+  {
+    "id": "AIO-00011",
+    "promptId": "policy_wording_life",
+    "promptVersion": "1.0.0",
+    "model": "gemini-3.8-flash",
+    "ruleBookVersion": "2026.11",
+    "entityType": "policy",
+    "entityId": "P/LF/26/00041",
+    "correlationId": "f949-56ce-065a",
+    "temperature": 0.4,
+    "thinking": "low",
+    "inputSummary": {
+      "policy": "P/LF/26/00041",
+      "product": "LIFE"
+    },
+    "referencePackRuleIds": [
+      "IN-GST-01",
+      "IN-GST-02",
+      "IN-64VB-01",
+      "LF-UW-01",
+      "LF-UW-02",
+      "LF-UW-03",
+      "LF-UW-04",
+      "LF-UW-05",
+      "LF-EXT-01",
+      "LF-EXT-02",
+      "LF-EXT-03",
+      "LF-BEN-01",
+      "LF-BEN-02"
+    ],
+    "status": "ok",
+    "result": {
+      "preamble": "ACMA Insurance, in consideration of the premium paid by {{INSURED_NAME}}, agrees to pay the benefits described in this policy on the life of the Insured, under policy {{POLICY_NUMBER}}, from {{PERIOD_FROM}}, subject to its terms, exceptions and conditions.",
+      "coverDescription": "This policy provides life assurance protection under the {{PLAN}} plan. In the event of the death of the Insured during the term of {{TERM}}, the Company shall pay the death benefit to the nominated Beneficiary, subject to the conditions and exceptions of this policy.\n\nThe death benefit payable under this plan is the sum assured of {{SUM_ASSURED}}, payable upon admission of a valid claim under the terms of this contract.",
+      "clauses": [
+        {
+          "key": "suicide_exclusion",
+          "title": "Suicide Exclusion",
+          "body": "If the Insured dies by suicide within {{SUICIDE_MONTHS}} months of the commencement of cover, the death benefit is not payable and the Company shall refund the specified proportion of premiums paid.",
+          "ruleIds": [
+            "LF-BEN-01"
+          ],
+          "triggeredBy": "applies to every policy"
+        },
+        {
+          "key": "natural_death_waiting",
+          "title": "Waiting Period for Natural Death",
+          "body": "For a fully underwritten policy, there is a waiting period of {{NATURAL_DEATH_WAIT_MONTHS}} months for natural death. Cover for death resulting from an accident commences from the date of commencement of the policy.",
+          "ruleIds": [
+            "LF-BEN-02"
+          ],
+          "triggeredBy": "applies to every policy"
+        }
+      ],
+      "conditionsPrecedent": [
+        "Full and truthful disclosure of all material facts relating to health, lifestyle and medical history prior to inception.",
+        "Immediate written notification to the Company of any material change in occupation, health or lifestyle during the policy term.",
+        "Payment of the premium in advance of risk assumption.",
+        "Prompt notification of any claim together with the submission of all required evidentiary documents.",
+        "Full cooperation of the claimant or Beneficiary in the investigation and assessment of any claim."
+      ],
+      "generalExceptions": [
+        "Death resulting from suicide within the period specified in the policy terms.",
+        "Death resulting directly or indirectly from the Insured's participation in a criminal or unlawful act.",
+        "Death arising from war, invasion, act of foreign enemy, hostilities, civil war, rebellion, revolution or nuclear contamination.",
+        "Death resulting from participation in hazardous sports or pursuits not declared to and accepted by the Company.",
+        "Misstatement or non-disclosure of age or material health facts."
+      ],
+      "claimsProcedure": "In the event of a claim, the Beneficiary must notify the Company promptly through the intermediary, submitting a completed claim form together with the official death certificate, proof of title, the Insured's identity documentation and the original policy document.",
+      "statutoryNotice": "The basic premium of {{PREMIUM}} attracts goods and services tax of {{GST}} as prescribed by applicable tax regulations, collected by the Company on behalf of the Government of India. In accordance with statutory provisions, no risk is assumed by the Company until the full premium is received in advance.",
+      "intermediaryNotice": "This policy was placed through {{BROKER_NAME}}, an insurance broker licensed by the regulatory authority. The premium is payable to the Company directly, and the Company discharges the remuneration due to the broker.",
+      "omittedForLackOfRule": [
+        "Detailed terms for grace period, lapse and reinstatement",
+        "Specific statutory nomination rules under section thirty-nine",
+        "Specific list of critical illnesses"
+      ],
+      "tokensUsed": [
+        "{{INSURED_NAME}}",
+        "{{POLICY_NUMBER}}",
+        "{{PERIOD_FROM}}",
+        "{{PLAN}}",
+        "{{TERM}}",
+        "{{SUM_ASSURED}}",
+        "{{SUICIDE_MONTHS}}",
+        "{{NATURAL_DEATH_WAIT_MONTHS}}",
+        "{{PREMIUM}}",
+        "{{GST}}",
+        "{{BROKER_NAME}}"
+      ],
+      "rationale": [
+        {
+          "step": 1,
+          "claim": "Include suicide exclusion clause",
+          "ruleIds": [
+            "LF-BEN-01"
+          ],
+          "inputs": {
+            "plan": "term"
+          },
+          "working": "Rule LF-BEN-01 establishes the death benefit and defines the suicide exclusion parameter.",
+          "confidence": 1.0
+        },
+        {
+          "step": 2,
+          "claim": "Include natural death waiting period clause",
+          "ruleIds": [
+            "LF-BEN-02"
+          ],
+          "inputs": {
+            "underwritten": "fully underwritten"
+          },
+          "working": "Rule LF-BEN-02 provides that fully underwritten policies have zero waiting period for natural death and cover accident from commencement.",
+          "confidence": 1.0
+        },
+        {
+          "step": 3,
+          "claim": "Exclude accidental death benefit rider clause",
+          "ruleIds": [
+            "LF-EXT-01"
+          ],
+          "inputs": {
+            "riders": "none"
+          },
+          "working": "No accidental death benefit rider was selected in policy data, so LF-EXT-01 clause is omitted.",
+          "confidence": 1.0
+        },
+        {
+          "step": 4,
+          "claim": "Exclude critical illness rider clause",
+          "ruleIds": [
+            "LF-EXT-02"
+          ],
+          "inputs": {
+            "riders": "none"
+          },
+          "working": "No critical illness rider was selected, so LF-EXT-02 clause is omitted.",
+          "confidence": 1.0
+        },
+        {
+          "step": 5,
+          "claim": "Exclude waiver of premium rider clause",
+          "ruleIds": [
+            "LF-EXT-03"
+          ],
+          "inputs": {
+            "riders": "none"
+          },
+          "working": "No waiver of premium rider was selected, so LF-EXT-03 clause is omitted.",
+          "confidence": 1.0
+        },
+        {
+          "step": 6,
+          "claim": "Exclude medical loading clause",
+          "ruleIds": [
+            "LF-UW-04"
+          ],
+          "inputs": {
+            "loaded": "false"
+          },
+          "working": "Policy is not loaded, so medical loading clause under LF-UW-04 is omitted.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "rationale": [
+      {
+        "step": 1,
+        "claim": "Include suicide exclusion clause",
+        "ruleIds": [
+          "LF-BEN-01"
+        ],
+        "inputs": {
+          "plan": "term"
+        },
+        "working": "Rule LF-BEN-01 establishes the death benefit and defines the suicide exclusion parameter.",
+        "confidence": 1.0
+      },
+      {
+        "step": 2,
+        "claim": "Include natural death waiting period clause",
+        "ruleIds": [
+          "LF-BEN-02"
+        ],
+        "inputs": {
+          "underwritten": "fully underwritten"
+        },
+        "working": "Rule LF-BEN-02 provides that fully underwritten policies have zero waiting period for natural death and cover accident from commencement.",
+        "confidence": 1.0
+      },
+      {
+        "step": 3,
+        "claim": "Exclude accidental death benefit rider clause",
+        "ruleIds": [
+          "LF-EXT-01"
+        ],
+        "inputs": {
+          "riders": "none"
+        },
+        "working": "No accidental death benefit rider was selected in policy data, so LF-EXT-01 clause is omitted.",
+        "confidence": 1.0
+      },
+      {
+        "step": 4,
+        "claim": "Exclude critical illness rider clause",
+        "ruleIds": [
+          "LF-EXT-02"
+        ],
+        "inputs": {
+          "riders": "none"
+        },
+        "working": "No critical illness rider was selected, so LF-EXT-02 clause is omitted.",
+        "confidence": 1.0
+      },
+      {
+        "step": 5,
+        "claim": "Exclude waiver of premium rider clause",
+        "ruleIds": [
+          "LF-EXT-03"
+        ],
+        "inputs": {
+          "riders": "none"
+        },
+        "working": "No waiver of premium rider was selected, so LF-EXT-03 clause is omitted.",
+        "confidence": 1.0
+      },
+      {
+        "step": 6,
+        "claim": "Exclude medical loading clause",
+        "ruleIds": [
+          "LF-UW-04"
+        ],
+        "inputs": {
+          "loaded": "false"
+        },
+        "working": "Policy is not loaded, so medical loading clause under LF-UW-04 is omitted.",
+        "confidence": 1.0
+      }
+    ],
+    "rationaleStatus": "verified",
+    "latencyMs": 24033,
+    "tokens": {
+      "input": 5063,
+      "output": 1589,
+      "thinking": 0
+    },
+    "createdAt": "2026-12-07T10:13:14Z",
+    "rawResponsePath": "_raw/AIO-00011.json",
+    "updatedAt": "2026-12-07T10:13:14Z"
+  }
+]

@@ -5,7 +5,7 @@ import { ProductBadge, SlaChip } from '@/components/cases/CaseBits';
 import { UwCasePanel } from '@/components/uw/UwCasePanel';
 import { Badge, Card, ConfidenceChip, EmptyState, NewBadge, Skeleton, StatusPill } from '@/components/ui';
 import { cn } from '@/lib/cn';
-import { formatKES } from '@/lib/format';
+import { formatINR } from '@/lib/format';
 import { useEntrance } from '@/lib/hooks';
 import type { Pool, PoolItem } from '@/lib/quoteTypes';
 import { useApi } from '@/lib/useApi';
@@ -26,7 +26,7 @@ function Row({ item, on, onPick }: { item: PoolItem; on: boolean; onPick: () => 
         </span>
         <span className="mt-1.5 flex flex-wrap items-center gap-1.5">
           <StatusPill status={item.status} />{item.confidence !== null && <ConfidenceChip value={item.confidence} />}
-          <span className="tabular text-caption text-fg-muted">{formatKES(item.value)}</span>
+          <span className="tabular text-caption text-fg-muted">{formatINR(item.value)}</span>
           {item.flags.map((f) => <Badge key={f} tone="warn">{f}</Badge>)}
         </span>
         {item.assignedTo && <span className="mt-1 block text-caption text-fg-subtle">With {item.assignedTo}</span>}

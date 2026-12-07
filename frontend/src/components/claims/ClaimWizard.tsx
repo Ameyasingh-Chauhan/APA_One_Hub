@@ -11,7 +11,7 @@ import { Badge, Button, Card, EmptyState, Field, Skeleton, Stepper } from '@/com
 import { api, ApiError } from '@/lib/api';
 import type { ClaimType, Precheck, StartedClaimRun } from '@/lib/claimTypes';
 import { cn } from '@/lib/cn';
-import { formatDate, formatKES } from '@/lib/format';
+import { formatDate, formatINR } from '@/lib/format';
 import type { PolicyRow } from '@/lib/policyTypes';
 import { useApi } from '@/lib/useApi';
 import { toast } from '@/store/toast';
@@ -132,7 +132,7 @@ export function ClaimWizard({ mode, initialPolicyId, base }: { mode: 'customer' 
                     policyId === p.id ? 'border-primary bg-primary-soft' : 'border-border hover:border-border-strong')}>
                   <p className="font-semibold text-fg">{p.subject ?? p.id}</p>
                   <p className="text-caption text-fg-subtle">{p.id}{mode === 'broker' ? ` · ${p.customerName}` : ''}</p>
-                  <p className="mt-2 text-small text-fg-muted">{String(p.coverType ?? '').replace(/_/g, ' ')} · IDV {formatKES(p.sumInsured)}</p>
+                  <p className="mt-2 text-small text-fg-muted">{String(p.coverType ?? '').replace(/_/g, ' ')} · IDV {formatINR(p.sumInsured)}</p>
                   <p className="text-caption text-fg-subtle">{formatDate(p.periodFrom)} to {formatDate(p.periodTo)}</p>
                 </button>
               ))}
@@ -217,7 +217,7 @@ export function ClaimWizard({ mode, initialPolicyId, base }: { mode: 'customer' 
             <div><dt className="text-caption text-fg-subtle">When</dt><dd className="text-fg">{formatDate(date)}{time ? `, ${time}` : ''}</dd></div>
             <div><dt className="text-caption text-fg-subtle">Where</dt><dd className="text-fg">{location}</dd></div>
             <div className="sm:col-span-2"><dt className="text-caption text-fg-subtle">What happened</dt><dd className="text-fg">{description}</dd></div>
-            <div><dt className="text-caption text-fg-subtle">Estimated cost</dt><dd className="tabular text-fg">{amount ? formatKES(amount) : 'Not known yet'}</dd></div>
+            <div><dt className="text-caption text-fg-subtle">Estimated cost</dt><dd className="tabular text-fg">{amount ? formatINR(amount) : 'Not known yet'}</dd></div>
             <div><dt className="text-caption text-fg-subtle">Documents</dt><dd className="text-fg">{Object.values(files).reduce((s, l) => s + l.length, 0)} attached{missing.length ? `, ${missing.length} still needed` : ''}</dd></div>
           </dl>
           {check && <div className="mt-4"><ValidityStrips checks={check.checks} compact /></div>}
